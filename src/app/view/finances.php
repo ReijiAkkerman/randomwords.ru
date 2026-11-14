@@ -307,23 +307,23 @@
                             <div class="main-settings-searchAndFilters_contentsArea main-settings-searchAndFilters-currency__div" style="display:none;">
                                 <div class="main-settings-searchAndFilters-currency_firstItem">
                                     <input class="main-settings-searchAndFilters__input" type="radio" name="filter_currency" id="settings-filters_currency0" value="Рубль" checked>
-                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label" for="Рубль">&#8381</label>
+                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label" for="settings-filters_currency0">&#8381</label>
                                 </div>
                                 <div class="main-settings-searchAndFilters-currency_lastItem">
                                     <input class="main-settings-searchAndFilters__input" type="radio" name="filter_currency" id="settings-filters_currency1" value="Доллар">
-                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label" for="Доллар">&#36</label>
+                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label" for="settings-filters_currency1">&#36</label>
                                 </div>
                                 <div class="main-settings-searchAndFilters-currency_firstItem">
                                     <input class="main-settings-searchAndFilters__input" type="radio" name="filter_currency" id="settings-filters_currency2" value="Евро">
-                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label" for="Евро">&#8364</label>
+                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label" for="settings-filters_currency2">&#8364</label>
                                 </div>
                                 <div class="main-settings-searchAndFilters-currency_lastItem">
                                     <input class="main-settings-searchAndFilters__input" type="radio" name="filter_currency" id="settings-filters_currency3" value="Юань">
-                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label kanji" for="Юань">&#20803</label>
+                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label kanji" for="settings-filters_currency3">&#20803</label>
                                 </div>
                                 <div class="main-settings-searchAndFilters-currency_firstItem">
                                     <input class="main-settings-searchAndFilters__input" type="radio" name="filter_currency" id="settings-filters_currency4" value="Йена">
-                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label kanji" for="Йена">&#20870</label>
+                                    <label class="main-settings-searchAndFilters__label main-settings-searchAndFilters-currency__label kanji" for="settings-filters_currency4">&#20870</label>
                                 </div>
                             </div>
                         </div>
