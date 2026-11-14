@@ -13,10 +13,17 @@ body {
     flex-direction: column;
     justify-content: space-between;
 
-    > .mainWindow {
+    > .main {
         height: 100%;
+        box-sizing: border-box;
         overflow-y: auto;
+
+        > .tabWindow {
+            height: 100%;
+            overflow-y: auto;
+        }
     }
+
 }
 
 .title {
@@ -367,7 +374,7 @@ body {
     }
 }
 
-.switcher {
+.switcherBar {
     display: flex;
     justify-content: space-between;
     z-index: 10;
