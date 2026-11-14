@@ -46,6 +46,6 @@ class SectionSwitcher {
 
 document.addEventListener("DOMContentLoaded", function() {
     // filters - раздел включенный по умолчанию при загрузке страницы
-    let filters = new SectionSwitcher(".settings-modeSwitcher_switchToFilters", ".settings-searchAndFilters");
-    let parameters = new SectionSwitcher(".settings-modeSwitcher_switchToParams", ".settings-parametersEditing");
+    let filters = new SectionSwitcher(".main-settings-modeSwitcher_switchToFilters", ".main-settings-searchAndFilters");
+    let parameters = new SectionSwitcher(".main-settings-modeSwitcher_switchToParams", ".main-settings-parametersEditing");
 });

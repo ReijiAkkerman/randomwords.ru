@@ -18,219 +18,91 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
     text-align: center;
     padding: 5px;
 }
+.main {
+    &-goals {
+        &-list {
+            padding: 10px;
 
-.goals {
-    &-list {
-        padding: 10px;
-
-        &-item {
-            &__button {
-                border: 1px solid var(--inactive-color);
-                border-radius: var(--block-radius);
-                overflow: hidden;
-            }
-
-            &-data {
-                width: 100%;
-                height: 100%;
-
-                &_title {
-                    font-size: 25px;
+            &-item {
+                &__button {
+                    border: 1px solid var(--inactive-color);
+                    border-radius: var(--block-radius);
+                    overflow: hidden;
                 }
 
-                &-users {
-                    box-sizing: border-box;
-                    width: 20px;
-
-                    &_user {
-                        height: 100%;
-                        width: 100%;
-                    }
-                }
-
-                &__div {
-                    width: 100%;
-                }
-
-                &-progress {
-                    &__p {
-                        font-size: 20px;
-                        text-align: start;
-                        padding: 5px 5px 5px 15px;
-                    }
-                }
-            }
-
-            &-progressBar {
-                width: 100%;
-                height: 10px;
-
-                &_total {
-                    background-color: var(--inactive-color);
-                }
-
-                &_completed {
-                    background-color: #66f;
-                }
-            }
-        }
-    }
-
-    &-goalForm {
-        padding: 10px;
-
-        &__input {
-            font-size: 20px;
-            border-top: 1px solid var(--main-border-color);
-            border-bottom: 1px solid var(--main-border-color);
-            padding: 5px 5px 5px 15px;
-
-            &[name="sum"] {
-                width: 100%;
-            }
-        }
-
-        &__select {
-            font-size: 25px;
-        }
-
-        &__option {
-            font-size: 25px;
-        }
-
-        &_paramName {
-            font-size: 25px;
-            text-align: center;
-        }
-
-        &-users {
-            &-user {
-                &__label {
-                    font-size: 25px;
-                }
-            }
-        }
-
-        &-colors {
-            &-color {
-                box-sizing: border-box;
-                border: 1px solid var(--inactive-color);
-                border-radius: var(--block-radius);
-            }
-        }
-
-        &-actionButtons {
-            margin-top: 20px;
-        }
-
-        &_save, &_close {
-            border-left: 1px solid var(--main-border-color);
-            border-right: 1px solid var(--main-border-color);
-            padding: 5px 15px;
-            background-color: #0000000a;
-            font-size: 25px;
-        }
-    }
-
-    &-showFormButton {
-        padding: 10px;
-        border: 1px solid var(--inactive-color);
-        border-radius: 10px;
-        background-color: #fff8;
-    }
-}
-
-.funds {
-    padding: 10px;
-
-    &-list {
-        &-item {
-            width: 100%;
-            height: fit-content;
-            
-            &__button {
-                border: 1px solid var(--inactive-color);
-                border-radius: var(--block-radius);
-                overflow: hidden;
-            }
-
-            &-users {
-                width: 20px;
-
-                &_user {
+                &-data {
                     width: 100%;
                     height: 100%;
+
+                    &_title {
+                        font-size: 25px;
+                    }
+
+                    &-users {
+                        box-sizing: border-box;
+                        width: 20px;
+
+                        &_user {
+                            height: 100%;
+                            width: 100%;
+                        }
+                    }
+
+                    &__div {
+                        width: 100%;
+                    }
+
+                    &-progress {
+                        &__p {
+                            font-size: 20px;
+                            text-align: start;
+                            padding: 5px 5px 5px 15px;
+                        }
+                    }
+                }
+
+                &-progressBar {
+                    width: 100%;
+                    height: 10px;
+
+                    &_total {
+                        background-color: var(--inactive-color);
+                    }
+
+                    &_completed {
+                        background-color: #66f;
+                    }
+                }
+            }
+        }
+
+        &-goalForm {
+            padding: 10px;
+
+            &__input {
+                font-size: 20px;
+                border-top: 1px solid var(--main-border-color);
+                border-bottom: 1px solid var(--main-border-color);
+                padding: 5px 5px 5px 15px;
+
+                &[name="sum"] {
+                    width: 100%;
                 }
             }
 
-            &-info {
-                padding: 5px 5px 5px 10px;
-                width: 100%;
-
-                &_title {
-                    font-size: 25px;
-                }
-
-                &_sum {
-                    font-size: 20px;
-                    text-align: start;
-                }
+            &__select {
+                font-size: 25px;
             }
-        }
-    }
 
-    &-fundForm {
-        &__input {
-            box-sizing: border-box;
-            font-size: 20px;
-            padding: 5px 5px 5px 20px;
-            margin-bottom: 10px;
-            border-bottom: 1px solid var(--inactive-color);
-            border-top: 1px solid var(--inactive-color);
-            width: 100%;
-
-            &:focus {
-                border-color: var(--main-border-color);
+            &__option {
+                font-size: 25px;
             }
-        }
 
-        &_titleForColors {
-            font-size: 22px;
-            text-align: center;
-            margin-bottom: 10px;
-        }
-
-        &-colors {
-            &-color {
-                box-sizing: border-box;
-                border: 1px solid var(--inactive-color);
-                border-radius: var(--block-radius);
+            &_paramName {
+                font-size: 25px;
+                text-align: center;
             }
-        }
 
-        &__button {
-            font-size: 25px;
-            margin: 10px;
-            padding: 5px 15px;
-            border-left: 1px solid var(--main-border-color);
-            border-right: 1px solid var(--main-border-color);
-            background-color: #0000000a;
-        }
-    }
-
-    &-showFormButton {
-        padding: 10px;
-        border: 1px solid var(--inactive-color);
-        border-radius: 10px;
-        background-color: #fff8;
-    }
-}
-
-.entries {
-    padding: 10px;
-
-    &-entryForm {
-        &-param {
             &-users {
                 &-user {
                     &__label {
@@ -239,17 +111,320 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                 }
             }
 
-            &-cath, &-type, &-currency {
-                font-size: 25px;
-                width: 100%;
-                padding-left: 10px;
-                border: none;
-                outline: none;
+            &-colors {
+                &-color {
+                    box-sizing: border-box;
+                    border: 1px solid var(--inactive-color);
+                    border-radius: var(--block-radius);
+                }
             }
 
-            &-newType {
-                box-sizing: border-box;
+            &-actionButtons {
+                margin-top: 20px;
+            }
+
+            &_save, &_close {
+                border-left: 1px solid var(--main-border-color);
+                border-right: 1px solid var(--main-border-color);
+                padding: 5px 15px;
+                background-color: #0000000a;
+                font-size: 25px;
+            }
+        }
+
+        &-showFormButton {
+            padding: 10px;
+            border: 1px solid var(--inactive-color);
+            border-radius: 10px;
+            background-color: #fff8;
+        }
+    }
+
+    &-funds {
+        padding: 10px;
+
+        &-list {
+            &-item {
                 width: 100%;
+                height: fit-content;
+                
+                &__button {
+                    border: 1px solid var(--inactive-color);
+                    border-radius: var(--block-radius);
+                    overflow: hidden;
+                }
+
+                &-users {
+                    width: 20px;
+
+                    &_user {
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+
+                &-info {
+                    padding: 5px 5px 5px 10px;
+                    width: 100%;
+
+                    &_title {
+                        font-size: 25px;
+                    }
+
+                    &_sum {
+                        font-size: 20px;
+                        text-align: start;
+                    }
+                }
+            }
+        }
+
+        &-fundForm {
+            &__input {
+                box-sizing: border-box;
+                font-size: 20px;
+                padding: 5px 5px 5px 20px;
+                margin-bottom: 10px;
+                border-bottom: 1px solid var(--inactive-color);
+                border-top: 1px solid var(--inactive-color);
+                width: 100%;
+
+                &:focus {
+                    border-color: var(--main-border-color);
+                }
+            }
+
+            &_titleForColors {
+                font-size: 22px;
+                text-align: center;
+                margin-bottom: 10px;
+            }
+
+            &-colors {
+                &-color {
+                    box-sizing: border-box;
+                    border: 1px solid var(--inactive-color);
+                    border-radius: var(--block-radius);
+                }
+            }
+
+            &__button {
+                font-size: 25px;
+                margin: 10px;
+                padding: 5px 15px;
+                border-left: 1px solid var(--main-border-color);
+                border-right: 1px solid var(--main-border-color);
+                background-color: #0000000a;
+            }
+        }
+
+        &-showFormButton {
+            padding: 10px;
+            border: 1px solid var(--inactive-color);
+            border-radius: 10px;
+            background-color: #fff8;
+        }
+    }
+
+    &-entries {
+        padding: 10px;
+
+        &-entryForm {
+            &-param {
+                &-users {
+                    &-user {
+                        &__label {
+                            font-size: 25px;
+                        }
+                    }
+                }
+
+                &-cath, &-type, &-currency {
+                    font-size: 25px;
+                    width: 100%;
+                    padding-left: 10px;
+                    border: none;
+                    outline: none;
+                }
+
+                &-newType {
+                    box-sizing: border-box;
+                    width: 100%;
+                    font-size: 20px;
+                    padding: 5px 10px;
+                    border-top: 1px solid var(--inactive-color);
+                    border-bottom: 1px solid var(--inactive-color);
+
+                    &:focus {
+                        border-color: var(--main-border-color);
+                    }
+                }
+
+                &-sum {
+                    box-sizing: border-box;
+                    width: 100%;
+                    font-size: 20px;
+                    padding: 5px 15px;
+                    border-bottom: 1px solid var(--inactive-color);
+                    border-top: 1px solid var(--inactive-color);
+                }
+
+                &-currency {
+                    box-sizing: border-box;
+                    padding: 0;
+                    font-size: 25px;
+                    width: fit-content;
+                }
+
+                &__textarea {
+                    box-sizing: border-box;
+                    width: 100%;
+                    font-size: 20px;
+                    resize: none;
+                    border: none;
+                    background-color: #0001;
+                    outline: none;
+                    padding: 0 5px;
+                }
+
+                &_specialMarks {
+                    height: 100px;
+
+                    &::placeholder {
+                        text-align: center;
+                    }
+                }
+
+                &_description {
+                    height: 200px;
+                }
+            }
+
+            &__button {
+                color: var(--main-text-color);
+                font-size: 25px;
+                padding: 5px 20px;
+                border-left: 1px solid var(--main-border-color);
+                border-right: 1px solid var(--main-border-color);
+                margin: 10px;
+                background-color: #0000000a;
+            }
+        }
+
+        &-list {
+            &-date {
+                font-size: 25px;
+                text-align: center;
+            }
+
+            &-item {
+                border: 1px solid var(--inactive-color);
+                border-radius: var(--block-radius);
+                overflow: hidden;
+
+                &-userColors {
+                    box-sizing: border-box;
+                    width: 20px;
+                    height: 100%;
+
+                    > div {
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+
+                &-mainInfo {
+                    box-sizing: border-box;
+                    padding: 5px 10px 5px 20px;
+                    height: 100%;
+                    border-top-right-radius: calc(var(--block-radius) - 1px);
+                    border-bottom-right-radius: calc(var(--block-radius) - 1px);
+
+                    &_type {
+                        font-size: 25px;
+                        padding-right: 25px;
+                    }
+
+                    &__div {
+                        margin-top: 5px;
+                    }
+
+                    &_sum, &_time {
+                        font-size: 20px;
+                    }
+                }
+
+                &-recipientColors {
+                    height: 10px;
+                    width: fit-content;
+                    border-bottom-left-radius: 10px;
+                    overflow: hidden;
+
+                    &__div {
+                        width: 20px;
+                        height: 100%;
+                    }
+                }
+            }
+        }
+
+        &-showFormButton {
+            padding: 10px;
+            border: 1px solid var(--inactive-color);
+            border-radius: 10px;
+            background-color: #fff8;
+        }
+    }
+
+    &-settings {
+        &-modeSwitcher {
+            background-color: #fff;
+
+            &__button {
+                font-size: 20px;
+                width: 100%;
+                padding: 5px 0;
+                color: var(--inactive-color);
+                border-top: 1px solid var(--inactive-color);
+                border-left: 1px solid var(--inactive-color);
+
+                &:first-child {
+                    border-left: none;
+                }
+            }
+        }
+
+        &-parametersEditing, &-searchAndFilters {
+            &_switchButton {
+                width: 100%;
+                font-size: 20px;
+                border-bottom: 1px solid var(--inactive-color);
+                padding: 5px 0;
+                background: linear-gradient(180deg, #fff, #ccc);
+            }
+            
+            &_contentsArea {
+                padding: 5px;
+                border-bottom: 1px solid var(--inactive-color);
+            }
+        }
+
+        &-parametersEditing {
+            &_contentsArea {
+                padding: 10px;
+
+                &:last-of-type {
+                    border-bottom: none;
+                }
+            }
+
+            &__select {
+                font-size: 20px;
+                padding: 5px;
+                border: none;
+            }
+
+            &__input {
                 font-size: 20px;
                 padding: 5px 10px;
                 border-top: 1px solid var(--inactive-color);
@@ -260,318 +435,146 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                 }
             }
 
-            &-sum {
-                box-sizing: border-box;
-                width: 100%;
+            &__button {
+                color: var(--inactive-color);
                 font-size: 20px;
                 padding: 5px 15px;
-                border-bottom: 1px solid var(--inactive-color);
-                border-top: 1px solid var(--inactive-color);
+                border-left: 1px solid var(--inactive-color);
+                border-right: 1px solid var(--inactive-color);
+                background-color: #00000004;
+
+                &:focus, &:active {
+                    color: var(--main-text-color);
+                    background-color: #0000000a;
+                    border-color: var(--main-border-color);
+
+                    > svg {
+                        fill: var(--main-svg-color);
+                    }
+                }
+            }
+
+            &-common {
+                padding: 10px;
+                
+                &__button {
+                    color: #e33;
+                    font-size: 20px;
+                    padding: 10px;
+                    border: 1px solid #e33;
+                    border-radius: var(--block-radius);
+                    background-color: #fee;
+                }
+            }
+
+            &-filters {
+                &_setChosenAsDefault {
+                    width: fit-content;
+                    margin: auto;
+                }
+            }
+        }
+
+        &-searchAndFilters {
+            &_resetFilters {
+                font-size: 20px;
+                padding: 10px 20px;
+                border-left: 1px solid var(--main-border-color);
+                border-right: 1px solid var(--main-border-color);
+                width: fit-content;
+                margin: 10px auto;
+                background-color: #0000000a;
+            }
+
+            &__input {
+                font-size: 25px;
+                padding: 5px 5px 5px 15px;
+            }
+
+            &__label {
+                font-size: 25px;
+            }
+
+            &-types {
+                &__p {
+                    text-align: center;
+                    font-size: 20px;
+                    padding: 5px;
+                }
+
+                &-item {
+                    padding-left: 20px;
+                }
+            }
+
+            &-sum {
+                &__div {
+                    padding: 5px 10px;
+                }
+
+                &__input {
+                    box-sizing: border-box;
+                    width: 100%;
+                    border-top: 1px solid var(--inactive-color);
+                    border-bottom: 1px solid var(--inactive-color);
+                }
             }
 
             &-currency {
-                box-sizing: border-box;
-                padding: 0;
-                font-size: 25px;
-                width: fit-content;
-            }
+                &__label {
+                    font-size: 26px;
 
-            &__textarea {
-                box-sizing: border-box;
-                width: 100%;
-                font-size: 20px;
-                resize: none;
-                border: none;
-                background-color: #0001;
-                outline: none;
-                padding: 0 5px;
-            }
-
-            &_specialMarks {
-                height: 100px;
-
-                &::placeholder {
-                    text-align: center;
+                    &.kanji {
+                        font-size: 20px;
+                    }
                 }
             }
 
-            &_description {
-                height: 200px;
-            }
-        }
-
-        &__button {
-            color: var(--main-text-color);
-            font-size: 25px;
-            padding: 5px 20px;
-            border-left: 1px solid var(--main-border-color);
-            border-right: 1px solid var(--main-border-color);
-            margin: 10px;
-            background-color: #0000000a;
-        }
-    }
-
-    &-list {
-        &-date {
-            font-size: 25px;
-            text-align: center;
-        }
-
-        &-item {
-            border: 1px solid var(--inactive-color);
-            border-radius: var(--block-radius);
-            overflow: hidden;
-
-            &-userColors {
-                box-sizing: border-box;
-                width: 20px;
-                height: 100%;
-
-                > div {
-                    width: 100%;
-                    height: 100%;
-                }
-            }
-
-            &-mainInfo {
-                box-sizing: border-box;
-                padding: 5px 10px 5px 20px;
-                height: 100%;
-                border-top-right-radius: calc(var(--block-radius) - 1px);
-                border-bottom-right-radius: calc(var(--block-radius) - 1px);
-
-                &_type {
+            &-date, &-time {
+                &__label {
                     font-size: 25px;
-                    padding-right: 25px;
+                    padding-left: 10px;
+                    margin: auto 0;
                 }
 
-                &__div {
-                    margin-top: 5px;
+                &__input {
+                    margin-right: 10px;
+                    padding-left: 5px;
+                    border-top: 1px solid var(--inactive-color);
+                    border-bottom: 1px solid var(--inactive-color);
+                    color: var(--inactive-color);
                 }
+            }
 
-                &_sum, &_time {
-                    font-size: 20px;
+            &-time {
+                &__input {
+                    padding-left: 15px;
+                    padding-right: 15px;
                 }
             }
 
-            &-recipientColors {
-                height: 10px;
-                width: fit-content;
-                border-bottom-left-radius: 10px;
-                overflow: hidden;
-
-                &__div {
-                    width: 20px;
-                    height: 100%;
-                }
-            }
-        }
-    }
-
-    &-showFormButton {
-        padding: 10px;
-        border: 1px solid var(--inactive-color);
-        border-radius: 10px;
-        background-color: #fff8;
-    }
-}
-
-.settings {
-    &-modeSwitcher {
-        background-color: #fff;
-
-        &__button {
-            font-size: 20px;
-            width: 100%;
-            padding: 5px 0;
-            color: var(--inactive-color);
-            border-top: 1px solid var(--inactive-color);
-            border-left: 1px solid var(--inactive-color);
-
-            &:first-child {
-                border-left: none;
-            }
-        }
-    }
-
-    &-parametersEditing, &-searchAndFilters {
-        &_switchButton {
-            width: 100%;
-            font-size: 20px;
-            border-bottom: 1px solid var(--inactive-color);
-            padding: 5px 0;
-            background: linear-gradient(180deg, #fff, #ccc);
-        }
-        
-        &_contentsArea {
-            padding: 5px;
-            border-bottom: 1px solid var(--inactive-color);
-        }
-    }
-
-    &-parametersEditing {
-        &_contentsArea {
-            padding: 10px;
-
-            &:last-of-type {
+            &-date &_contentsArea {
                 border-bottom: none;
             }
-        }
-
-        &__select {
-            font-size: 20px;
-            padding: 5px;
-            border: none;
-        }
-
-        &__input {
-            font-size: 20px;
-            padding: 5px 10px;
-            border-top: 1px solid var(--inactive-color);
-            border-bottom: 1px solid var(--inactive-color);
-
-            &:focus {
-                border-color: var(--main-border-color);
-            }
-        }
-
-        &__button {
-            color: var(--inactive-color);
-            font-size: 20px;
-            padding: 5px 15px;
-            border-left: 1px solid var(--inactive-color);
-            border-right: 1px solid var(--inactive-color);
-            background-color: #00000004;
-
-            &:focus, &:active {
-                color: var(--main-text-color);
-                background-color: #0000000a;
-                border-color: var(--main-border-color);
-
-                > svg {
-                    fill: var(--main-svg-color);
-                }
-            }
-        }
-
-        &-common {
-            padding: 10px;
-            
-            &__button {
-                color: #e33;
-                font-size: 20px;
-                padding: 10px;
-                border: 1px solid #e33;
-                border-radius: var(--block-radius);
-                background-color: #fee;
-            }
-        }
-
-        &-filters {
-            &_setChosenAsDefault {
-                width: fit-content;
-                margin: auto;
-            }
-        }
-    }
-
-    &-searchAndFilters {
-        &_resetFilters {
-            font-size: 20px;
-            padding: 10px 20px;
-            border-left: 1px solid var(--main-border-color);
-            border-right: 1px solid var(--main-border-color);
-            width: fit-content;
-            margin: 10px auto;
-            background-color: #0000000a;
-        }
-
-        &__input {
-            font-size: 25px;
-            padding: 5px 5px 5px 15px;
-        }
-
-        &__label {
-            font-size: 25px;
-        }
-
-        &-types {
-            &__p {
-                text-align: center;
-                font-size: 20px;
-                padding: 5px;
-            }
-
-            &-item {
-                padding-left: 20px;
-            }
-        }
-
-        &-sum {
-            &__div {
-                padding: 5px 10px;
-            }
-
-            &__input {
-                box-sizing: border-box;
-                width: 100%;
-                border-top: 1px solid var(--inactive-color);
-                border-bottom: 1px solid var(--inactive-color);
-            }
-        }
-
-        &-currency {
-            &__label {
-                font-size: 26px;
-
-                &.kanji {
-                    font-size: 20px;
-                }
-            }
-        }
-
-        &-date, &-time {
-            &__label {
-                font-size: 25px;
-                padding-left: 10px;
-                margin: auto 0;
-            }
-
-            &__input {
-                margin-right: 10px;
-                padding-left: 5px;
-                border-top: 1px solid var(--inactive-color);
-                border-bottom: 1px solid var(--inactive-color);
-                color: var(--inactive-color);
-            }
-        }
-
-        &-time {
-            &__input {
-                padding-left: 15px;
-                padding-right: 15px;
-            }
-        }
-
-        &-date &_contentsArea {
-            border-bottom: none;
         }
     }
 }
 
 .switcherBar {
-    &__button {
-        background-color: #fff;
-        border-top: 1px solid var(--inactive-color);
-        border-left: 1px solid var(--inactive-color);
-
-        &:first-child {
-            border-left: none;
+    &-main {
+        &__button {
+            background-color: #fff;
+            border-top: 1px solid var(--inactive-color);
+            border-left: 1px solid var(--inactive-color);
+            
+            &:first-child {
+                border-left: none;
+            }
         }
-    }
-
-    &__svg {
-        padding: 10px;
+        
+        &__svg {
+            padding: 10px;
+        }
     }
 }
 

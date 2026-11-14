@@ -38,7 +38,7 @@ class CloseForm {
 }
 
 document.addEventListener("DOMContentLoaded", function() {
-    let goals = new CloseForm(".goals-goalForm", ".goals-showFormButton", ".goals-list", ".goals .FormElements-buttonsBlock_close");
-    let funds = new CloseForm(".funds-fundForm", ".funds-showFormButton", ".funds-list", ".funds .FormElements-buttonsBlock_close");
-    let entries = new CloseForm(".entries-entryForm", ".entries-showFormButton", ".entries-list", ".entries-entryForm_close");
+    let goals = new CloseForm(".main-goals-goalForm", ".main-goals-showFormButton", ".main-goals-list", ".main-goals .FormElements-buttonsBlock_close");
+    let funds = new CloseForm(".main-funds-fundForm", ".main-funds-showFormButton", ".main-funds-list", ".main-funds .FormElements-buttonsBlock_close");
+    let entries = new CloseForm(".main-entries-entryForm", ".main-entries-showFormButton", ".main-entries-list", ".main-entries-entryForm_close");
 });

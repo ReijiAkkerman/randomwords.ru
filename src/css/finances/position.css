@@ -62,273 +62,270 @@ body > .main > .tabWindow {
   z-index: 1;
 }
 
-.goals-list {
+.main-goals-list {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.goals-list-item {
+.main-goals-list-item {
   display: flex;
   flex-direction: column;
 }
-.goals-list-item-data {
+.main-goals-list-item-data {
   display: flex;
 }
-.goals-list-item-data-users {
+.main-goals-list-item-data-users {
   display: flex;
   flex-direction: column;
 }
-.goals-list-item-progressBar_total {
+.main-goals-list-item-progressBar_total {
   box-sizing: border-box;
   height: 100%;
   width: 100%;
 }
-.goals-list-item-progressBar_completed {
+.main-goals-list-item-progressBar_completed {
   box-sizing: border-box;
   position: static;
   height: 100%;
 }
-.goals-goalForm__form {
+.main-goals-goalForm__form {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.goals-goalForm__div {
+.main-goals-goalForm__div {
   display: flex;
   justify-content: start;
   gap: 20px;
 }
-.goals-goalForm-users {
+.main-goals-goalForm-users {
   display: flex;
   justify-content: space-evenly;
   gap: 20px;
 }
-.goals-goalForm-actionButtons {
+.main-goals-goalForm-actionButtons {
   display: flex;
   justify-content: center;
   gap: 20px;
 }
-.goals-goalForm-colors {
+.main-goals-goalForm-colors {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 10px;
   height: 120px;
 }
-.goals-goalForm-colors-color {
+.main-goals-goalForm-colors-color {
   width: 100%;
   height: 100%;
 }
-.goals-showFormButton {
+.main-goals-showFormButton {
   position: fixed;
   bottom: 70px;
   right: 20px;
 }
-
-.funds-list {
+.main-funds-list {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.funds-list-item {
+.main-funds-list-item {
   display: flex;
   gap: 5px;
 }
-.funds-list-item-users {
+.main-funds-list-item-users {
   display: flex;
   flex-direction: column;
 }
-.funds-fundForm__form {
+.main-funds-fundForm__form {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.funds-fundForm-colors {
+.main-funds-fundForm-colors {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 10px;
   height: 120px;
 }
-.funds-fundForm-colors-color {
+.main-funds-fundForm-colors-color {
   width: 100%;
   height: 100%;
 }
-.funds-fundForm-actionButtons {
+.main-funds-fundForm-actionButtons {
   display: flex;
   justify-content: center;
 }
-.funds-showFormButton {
+.main-funds-showFormButton {
   position: fixed;
   bottom: 70px;
   right: 20px;
 }
-
-.entries-entryForm__form {
+.main-entries-entryForm__form {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.entries-entryForm-param-users {
+.main-entries-entryForm-param-users {
   display: flex;
   justify-content: space-around;
 }
-.entries-entryForm-param__div {
+.main-entries-entryForm-param__div {
   display: flex;
   justify-content: center;
   gap: 5px;
   width: calc(100% - 20px);
   margin: 5px 10px;
 }
-.entries-entryForm-actionButtons {
+.main-entries-entryForm-actionButtons {
   display: flex;
   justify-content: center;
 }
-.entries-list {
+.main-entries-list {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.entries-list-item {
+.main-entries-list-item {
   display: flex;
   justify-content: start;
   width: 100%;
   height: 75px;
 }
-.entries-list-item-userColors {
+.main-entries-list-item-userColors {
   display: flex;
   flex-direction: column;
 }
-.entries-list-item-mainInfo {
+.main-entries-list-item-mainInfo {
   width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
 }
-.entries-list-item-mainInfo__div {
+.main-entries-list-item-mainInfo__div {
   display: flex;
   justify-content: space-between;
   width: 100%;
 }
-.entries-list-item-recipientColors {
+.main-entries-list-item-recipientColors {
   display: flex;
   position: absolute;
   flex-direction: row-reverse;
   right: 0px;
 }
-.entries-showFormButton {
+.main-entries-showFormButton {
   position: fixed;
   bottom: 70px;
   right: 20px;
 }
-
-.settings {
+.main-settings {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
-.settings-modeSwitcher {
+.main-settings-modeSwitcher {
   display: flex;
   justify-content: start;
   position: sticky;
   bottom: 0;
   z-index: 1;
 }
-.settings-parametersEditing {
+.main-settings-parametersEditing {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   height: 100%;
   overflow-y: auto;
 }
-.settings-parametersEditing_contentsArea {
+.main-settings-parametersEditing_contentsArea {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.settings-parametersEditing-common {
+.main-settings-parametersEditing-common {
   display: flex;
   justify-content: center;
   gap: 10px;
 }
-.settings-parametersEditing-users-actions {
+.main-settings-parametersEditing-users-actions {
   display: flex;
   justify-content: center;
   gap: 10px;
 }
-.settings-parametersEditing-types-actions {
+.main-settings-parametersEditing-types-actions {
   display: flex;
   justify-content: center;
   gap: 10px;
 }
-.settings-parametersEditing-search__p {
+.main-settings-parametersEditing-search__p {
   font-size: 25px;
   text-align: center;
 }
-.settings-parametersEditing-search__div {
+.main-settings-parametersEditing-search__div {
   padding-left: 20px;
 }
-.settings-parametersEditing-search__label {
+.main-settings-parametersEditing-search__label {
   font-size: 22px;
 }
-.settings-searchAndFilters {
+.main-settings-searchAndFilters {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   height: 100%;
   overflow-y: auto;
 }
-.settings-searchAndFilters-cathegories__div {
+.main-settings-searchAndFilters-cathegories__div {
   display: flex;
   justify-content: center;
   gap: 30px;
 }
-.settings-searchAndFilters-users__div, .settings-searchAndFilters-recipients__div {
+.main-settings-searchAndFilters-users__div, .main-settings-searchAndFilters-recipients__div {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 30px;
   row-gap: 10px;
 }
-.settings-searchAndFilters-users_firstItem, .settings-searchAndFilters-recipients_firstItem {
+.main-settings-searchAndFilters-users_firstItem, .main-settings-searchAndFilters-recipients_firstItem {
   justify-self: end;
 }
-.settings-searchAndFilters-users_lastItem, .settings-searchAndFilters-recipients_lastItem {
+.main-settings-searchAndFilters-users_lastItem, .main-settings-searchAndFilters-recipients_lastItem {
   justify-self: start;
 }
-.settings-searchAndFilters-sum__div {
+.main-settings-searchAndFilters-sum__div {
   display: flex;
   justify-content: center;
   gap: 20px;
 }
-.settings-searchAndFilters-currency__div {
+.main-settings-searchAndFilters-currency__div {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 30px;
   row-gap: 10px;
 }
-.settings-searchAndFilters-currency_firstItem {
+.main-settings-searchAndFilters-currency_firstItem {
   justify-self: end;
 }
-.settings-searchAndFilters-currency_lastItem {
+.main-settings-searchAndFilters-currency_lastItem {
   justify-self: start;
 }
-.settings-searchAndFilters-date__div, .settings-searchAndFilters-time__div {
+.main-settings-searchAndFilters-date__div, .main-settings-searchAndFilters-time__div {
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
-.settings-searchAndFilters--date__div, .settings-searchAndFilters--time__div {
+.main-settings-searchAndFilters--date__div, .main-settings-searchAndFilters--time__div {
   display: flex;
   justify-content: space-between;
 }
 
-.switcherBar {
+.switcherBar-main {
   display: flex;
   justify-content: space-between;
   z-index: 10;
   bottom: 0;
   width: 100%;
 }
-.switcherBar__button {
+.switcherBar-main__button {
   box-sizing: border-box;
   width: 100%;
   height: 100%;

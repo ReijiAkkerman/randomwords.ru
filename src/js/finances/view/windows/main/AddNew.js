@@ -30,7 +30,7 @@ class AddNew {
 }
 
 document.addEventListener("DOMContentLoaded", function() {
-    let goals = new AddNew(".goals-showFormButton", ".goals-list", ".goals-goalForm");
-    let funds = new AddNew(".funds-showFormButton", ".funds-list", ".funds-fundForm");
-    let entries = new AddNew(".entries-showFormButton", ".entries-list", ".entries-entryForm");
+    let goals = new AddNew(".main-goals-showFormButton", ".main-goals-list", ".main-goals-goalForm");
+    let funds = new AddNew(".main-funds-showFormButton", ".main-funds-list", ".main-funds-fundForm");
+    let entries = new AddNew(".main-entries-showFormButton", ".main-entries-list", ".main-entries-entryForm");
 });

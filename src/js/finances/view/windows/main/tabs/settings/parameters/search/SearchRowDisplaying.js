@@ -40,7 +40,7 @@ class SearchRowDisplaying {
 
 document.addEventListener("DOMContentLoaded", function() {
     let sections = ["goals", "funds", "entries"];
-    let checkbox_inputs = document.querySelectorAll(".settings-parametersEditing-search__input");
+    let checkbox_inputs = document.querySelectorAll(".main-settings-parametersEditing-search__input");
     let objects_for_checkbox_inputs = new Array(checkbox_inputs.length);
     for(let i = 0; i < checkbox_inputs.length; i++) {
         objects_for_checkbox_inputs[i] = new SearchRowDisplaying(`.FormElements-sortingBar_${sections[i]}`);

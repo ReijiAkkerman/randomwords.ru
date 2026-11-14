@@ -83,125 +83,124 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   padding: 5px;
 }
 
-.goals-list {
+.main-goals-list {
   padding: 10px;
 }
-.goals-list-item__button {
+.main-goals-list-item__button {
   border: 1px solid var(--inactive-color);
   border-radius: var(--block-radius);
   overflow: hidden;
 }
-.goals-list-item-data {
+.main-goals-list-item-data {
   width: 100%;
   height: 100%;
 }
-.goals-list-item-data_title {
+.main-goals-list-item-data_title {
   font-size: 25px;
 }
-.goals-list-item-data-users {
+.main-goals-list-item-data-users {
   box-sizing: border-box;
   width: 20px;
 }
-.goals-list-item-data-users_user {
+.main-goals-list-item-data-users_user {
   height: 100%;
   width: 100%;
 }
-.goals-list-item-data__div {
+.main-goals-list-item-data__div {
   width: 100%;
 }
-.goals-list-item-data-progress__p {
+.main-goals-list-item-data-progress__p {
   font-size: 20px;
   text-align: start;
   padding: 5px 5px 5px 15px;
 }
-.goals-list-item-progressBar {
+.main-goals-list-item-progressBar {
   width: 100%;
   height: 10px;
 }
-.goals-list-item-progressBar_total {
+.main-goals-list-item-progressBar_total {
   background-color: var(--inactive-color);
 }
-.goals-list-item-progressBar_completed {
+.main-goals-list-item-progressBar_completed {
   background-color: #66f;
 }
-.goals-goalForm {
+.main-goals-goalForm {
   padding: 10px;
 }
-.goals-goalForm__input {
+.main-goals-goalForm__input {
   font-size: 20px;
   border-top: 1px solid var(--main-border-color);
   border-bottom: 1px solid var(--main-border-color);
   padding: 5px 5px 5px 15px;
 }
-.goals-goalForm__input[name=sum] {
+.main-goals-goalForm__input[name=sum] {
   width: 100%;
 }
-.goals-goalForm__select {
+.main-goals-goalForm__select {
   font-size: 25px;
 }
-.goals-goalForm__option {
+.main-goals-goalForm__option {
   font-size: 25px;
 }
-.goals-goalForm_paramName {
+.main-goals-goalForm_paramName {
   font-size: 25px;
   text-align: center;
 }
-.goals-goalForm-users-user__label {
+.main-goals-goalForm-users-user__label {
   font-size: 25px;
 }
-.goals-goalForm-colors-color {
+.main-goals-goalForm-colors-color {
   box-sizing: border-box;
   border: 1px solid var(--inactive-color);
   border-radius: var(--block-radius);
 }
-.goals-goalForm-actionButtons {
+.main-goals-goalForm-actionButtons {
   margin-top: 20px;
 }
-.goals-goalForm_save, .goals-goalForm_close {
+.main-goals-goalForm_save, .main-goals-goalForm_close {
   border-left: 1px solid var(--main-border-color);
   border-right: 1px solid var(--main-border-color);
   padding: 5px 15px;
   background-color: rgba(0, 0, 0, 0.0392156863);
   font-size: 25px;
 }
-.goals-showFormButton {
+.main-goals-showFormButton {
   padding: 10px;
   border: 1px solid var(--inactive-color);
   border-radius: 10px;
   background-color: rgba(255, 255, 255, 0.5333333333);
 }
-
-.funds {
+.main-funds {
   padding: 10px;
 }
-.funds-list-item {
+.main-funds-list-item {
   width: 100%;
   height: fit-content;
 }
-.funds-list-item__button {
+.main-funds-list-item__button {
   border: 1px solid var(--inactive-color);
   border-radius: var(--block-radius);
   overflow: hidden;
 }
-.funds-list-item-users {
+.main-funds-list-item-users {
   width: 20px;
 }
-.funds-list-item-users_user {
+.main-funds-list-item-users_user {
   width: 100%;
   height: 100%;
 }
-.funds-list-item-info {
+.main-funds-list-item-info {
   padding: 5px 5px 5px 10px;
   width: 100%;
 }
-.funds-list-item-info_title {
+.main-funds-list-item-info_title {
   font-size: 25px;
 }
-.funds-list-item-info_sum {
+.main-funds-list-item-info_sum {
   font-size: 20px;
   text-align: start;
 }
-.funds-fundForm__input {
+.main-funds-fundForm__input {
   box-sizing: border-box;
   font-size: 20px;
   padding: 5px 5px 5px 20px;
@@ -210,20 +209,20 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-top: 1px solid var(--inactive-color);
   width: 100%;
 }
-.funds-fundForm__input:focus {
+.main-funds-fundForm__input:focus {
   border-color: var(--main-border-color);
 }
-.funds-fundForm_titleForColors {
+.main-funds-fundForm_titleForColors {
   font-size: 22px;
   text-align: center;
   margin-bottom: 10px;
 }
-.funds-fundForm-colors-color {
+.main-funds-fundForm-colors-color {
   box-sizing: border-box;
   border: 1px solid var(--inactive-color);
   border-radius: var(--block-radius);
 }
-.funds-fundForm__button {
+.main-funds-fundForm__button {
   font-size: 25px;
   margin: 10px;
   padding: 5px 15px;
@@ -231,27 +230,26 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-right: 1px solid var(--main-border-color);
   background-color: rgba(0, 0, 0, 0.0392156863);
 }
-.funds-showFormButton {
+.main-funds-showFormButton {
   padding: 10px;
   border: 1px solid var(--inactive-color);
   border-radius: 10px;
   background-color: rgba(255, 255, 255, 0.5333333333);
 }
-
-.entries {
+.main-entries {
   padding: 10px;
 }
-.entries-entryForm-param-users-user__label {
+.main-entries-entryForm-param-users-user__label {
   font-size: 25px;
 }
-.entries-entryForm-param-cath, .entries-entryForm-param-type, .entries-entryForm-param-currency {
+.main-entries-entryForm-param-cath, .main-entries-entryForm-param-type, .main-entries-entryForm-param-currency {
   font-size: 25px;
   width: 100%;
   padding-left: 10px;
   border: none;
   outline: none;
 }
-.entries-entryForm-param-newType {
+.main-entries-entryForm-param-newType {
   box-sizing: border-box;
   width: 100%;
   font-size: 20px;
@@ -259,10 +257,10 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-top: 1px solid var(--inactive-color);
   border-bottom: 1px solid var(--inactive-color);
 }
-.entries-entryForm-param-newType:focus {
+.main-entries-entryForm-param-newType:focus {
   border-color: var(--main-border-color);
 }
-.entries-entryForm-param-sum {
+.main-entries-entryForm-param-sum {
   box-sizing: border-box;
   width: 100%;
   font-size: 20px;
@@ -270,13 +268,13 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-bottom: 1px solid var(--inactive-color);
   border-top: 1px solid var(--inactive-color);
 }
-.entries-entryForm-param-currency {
+.main-entries-entryForm-param-currency {
   box-sizing: border-box;
   padding: 0;
   font-size: 25px;
   width: fit-content;
 }
-.entries-entryForm-param__textarea {
+.main-entries-entryForm-param__textarea {
   box-sizing: border-box;
   width: 100%;
   font-size: 20px;
@@ -286,16 +284,16 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   outline: none;
   padding: 0 5px;
 }
-.entries-entryForm-param_specialMarks {
+.main-entries-entryForm-param_specialMarks {
   height: 100px;
 }
-.entries-entryForm-param_specialMarks::placeholder {
+.main-entries-entryForm-param_specialMarks::placeholder {
   text-align: center;
 }
-.entries-entryForm-param_description {
+.main-entries-entryForm-param_description {
   height: 200px;
 }
-.entries-entryForm__button {
+.main-entries-entryForm__button {
   color: var(--main-text-color);
   font-size: 25px;
   padding: 5px 20px;
@@ -304,62 +302,61 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   margin: 10px;
   background-color: rgba(0, 0, 0, 0.0392156863);
 }
-.entries-list-date {
+.main-entries-list-date {
   font-size: 25px;
   text-align: center;
 }
-.entries-list-item {
+.main-entries-list-item {
   border: 1px solid var(--inactive-color);
   border-radius: var(--block-radius);
   overflow: hidden;
 }
-.entries-list-item-userColors {
+.main-entries-list-item-userColors {
   box-sizing: border-box;
   width: 20px;
   height: 100%;
 }
-.entries-list-item-userColors > div {
+.main-entries-list-item-userColors > div {
   width: 100%;
   height: 100%;
 }
-.entries-list-item-mainInfo {
+.main-entries-list-item-mainInfo {
   box-sizing: border-box;
   padding: 5px 10px 5px 20px;
   height: 100%;
   border-top-right-radius: calc(var(--block-radius) - 1px);
   border-bottom-right-radius: calc(var(--block-radius) - 1px);
 }
-.entries-list-item-mainInfo_type {
+.main-entries-list-item-mainInfo_type {
   font-size: 25px;
   padding-right: 25px;
 }
-.entries-list-item-mainInfo__div {
+.main-entries-list-item-mainInfo__div {
   margin-top: 5px;
 }
-.entries-list-item-mainInfo_sum, .entries-list-item-mainInfo_time {
+.main-entries-list-item-mainInfo_sum, .main-entries-list-item-mainInfo_time {
   font-size: 20px;
 }
-.entries-list-item-recipientColors {
+.main-entries-list-item-recipientColors {
   height: 10px;
   width: fit-content;
   border-bottom-left-radius: 10px;
   overflow: hidden;
 }
-.entries-list-item-recipientColors__div {
+.main-entries-list-item-recipientColors__div {
   width: 20px;
   height: 100%;
 }
-.entries-showFormButton {
+.main-entries-showFormButton {
   padding: 10px;
   border: 1px solid var(--inactive-color);
   border-radius: 10px;
   background-color: rgba(255, 255, 255, 0.5333333333);
 }
-
-.settings-modeSwitcher {
+.main-settings-modeSwitcher {
   background-color: #fff;
 }
-.settings-modeSwitcher__button {
+.main-settings-modeSwitcher__button {
   font-size: 20px;
   width: 100%;
   padding: 5px 0;
@@ -367,41 +364,41 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-top: 1px solid var(--inactive-color);
   border-left: 1px solid var(--inactive-color);
 }
-.settings-modeSwitcher__button:first-child {
+.main-settings-modeSwitcher__button:first-child {
   border-left: none;
 }
-.settings-parametersEditing_switchButton, .settings-searchAndFilters_switchButton {
+.main-settings-parametersEditing_switchButton, .main-settings-searchAndFilters_switchButton {
   width: 100%;
   font-size: 20px;
   border-bottom: 1px solid var(--inactive-color);
   padding: 5px 0;
   background: linear-gradient(180deg, #fff, #ccc);
 }
-.settings-parametersEditing_contentsArea, .settings-searchAndFilters_contentsArea {
+.main-settings-parametersEditing_contentsArea, .main-settings-searchAndFilters_contentsArea {
   padding: 5px;
   border-bottom: 1px solid var(--inactive-color);
 }
-.settings-parametersEditing_contentsArea {
+.main-settings-parametersEditing_contentsArea {
   padding: 10px;
 }
-.settings-parametersEditing_contentsArea:last-of-type {
+.main-settings-parametersEditing_contentsArea:last-of-type {
   border-bottom: none;
 }
-.settings-parametersEditing__select {
+.main-settings-parametersEditing__select {
   font-size: 20px;
   padding: 5px;
   border: none;
 }
-.settings-parametersEditing__input {
+.main-settings-parametersEditing__input {
   font-size: 20px;
   padding: 5px 10px;
   border-top: 1px solid var(--inactive-color);
   border-bottom: 1px solid var(--inactive-color);
 }
-.settings-parametersEditing__input:focus {
+.main-settings-parametersEditing__input:focus {
   border-color: var(--main-border-color);
 }
-.settings-parametersEditing__button {
+.main-settings-parametersEditing__button {
   color: var(--inactive-color);
   font-size: 20px;
   padding: 5px 15px;
@@ -409,18 +406,18 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-right: 1px solid var(--inactive-color);
   background-color: rgba(0, 0, 0, 0.0156862745);
 }
-.settings-parametersEditing__button:focus, .settings-parametersEditing__button:active {
+.main-settings-parametersEditing__button:focus, .main-settings-parametersEditing__button:active {
   color: var(--main-text-color);
   background-color: rgba(0, 0, 0, 0.0392156863);
   border-color: var(--main-border-color);
 }
-.settings-parametersEditing__button:focus > svg, .settings-parametersEditing__button:active > svg {
+.main-settings-parametersEditing__button:focus > svg, .main-settings-parametersEditing__button:active > svg {
   fill: var(--main-svg-color);
 }
-.settings-parametersEditing-common {
+.main-settings-parametersEditing-common {
   padding: 10px;
 }
-.settings-parametersEditing-common__button {
+.main-settings-parametersEditing-common__button {
   color: #e33;
   font-size: 20px;
   padding: 10px;
@@ -428,11 +425,11 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-radius: var(--block-radius);
   background-color: #fee;
 }
-.settings-parametersEditing-filters_setChosenAsDefault {
+.main-settings-parametersEditing-filters_setChosenAsDefault {
   width: fit-content;
   margin: auto;
 }
-.settings-searchAndFilters_resetFilters {
+.main-settings-searchAndFilters_resetFilters {
   font-size: 20px;
   padding: 10px 20px;
   border-left: 1px solid var(--main-border-color);
@@ -441,65 +438,65 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   margin: 10px auto;
   background-color: rgba(0, 0, 0, 0.0392156863);
 }
-.settings-searchAndFilters__input {
+.main-settings-searchAndFilters__input {
   font-size: 25px;
   padding: 5px 5px 5px 15px;
 }
-.settings-searchAndFilters__label {
+.main-settings-searchAndFilters__label {
   font-size: 25px;
 }
-.settings-searchAndFilters-types__p {
+.main-settings-searchAndFilters-types__p {
   text-align: center;
   font-size: 20px;
   padding: 5px;
 }
-.settings-searchAndFilters-types-item {
+.main-settings-searchAndFilters-types-item {
   padding-left: 20px;
 }
-.settings-searchAndFilters-sum__div {
+.main-settings-searchAndFilters-sum__div {
   padding: 5px 10px;
 }
-.settings-searchAndFilters-sum__input {
+.main-settings-searchAndFilters-sum__input {
   box-sizing: border-box;
   width: 100%;
   border-top: 1px solid var(--inactive-color);
   border-bottom: 1px solid var(--inactive-color);
 }
-.settings-searchAndFilters-currency__label {
+.main-settings-searchAndFilters-currency__label {
   font-size: 26px;
 }
-.settings-searchAndFilters-currency__label.kanji {
+.main-settings-searchAndFilters-currency__label.kanji {
   font-size: 20px;
 }
-.settings-searchAndFilters-date__label, .settings-searchAndFilters-time__label {
+.main-settings-searchAndFilters-date__label, .main-settings-searchAndFilters-time__label {
   font-size: 25px;
   padding-left: 10px;
   margin: auto 0;
 }
-.settings-searchAndFilters-date__input, .settings-searchAndFilters-time__input {
+.main-settings-searchAndFilters-date__input, .main-settings-searchAndFilters-time__input {
   margin-right: 10px;
   padding-left: 5px;
   border-top: 1px solid var(--inactive-color);
   border-bottom: 1px solid var(--inactive-color);
   color: var(--inactive-color);
 }
-.settings-searchAndFilters-time__input {
+.main-settings-searchAndFilters-time__input {
   padding-left: 15px;
   padding-right: 15px;
 }
-.settings-searchAndFilters-date .settings-searchAndFilters_contentsArea {
+.main-settings-searchAndFilters-date .main-settings-searchAndFilters_contentsArea {
   border-bottom: none;
 }
 
-.switcherBar__button {
+.switcherBar-main__button {
   background-color: #fff;
   border-top: 1px solid var(--inactive-color);
   border-left: 1px solid var(--inactive-color);
 }
-.switcherBar__button:first-child {
+.switcherBar-main__button:first-child {
   border-left: none;
 }
-.switcherBar__svg {
+.switcherBar-main__svg {
   padding: 10px;
 }
 

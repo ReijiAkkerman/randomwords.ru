@@ -2,7 +2,6 @@ import {CSS_STYLES} from "/src/js/finances/view/CSS_STYLES.js";
 
 class TabSwitcher {
     static earlier_selected_button;
-    static #bar = document.querySelector(".switcherBar");
 
     #button;
     #window;
@@ -45,7 +44,7 @@ class TabSwitcher {
     #highlightSvg() {
         let svg = this.#button.querySelector("svg.svg-stroke");
         if(svg === null) {
-            svg = this.#button.querySelector("svg.switcherBar__svg");
+            svg = this.#button.querySelector("svg.switcherBar-main__svg");
             svg.style.fill = this.#button_color;
         }
         else svg.style.stroke = this.#button_color;
@@ -54,7 +53,7 @@ class TabSwitcher {
     #unhighlightSvg() {
         let svg = this.#button.querySelector("svg.svg-stroke");
         if(svg === null) {
-            svg = this.#button.querySelector("svg.switcherBar__svg");
+            svg = this.#button.querySelector("svg.switcherBar-main__svg");
             svg.style.fill = "";
         }
         else svg.style.stroke = "";
@@ -77,8 +76,8 @@ var goals, funds, entries, settings;
 export {TabSwitcher};
 
 document.addEventListener("DOMContentLoaded", function() {
-    goals = new TabSwitcher(".switcherBar-goals", ".tabWindow.goals");
-    funds = new TabSwitcher(".switcherBar-funds", ".tabWindow.funds");
-    entries = new TabSwitcher(".switcherBar-entries", ".tabWindow.entries", CSS_STYLES.getMainTextColor());
-    settings = new TabSwitcher(".switcherBar-settings", ".tabWindow.settings", CSS_STYLES.getMainTextColor());
+    goals = new TabSwitcher(".switcherBar-main-goals", ".tabWindow.main-goals");
+    funds = new TabSwitcher(".switcherBar-main-funds", ".tabWindow.main-funds");
+    entries = new TabSwitcher(".switcherBar-main-entries", ".tabWindow.main-entries", CSS_STYLES.getMainTextColor());
+    settings = new TabSwitcher(".switcherBar-main-settings", ".tabWindow.main-settings", CSS_STYLES.getMainTextColor());
 });

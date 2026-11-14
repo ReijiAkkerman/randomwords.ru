@@ -32,359 +32,363 @@ body {
     z-index: 1;
 }
 
-.goals {
-    &-list {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-
-        &-item {
+.main {
+    &-goals {
+        &-list {
             display: flex;
             flex-direction: column;
+            gap: 10px;
 
-            &-data {
+            &-item {
                 display: flex;
+                flex-direction: column;
+
+                &-data {
+                    display: flex;
+
+                    &-users {
+                        display: flex;
+                        flex-direction: column;
+                    }
+                }
+
+                &-progressBar {
+                    &_total {
+                        box-sizing: border-box;
+                        height: 100%;
+                        width: 100%;
+                    }
+
+                    &_completed {
+                        box-sizing: border-box;
+                        position: static;
+                        height: 100%;
+                    }
+                }
+            }
+        }
+
+        &-goalForm {
+            &__form {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            &__div {
+                display: flex;
+                justify-content: start;
+                gap: 20px;
+            }
+
+            &-users {
+                display: flex;
+                justify-content: space-evenly;
+                gap: 20px;
+            }
+
+            &-actionButtons {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            &-colors {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 10px;
+                height: 120px;
+
+                &-color {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+        }
+
+        &-showFormButton {
+            position: fixed;
+            bottom: 70px;
+            right: 20px;
+        }
+    }
+
+    &-funds {
+        &-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            &-item {
+                display: flex;
+                gap: 5px;
 
                 &-users {
                     display: flex;
                     flex-direction: column;
                 }
             }
-
-            &-progressBar {
-                &_total {
-                    box-sizing: border-box;
-                    height: 100%;
-                    width: 100%;
-                }
-
-                &_completed {
-                    box-sizing: border-box;
-                    position: static;
-                    height: 100%;
-                }
-            }
-        }
-    }
-
-    &-goalForm {
-        &__form {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
         }
 
-        &__div {
-            display: flex;
-            justify-content: start;
-            gap: 20px;
-        }
-
-        &-users {
-            display: flex;
-            justify-content: space-evenly;
-            gap: 20px;
-        }
-
-        &-actionButtons {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-        }
-
-        &-colors {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 10px;
-            height: 120px;
-
-            &-color {
-                width: 100%;
-                height: 100%;
-            }
-        }
-    }
-
-    &-showFormButton {
-        position: fixed;
-        bottom: 70px;
-        right: 20px;
-    }
-}
-
-.funds {
-    &-list {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-
-        &-item {
-            display: flex;
-            gap: 5px;
-
-            &-users {
+        &-fundForm {
+            &__form {
                 display: flex;
                 flex-direction: column;
-            }
-        }
-    }
-
-    &-fundForm {
-        &__form {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        &-colors {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 10px;
-            height: 120px;
-
-            &-color {
-                width: 100%;
-                height: 100%;
-            }
-        }
-
-        &-actionButtons {
-            display: flex;
-            justify-content: center;
-        }
-    }
-
-    &-showFormButton {
-        position: fixed;
-        bottom: 70px;
-        right: 20px;
-    }
-}
-
-.entries {
-    &-entryForm {
-        &__form {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        &-param {
-            &-users {
-                display: flex;
-                justify-content: space-around;
+                gap: 10px;
             }
 
-            &__div {
+            &-colors {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 10px;
+                height: 120px;
+
+                &-color {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+
+            &-actionButtons {
                 display: flex;
                 justify-content: center;
-                gap: 5px;
-                width: calc(100% - 20px);
-                margin: 5px 10px;
             }
         }
 
-        &-actionButtons {
-            display: flex;
-            justify-content: center;
+        &-showFormButton {
+            position: fixed;
+            bottom: 70px;
+            right: 20px;
         }
     }
 
-    &-list {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-
-        &-item {
-            display: flex;
-            justify-content: start;
-            width: 100%;
-            height: 75px;
-
-            &-userColors {
+    &-entries {
+        &-entryForm {
+            &__form {
                 display: flex;
                 flex-direction: column;
+                gap: 10px;
             }
 
-            &-mainInfo {
-                width: 100%;
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                justify-content: space-between;
+            &-param {
+                &-users {
+                    display: flex;
+                    justify-content: space-around;
+                }
 
                 &__div {
                     display: flex;
-                    justify-content: space-between;
-                    width: 100%;
+                    justify-content: center;
+                    gap: 5px;
+                    width: calc(100% - 20px);
+                    margin: 5px 10px;
                 }
             }
 
-            &-recipientColors {
+            &-actionButtons {
                 display: flex;
-                position: absolute;
-                flex-direction: row-reverse;
-                right: 0px;
+                justify-content: center;
             }
         }
-    }
 
-    &-showFormButton {
-        position: fixed;
-        bottom: 70px;
-        right: 20px;
-    }
-}
-
-.settings {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-
-    &-modeSwitcher {
-        display: flex;
-        justify-content: start;
-        position: sticky;
-        bottom: 0;
-        z-index: 1;
-    }
-
-    &-parametersEditing {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        height: 100%;
-        overflow-y: auto;
-
-        &_contentsArea {
+        &-list {
             display: flex;
             flex-direction: column;
             gap: 10px;
-        }
 
-        &-common {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-        }
-
-        &-users {
-            &-actions {
+            &-item {
                 display: flex;
-                justify-content: center;
-                gap: 10px;
+                justify-content: start;
+                width: 100%;
+                height: 75px;
+
+                &-userColors {
+                    display: flex;
+                    flex-direction: column;
+                }
+
+                &-mainInfo {
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: space-between;
+
+                    &__div {
+                        display: flex;
+                        justify-content: space-between;
+                        width: 100%;
+                    }
+                }
+
+                &-recipientColors {
+                    display: flex;
+                    position: absolute;
+                    flex-direction: row-reverse;
+                    right: 0px;
+                }
             }
         }
 
-        &-types {
-            &-actions {
-                display: flex;
-                justify-content: center;
-                gap: 10px;
-            }
-        }
-
-        &-search {
-            &__p {
-                font-size: 25px;
-                text-align: center;
-            }
-
-            &__div {
-                padding-left: 20px;
-            }
-
-            &__label {
-                font-size: 22px;
-            }
+        &-showFormButton {
+            position: fixed;
+            bottom: 70px;
+            right: 20px;
         }
     }
 
-    &-searchAndFilters {
+    &-settings {
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        height: 100%;
-        overflow-y: auto;
 
-        &-cathegories {
-            &__div {
-                display: flex;
-                justify-content: center;
-                gap: 30px;
-            }
+        &-modeSwitcher {
+            display: flex;
+            justify-content: start;
+            position: sticky;
+            bottom: 0;
+            z-index: 1;
         }
 
-        &-users, &-recipients {
-            &__div {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                column-gap: 30px;
-                row-gap: 10px;
-            }
+        &-parametersEditing {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+            overflow-y: auto;
 
-            &_firstItem {
-                justify-self: end;
-            }
-
-            &_lastItem {
-                justify-self: start;
-            }
-        }
-
-        &-sum {
-            &__div {
-                display: flex;
-                justify-content: center;
-                gap: 20px;
-            }
-        }
-
-        &-currency {
-            &__div {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                column-gap: 30px;
-                row-gap: 10px;
-            }
-
-            &_firstItem {
-                justify-self: end;
-            }
-
-            &_lastItem {
-                justify-self: start;
-            }
-        }
-
-        &-date, &-time {
-            &__div {
+            &_contentsArea {
                 display: flex;
                 flex-direction: column;
-                gap: 5px;
+                gap: 10px;
+            }
+
+            &-common {
+                display: flex;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            &-users {
+                &-actions {
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                }
+            }
+
+            &-types {
+                &-actions {
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                }
+            }
+
+            &-search {
+                &__p {
+                    font-size: 25px;
+                    text-align: center;
+                }
+
+                &__div {
+                    padding-left: 20px;
+                }
+
+                &__label {
+                    font-size: 22px;
+                }
             }
         }
 
-        &--date, &--time {
-            &__div {
-                display: flex;
-                justify-content: space-between;
+        &-searchAndFilters {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+            overflow-y: auto;
+
+            &-cathegories {
+                &__div {
+                    display: flex;
+                    justify-content: center;
+                    gap: 30px;
+                }
+            }
+
+            &-users, &-recipients {
+                &__div {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    column-gap: 30px;
+                    row-gap: 10px;
+                }
+
+                &_firstItem {
+                    justify-self: end;
+                }
+
+                &_lastItem {
+                    justify-self: start;
+                }
+            }
+
+            &-sum {
+                &__div {
+                    display: flex;
+                    justify-content: center;
+                    gap: 20px;
+                }
+            }
+
+            &-currency {
+                &__div {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    column-gap: 30px;
+                    row-gap: 10px;
+                }
+
+                &_firstItem {
+                    justify-self: end;
+                }
+
+                &_lastItem {
+                    justify-self: start;
+                }
+            }
+
+            &-date, &-time {
+                &__div {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                }
+            }
+
+            &--date, &--time {
+                &__div {
+                    display: flex;
+                    justify-content: space-between;
+                }
             }
         }
     }
 }
 
 .switcherBar {
-    display: flex;
-    justify-content: space-between;
-    z-index: 10;
-    bottom: 0;
-    width: 100%;
-
-    &__button {
-        box-sizing: border-box;
+    &-main {
+        display: flex;
+        justify-content: space-between;
+        z-index: 10;
+        bottom: 0;
         width: 100%;
-        height: 100%;
+        
+        &__button {
+            box-sizing: border-box;
+            width: 100%;
+            height: 100%;
+        }
     }
 }
 
