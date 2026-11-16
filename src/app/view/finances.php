@@ -12,7 +12,7 @@
     </head>
     <body>
         <h1 class="title">Цели</h1>
-        <main class="main">
+        <main class="main" style="display:none;">
             <div class="tabWindow main-goals">
                 <?php $current_section = 'goals'; ?>
                 <div class="main-goals-list">
@@ -362,9 +362,9 @@
                 </div>
             </div>
         </main>
-        <section class="analitics" style="display:none;"></section>
+        <section class="analitics"></section>
         <section class="switcherBar">
-            <div class="switcherBar-main">
+            <div class="switcherBar-main" style="display:none;">
                 <button class="switcherBar-main__button switcherBar-main-goals" data-section="goals" data-title="Цели" style="border-top-color:#0000;">
                     <svg class="switcherBar-main__svg svg-stroke" viewBox="0 0 32 32" enable-background="new 0 0 32 32">
                         <line fill="none" stroke-width="2" stroke-miterlimit="10" x1="15" y1="16" x2="28" y2="16"/>
@@ -412,6 +412,7 @@
 
 
 
-        <script type="module" src="/src/js/finances/view/WindowSwitcher.js"></script>
+        <script type="module" src="/src/js/finances/view/Window.js"></script>
+        <script type="module" src="/src/js/finances/view/WindowControler.js"></script>
     </body>
 </html>

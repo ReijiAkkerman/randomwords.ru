@@ -1,4 +1,4 @@
-class TOUCH_LOGGER {
+class TOUCH_LOGGER extends EventTarget {
     #startX;
     #startY;
     #endX;
@@ -55,6 +55,8 @@ class TOUCH_LOGGER {
         if(this.#swipeMayBeUsed === true)
             this.swipeDirection = (this.#startX < this.#endX) ? 'right' : 'left';
         else this.swipeDirection = false;
+
+        this.dispatchEvent(new CustomEvent('swipe', {detail: {direction: this.swipeDirection}}));
     }
 }
 
