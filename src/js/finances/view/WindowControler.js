@@ -13,30 +13,31 @@ class WindowController {
     showAnotherWindow(swipe_direction) {
         let next_window_index;
         let window;
+        let title = document.querySelector('.title');
         switch(swipe_direction) {
             case 'right':
                 next_window_index = this.#decrementIndex(this.#shownWindowIndex);
                 if(this.windows.has(next_window_index)) {
                     window = this.windows.get(this.#shownWindowIndex);
+                    window.title = title.textContent;
                     window.disable();
                     this.#shownWindowIndex = this.#decrementIndex(this.#shownWindowIndex);
                     window = this.windows.get(this.#shownWindowIndex);
+                    title.textContent = window.title;
                     window.enable();
                 }
-
-                // console.log('swipe to right successful!');
                 break;
             case 'left':
                 next_window_index = this.#incrementIndex(this.#shownWindowIndex);
                 if(this.windows.has(next_window_index)) {
                     window = this.windows.get(this.#shownWindowIndex);
+                    window.title = title.textContent;
                     window.disable();
                     this.#shownWindowIndex = this.#incrementIndex(this.#shownWindowIndex);
                     window = this.windows.get(this.#shownWindowIndex);
+                    title.textContent = window.title;
                     window.enable();
                 }
-
-                // console.log('swipe to left successful!');
                 break;
         }
     }

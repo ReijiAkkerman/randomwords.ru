@@ -1,12 +1,14 @@
 class Window {
     #window;
     #tabBar;
+    #title;
 
-    constructor(name, tabBarExistent = false) {
+    constructor(name, title, tabBarExistent) {  // name - селектор относящийся к окну в html разметке 
         this.#window = document.querySelector('.' + name);
         if(tabBarExistent === true)
             this.#tabBar = document.querySelector('.switcherBar-' + name);
         else this.#tabBar = false;
+        this.#title = title;
     }
 
     disable() {
@@ -19,6 +21,14 @@ class Window {
         this.#enableWindow();
         if(this.#tabBar !== false)
             this.#enableTabBar();
+    }
+
+    set title(title) {
+        this.#title = title;
+    }
+
+    get title() {
+        return this.#title;
     }
 
     #disableWindow() {
@@ -38,5 +48,5 @@ class Window {
     }
 }
 
-export var main = new Window('main', true);
-export var analitics = new Window('analitics');
+export var main = new Window('main', 'Цели', true);
+export var analitics = new Window('analitics', 'Аналитика', false);
