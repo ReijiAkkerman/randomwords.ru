@@ -1,6 +1,6 @@
 import {CSS_STYLES} from "/src/js/finances/view/CSS_STYLES.js";
 
-class TabSwitcher {
+class TabBarButton {
     static earlier_selected_button;
 
     #button;
@@ -14,13 +14,13 @@ class TabSwitcher {
         this.#title = document.querySelector(".title");
         this.#button_color = button_color;
         this.#button.addEventListener("click", (event) => this.enableCurrentSection(event));
-        if(TabSwitcher.earlier_selected_button === undefined) TabSwitcher.earlier_selected_button = goals;
+        if(TabBarButton.earlier_selected_button === undefined) TabBarButton.earlier_selected_button = goals;
     }
 
     enableCurrentSection(event) {
-        if(TabSwitcher.earlier_selected_button !== this)
-        TabSwitcher.earlier_selected_button.#disablePreviousSection();
-        TabSwitcher.earlier_selected_button = this;
+        if(TabBarButton.earlier_selected_button !== this)
+        TabBarButton.earlier_selected_button.#disablePreviousSection();
+        TabBarButton.earlier_selected_button = this;
         this.#setTitle();
         this.#showWindow();
         this.#highlightSvg();
@@ -73,11 +73,10 @@ class TabSwitcher {
 }
 
 var goals, funds, entries, settings;
-export {TabSwitcher};
 
 document.addEventListener("DOMContentLoaded", function() {
-    goals = new TabSwitcher(".switcherBar-main-goals", ".tabWindow.main-goals");
-    funds = new TabSwitcher(".switcherBar-main-funds", ".tabWindow.main-funds");
-    entries = new TabSwitcher(".switcherBar-main-entries", ".tabWindow.main-entries", CSS_STYLES.getMainTextColor());
-    settings = new TabSwitcher(".switcherBar-main-settings", ".tabWindow.main-settings", CSS_STYLES.getMainTextColor());
+    goals = new TabBarButton(".switcherBar-main-goals", ".tabWindow.main-goals");
+    funds = new TabBarButton(".switcherBar-main-funds", ".tabWindow.main-funds");
+    entries = new TabBarButton(".switcherBar-main-entries", ".tabWindow.main-entries", CSS_STYLES.getMainTextColor());
+    settings = new TabBarButton(".switcherBar-main-settings", ".tabWindow.main-settings", CSS_STYLES.getMainTextColor());
 });

@@ -12,12 +12,12 @@
     </head>
     <body>
         <h1 class="title">Цели</h1>
-        <main class="main" style="display:none;">
+        <main class="main">
             <div class="tabWindow main-goals">
                 <?php $current_section = 'goals'; ?>
                 <div class="main-goals-list">
                     <?php include __DIR__ . '/finances/formElements/sortingBar.php' ?>
-                    <?php for($i = 0; $i < 10; $i++) { ?>
+                    <?php for($i = 0; $i < 1; $i++) { ?>
                     <button class="main-goals-list-item__button" style="background-color:#0f04;">
                         <div class="main-goals-list-item">
                             <div class="main-goals-list-item-data">
@@ -362,9 +362,9 @@
                 </div>
             </div>
         </main>
-        <section class="analitics"></section>
+        <section class="analitics" style="display:none;"></section>
         <section class="switcherBar">
-            <div class="switcherBar-main" style="display:none;">
+            <div class="switcherBar-main">
                 <button class="switcherBar-main__button switcherBar-main-goals" data-section="goals" data-title="Цели" style="border-top-color:#0000;">
                     <svg class="switcherBar-main__svg svg-stroke" viewBox="0 0 32 32" enable-background="new 0 0 32 32">
                         <line fill="none" stroke-width="2" stroke-miterlimit="10" x1="15" y1="16" x2="28" y2="16"/>
@@ -399,7 +399,7 @@
         <!-- MOBILE -->
         <script type="module" src="/src/js/finances/view/TOUCH_LOGGER.js"></script>
         <!-- main window -->
-        <script type="module" src="/src/js/finances/view/windows/main/TabSwitcher.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/TabBarButton.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/AddNew.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/CloseForm.js"></script>
             <!-- settings -->
