@@ -475,6 +475,13 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                     }
 
                     &-items {
+                        &_item {
+                            padding-left: 5px;
+                            border-bottom: 1px solid var(--inactive-color);
+                            border-left: 1px solid var(--inactive-color);
+                            background: linear-gradient(90deg, #0000, #0000, #0000000a);
+                        }
+
                         &_label {
                             font-size: 20px;
                         }

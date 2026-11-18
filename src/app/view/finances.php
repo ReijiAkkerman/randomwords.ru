@@ -422,6 +422,7 @@
             <!-- parameters -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/ItemsOpener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/ClickableEmptyArea.js"></script>
 
 
 

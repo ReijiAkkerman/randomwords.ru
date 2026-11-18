@@ -251,6 +251,15 @@ body > .main > .tabWindow {
   flex-direction: column;
   gap: 10px;
 }
+.main-settings-parametersEditing-users-selectForDisplaying-items {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.main-settings-parametersEditing-users-selectForDisplaying-items_input, .main-settings-parametersEditing-users-selectForDisplaying-items_label {
+  position: relative;
+  z-index: -1;
+}
 .main-settings-parametersEditing-users-actions {
   display: flex;
   justify-content: center;
