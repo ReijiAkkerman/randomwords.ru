@@ -269,6 +269,12 @@ body {
             }
 
             &-users {
+                &-selectForDisplaying {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                }
+
                 &-actions {
                     display: flex;
                     justify-content: center;

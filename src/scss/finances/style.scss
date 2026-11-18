@@ -467,6 +467,21 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                 }
             }
 
+            &-users {
+                &-selectForDisplaying {
+                    &_title {
+                        text-align: center;
+                        font-size: 20px;
+                    }
+
+                    &-items {
+                        &_label {
+                            font-size: 20px;
+                        }
+                    }
+                }
+            }
+
             &-filters {
                 &_setChosenAsDefault {
                     width: fit-content;

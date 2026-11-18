@@ -246,6 +246,11 @@ body > .main > .tabWindow {
   justify-content: center;
   gap: 10px;
 }
+.main-settings-parametersEditing-users-selectForDisplaying {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
 .main-settings-parametersEditing-users-actions {
   display: flex;
   justify-content: center;

@@ -171,6 +171,19 @@
                         <div class="main-settings-parametersEditing-users">
                             <button class="main-settings-parametersEditing_switchButton">Пользователи</button>
                             <div class="main-settings-parametersEditing_contentsArea" style="display:none;">
+                                <div class="main-settings-parametersEditing-users-selectForDisplaying">
+                                    <p class="main-settings-parametersEditing-users-selectForDisplaying_title">Показывать пользователей</p>
+                                    <div class="main-settings-parametersEditing-users-selectForDisplaying-items">
+                                        <div class="main-settings-parametersEditing-users-selectForDisplaying-items_item">
+                                            <input class="main-settings-parametersEditing-users-selectForDisplaying-items_input" type="checkbox" id="main-settings-displayUser0">
+                                            <label class="main-settings-parametersEditing-users-selectForDisplaying-items_label" for="main-settings-displayUser0">Катя</label>
+                                        </div>
+                                        <div class="main-settings-parametersEditing-users-selectForDisplaying-items_item">
+                                            <input class="main-settings-parametersEditing-users-selectForDisplaying-items_input" type="checkbox" id="main-settings-displayUser1">
+                                            <label class="main-settings-parametersEditing-users-selectForDisplaying-items_label" for="main-settings-displayUser1">Вова</label>
+                                        </div>
+                                    </div>
+                                </div>
                                 <select class="main-settings-parametersEditing__select main-settings-parametersEditing-users_select" name="user">
                                     <option value="Я">Я</option>
                                     <option value="Катя">Катя</option>
