@@ -278,11 +278,6 @@ body {
                         display: flex;
                         flex-direction: column;
                         gap: 3px;
-
-                        &_input, &_label {
-                            position: relative;
-                            z-index: -1;
-                        }
                     }
                 }
 
