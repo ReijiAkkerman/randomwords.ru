@@ -175,12 +175,12 @@
                                     <p class="main-settings-parametersEditing-users-selectForDisplaying_title">Показывать пользователей</p>
                                     <div class="main-settings-parametersEditing-users-selectForDisplaying-items">
                                         <div class="main-settings-parametersEditing-users-selectForDisplaying-items_item">
-                                            <input class="main-settings-parametersEditing-users-selectForDisplaying-items_input" type="checkbox" id="main-settings-displayUser0">
-                                            <label class="main-settings-parametersEditing-users-selectForDisplaying-items_label" for="main-settings-displayUser0">Катя</label>
+                                            <input class="main-settings-parametersEditing-users-selectForDisplaying-items__input" type="checkbox" id="main-settings-displayUser0">
+                                            <label class="main-settings-parametersEditing-users-selectForDisplaying-items__label" for="main-settings-displayUser0">Катя</label>
                                         </div>
                                         <div class="main-settings-parametersEditing-users-selectForDisplaying-items_item">
-                                            <input class="main-settings-parametersEditing-users-selectForDisplaying-items_input" type="checkbox" id="main-settings-displayUser1">
-                                            <label class="main-settings-parametersEditing-users-selectForDisplaying-items_label" for="main-settings-displayUser1">Вова</label>
+                                            <input class="main-settings-parametersEditing-users-selectForDisplaying-items__input" type="checkbox" id="main-settings-displayUser1">
+                                            <label class="main-settings-parametersEditing-users-selectForDisplaying-items__label" for="main-settings-displayUser1">Вова</label>
                                         </div>
                                     </div>
                                 </div>
@@ -198,6 +198,42 @@
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_saveChanges">Изменить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_removeUser">
                                         <svg class="main-settings-parametersEditing-users__svg" viewBox="0 0 1024 1024">
+                                            <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-settings-parametersEditing-recipients">
+                            <button class="main-settings-parametersEditing_switchButton">Получатели</button>
+                            <div class="main-settings-parametersEditing_contentsArea" style="display:none;">
+                                <div class="main-settings-parametersEditing-recipients-selectForDisplaying">
+                                    <p class="main-settings-parametersEditing-recipients-selectForDisplaying_title">Показывать получателей</p>
+                                    <div class="main-settings-parametersEditing-recipients-selectForDisplaying-items">
+                                        <div class="main-settings-parametersEditing-recipients-selectForDisplaying-items_item">
+                                            <input class="main-settings-parametersEditing-recipients-selectForDisplaying-items__input" type="checkbox" id="main-settings-displayRecipient0">
+                                            <label class="main-settings-parametersEditing-recipients-selectForDisplaying-items__label" for="main-settings-displayRecipient0">Катя</label>
+                                        </div>
+                                        <div class="main-settings-parametersEditing-recipients-selectForDisplaying-items_item">
+                                            <input class="main-settings-parametersEditing-recipients-selectForDisplaying-items__input" type="checkbox" id="main-settings-displayRecipient1">
+                                            <label class="main-settings-parametersEditing-recipients-selectForDisplaying-items__label" for="main-settings-displayRecipient1">Вова</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <select class="main-settings-parametersEditing__select" name="recipient" id="main-settings-recipients">
+                                    <option value="Катя">Катя</option>
+                                    <option value="Вова">Вова</option>
+                                </select>
+                                <input class="main-settings-parametersEditing__input" type="text" name="recipientName" placeholder="Имя получателя">
+                                <div class="main-settings-parametersEditing-recipients-actions">
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_addNew">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M13 3C13 2.44772 12.5523 2 12 2C11.4477 2 11 2.44772 11 3V11H3C2.44772 11 2 11.4477 2 12C2 12.5523 2.44772 13 3 13H11V21C11 21.5523 11.4477 22 12 22C12.5523 22 13 21.5523 13 21V13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H13V3Z"/>
+                                        </svg>
+                                    </button>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_saveChanges">Изменить</button>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_remove">
+                                        <svg viewBox="0 0 1024 1024">
                                             <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
                                         </svg>
                                     </button>

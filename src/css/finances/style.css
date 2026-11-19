@@ -425,17 +425,17 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-radius: var(--block-radius);
   background-color: #fee;
 }
-.main-settings-parametersEditing-users-selectForDisplaying_title {
+.main-settings-parametersEditing-users-selectForDisplaying_title, .main-settings-parametersEditing-recipients-selectForDisplaying_title {
   text-align: center;
   font-size: 20px;
 }
-.main-settings-parametersEditing-users-selectForDisplaying-items_item {
+.main-settings-parametersEditing-users-selectForDisplaying-items_item, .main-settings-parametersEditing-recipients-selectForDisplaying-items_item {
   padding-left: 5px;
   border-bottom: 1px solid var(--inactive-color);
   border-left: 1px solid var(--inactive-color);
   background: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.0392156863));
 }
-.main-settings-parametersEditing-users-selectForDisplaying-items_label {
+.main-settings-parametersEditing-users-selectForDisplaying-items__label, .main-settings-parametersEditing-recipients-selectForDisplaying-items__label {
   font-size: 20px;
 }
 .main-settings-parametersEditing-filters_setChosenAsDefault {

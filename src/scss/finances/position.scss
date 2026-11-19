@@ -268,7 +268,15 @@ body {
                 gap: 10px;
             }
 
-            &-users {
+            &-users, &-recipients, &-types {
+                &-actions {
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                }
+            }
+
+            &-users, &-recipients {
                 &-selectForDisplaying {
                     display: flex;
                     flex-direction: column;
@@ -279,20 +287,6 @@ body {
                         flex-direction: column;
                         gap: 3px;
                     }
-                }
-
-                &-actions {
-                    display: flex;
-                    justify-content: center;
-                    gap: 10px;
-                }
-            }
-
-            &-types {
-                &-actions {
-                    display: flex;
-                    justify-content: center;
-                    gap: 10px;
                 }
             }
 

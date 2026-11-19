@@ -467,7 +467,7 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                 }
             }
 
-            &-users {
+            &-users, &-recipients {
                 &-selectForDisplaying {
                     &_title {
                         text-align: center;
@@ -482,7 +482,7 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                             background: linear-gradient(90deg, #0000, #0000, #0000000a);
                         }
 
-                        &_label {
+                        &__label {
                             font-size: 20px;
                         }
                     }

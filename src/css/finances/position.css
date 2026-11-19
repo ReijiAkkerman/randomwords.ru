@@ -246,25 +246,20 @@ body > .main > .tabWindow {
   justify-content: center;
   gap: 10px;
 }
-.main-settings-parametersEditing-users-selectForDisplaying {
+.main-settings-parametersEditing-users-actions, .main-settings-parametersEditing-recipients-actions, .main-settings-parametersEditing-types-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.main-settings-parametersEditing-users-selectForDisplaying, .main-settings-parametersEditing-recipients-selectForDisplaying {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.main-settings-parametersEditing-users-selectForDisplaying-items {
+.main-settings-parametersEditing-users-selectForDisplaying-items, .main-settings-parametersEditing-recipients-selectForDisplaying-items {
   display: flex;
   flex-direction: column;
   gap: 3px;
-}
-.main-settings-parametersEditing-users-actions {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-}
-.main-settings-parametersEditing-types-actions {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
 }
 .main-settings-parametersEditing-search__p {
   font-size: 25px;
