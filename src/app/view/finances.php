@@ -46,11 +46,7 @@
                 </div>
                 <div class="main-goals-goalForm" style="display:none;">
                     <form class="main-goals-goalForm__form" action="#">
-                        <?php include __DIR__ . '/finances/formElements/title.php'; ?>
-                        <?php include __DIR__ . '/finances/formElements/sum.php'; ?>
-                        <?php include __DIR__ . '/finances/formElements/colors.php'; ?>
-                        <?php include __DIR__ . '/finances/formElements/users.php'; ?>
-                        <?php include __DIR__ . '/finances/formElements/actionButtons.php'; ?>
+                        
                     </form>
                 </div>
                 <button class="main-goals-showFormButton">
@@ -91,10 +87,7 @@
                 </div>
                 <div class="main-funds-fundForm" style="display:none;">
                     <form class="main-funds-fundForm__form" action="#" method="POST">
-                        <?php include __DIR__ . '/finances/formElements/title.php'; ?>
-                        <?php include __DIR__ . '/finances/formElements/colors.php'; ?>
-                        <?php include __DIR__ . '/finances/formElements/users.php'; ?>
-                        <?php include __DIR__ . '/finances/formElements/actionButtons.php'; ?>
+                        
                     </form>
                 </div>
                 <button class="main-funds-showFormButton">
@@ -140,10 +133,7 @@
                             <option class="main-entries-entryForm-param-type__option" value="Проезд">Проезд</option>
                         </select>
                         <input class="main-entries-entryForm-param main-entries-entryForm-param-newType" type="text" name="new_type" placeholder="Новый тип">
-                        <?php include __DIR__ . "/finances/formElements/users.php" ?>
-                        <?php include __DIR__ . "/finances/formElements/recipients.php" ?>
                         <p class="FormElements_parameterName">Основные параметры</p>
-                        <?php include __DIR__ . "/finances/formElements/sum.php" ?>
                         <textarea class="main-entries-entryForm-param__textarea main-entries-entryForm-param_specialMarks" name="special_marks" id="" placeholder="Особые отметки&#10;(указывать через запятую)"></textarea>
                         <textarea class="main-entries-entryForm-param__textarea main-entries-entryForm-param_description" name="description" id="" placeholder="Описание"></textarea>
                         <div class="main-entries-entryForm-actionButtons">
@@ -450,7 +440,8 @@
         <!-- main window -->
         <script type="module" src="/src/js/finances/view/windows/main/TabBarButton.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/AddNew.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/CloseForm.js"></script>
+        <!-- Раскоментировать скрипт CloseForm когда напишу все формы для создания записей -->
+        <!-- <script type="module" src="/src/js/finances/view/windows/main/CloseForm.js"></script> -->
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->
