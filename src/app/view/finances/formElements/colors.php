@@ -1,4 +1,3 @@
-<p class="FormElements_parameterName">Цвет цели</p>
 <div class="FormElements-colorsBlock">
     <button class="FormElements-colorsBlock_color" style="background-color:#840;" id="_840"></button>
     <button class="FormElements-colorsBlock_color" style="background-color:#f00;" id="_f00"></button>
