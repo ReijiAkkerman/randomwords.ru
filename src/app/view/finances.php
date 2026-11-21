@@ -121,30 +121,7 @@
                 </div>
                 <div class="main-entries-entryForm" style="display:none;">
                     <form class="main-entries-entryForm__form" action="#" method="POST">
-                        <input type="hidden" name="type">
-                        <p class="FormElements_parameterName">Категория</p>
-                        <select class="main-entries-entryForm-param main-entries-entryForm-param-cath" name="cathegory" id="">
-                            <option class="main-entries-entryForm-param-cath__option" value="Убыток" selected>Убыток</option>
-                            <option class="main-entries-entryForm-param-cath__option" value="Прибыль">Прибыль</option>
-                        </select>
-                        <p class="FormElements_parameterName">Тип</p>
-                        <select class="main-entries-entryForm-param main-entries-entryForm-param-type" name="type" id="">
-                            <option class="main-entries-entryForm-param-type__option" value="Еда" selected>Еда</option>
-                            <option class="main-entries-entryForm-param-type__option" value="Проезд">Проезд</option>
-                        </select>
-                        <input class="main-entries-entryForm-param main-entries-entryForm-param-newType" type="text" name="new_type" placeholder="Новый тип">
-                        <p class="FormElements_parameterName">Основные параметры</p>
-                        <textarea class="main-entries-entryForm-param__textarea main-entries-entryForm-param_specialMarks" name="special_marks" id="" placeholder="Особые отметки&#10;(указывать через запятую)"></textarea>
-                        <textarea class="main-entries-entryForm-param__textarea main-entries-entryForm-param_description" name="description" id="" placeholder="Описание"></textarea>
-                        <div class="main-entries-entryForm-actionButtons">
-                            <button class="main-entries-entryForm__button main-entries-entryForm_save">Сохранить</button>
-                            <button class="main-entries-entryForm__button main-entries-entryForm_close">
-                                <svg viewBox="0 0 24 24" fill="none">
-                                    <path d="M6 6L18 18" stroke="#444" stroke-width="2" stroke-linecap="round"/>
-                                    <path d="M18 6L6 18" stroke="#444" stroke-width="2" stroke-linecap="round"/>
-                                </svg>
-                            </button>
-                        </div>
+                        
                     </form>
                 </div>
                 <button class="main-entries-showFormButton">
