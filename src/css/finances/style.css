@@ -183,8 +183,8 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   border-radius: 10px;
   background-color: rgba(255, 255, 255, 0.5333333333);
 }
-.main-entries {
-  padding: 10px;
+.main-entries-entryForm {
+  padding: 2px 10px 10px 10px;
 }
 .main-entries-entryForm-funds_title {
   font-weight: normal;
@@ -200,6 +200,9 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
 .main-entries-entryForm-funds__label {
   font-size: 20px;
   color: var(--inactive-color);
+}
+.main-entries-list {
+  padding: 10px;
 }
 .main-entries-list-date {
   font-size: 25px;
