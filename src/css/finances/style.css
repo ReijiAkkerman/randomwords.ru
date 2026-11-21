@@ -186,68 +186,20 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
 .main-entries {
   padding: 10px;
 }
-.main-entries-entryForm-param-users-user__label {
-  font-size: 25px;
-}
-.main-entries-entryForm-param-cath, .main-entries-entryForm-param-type, .main-entries-entryForm-param-currency {
-  font-size: 25px;
-  width: 100%;
-  padding-left: 10px;
-  border: none;
-  outline: none;
-}
-.main-entries-entryForm-param-newType {
-  box-sizing: border-box;
-  width: 100%;
-  font-size: 20px;
-  padding: 5px 10px;
-  border-top: 1px solid var(--inactive-color);
-  border-bottom: 1px solid var(--inactive-color);
-}
-.main-entries-entryForm-param-newType:focus {
-  border-color: var(--main-border-color);
-}
-.main-entries-entryForm-param-sum {
-  box-sizing: border-box;
-  width: 100%;
-  font-size: 20px;
-  padding: 5px 15px;
-  border-bottom: 1px solid var(--inactive-color);
-  border-top: 1px solid var(--inactive-color);
-}
-.main-entries-entryForm-param-currency {
-  box-sizing: border-box;
-  padding: 0;
-  font-size: 25px;
-  width: fit-content;
-}
-.main-entries-entryForm-param__textarea {
-  box-sizing: border-box;
-  width: 100%;
-  font-size: 20px;
-  resize: none;
-  border: none;
-  background-color: rgba(0, 0, 0, 0.0666666667);
-  outline: none;
-  padding: 0 5px;
-}
-.main-entries-entryForm-param_specialMarks {
-  height: 100px;
-}
-.main-entries-entryForm-param_specialMarks::placeholder {
+.main-entries-entryForm-funds_title {
+  font-weight: normal;
   text-align: center;
-}
-.main-entries-entryForm-param_description {
-  height: 200px;
-}
-.main-entries-entryForm__button {
-  color: var(--main-text-color);
   font-size: 25px;
-  padding: 5px 20px;
-  border-left: 1px solid var(--main-border-color);
-  border-right: 1px solid var(--main-border-color);
-  margin: 10px;
-  background-color: rgba(0, 0, 0, 0.0392156863);
+}
+.main-entries-entryForm-funds_item {
+  border: 1px solid var(--inactive-color);
+  border-radius: 15px;
+  padding: 2px 15px 2px 8px;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.0392156863));
+}
+.main-entries-entryForm-funds__label {
+  font-size: 20px;
+  color: var(--inactive-color);
 }
 .main-entries-list-date {
   font-size: 25px;

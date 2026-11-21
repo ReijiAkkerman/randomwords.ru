@@ -164,24 +164,10 @@ body {
                 gap: 10px;
             }
 
-            &-param {
-                &-users {
-                    display: flex;
-                    justify-content: space-around;
-                }
-
-                &__div {
-                    display: flex;
-                    justify-content: center;
-                    gap: 5px;
-                    width: calc(100% - 20px);
-                    margin: 5px 10px;
-                }
-            }
-
-            &-actionButtons {
+            &-funds {
                 display: flex;
-                justify-content: center;
+                flex-direction: column;
+                gap: 5px;
             }
         }
 

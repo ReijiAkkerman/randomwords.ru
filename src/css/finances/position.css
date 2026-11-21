@@ -129,20 +129,10 @@ body > .main > .tabWindow {
   flex-direction: column;
   gap: 10px;
 }
-.main-entries-entryForm-param-users {
+.main-entries-entryForm-funds {
   display: flex;
-  justify-content: space-around;
-}
-.main-entries-entryForm-param__div {
-  display: flex;
-  justify-content: center;
+  flex-direction: column;
   gap: 5px;
-  width: calc(100% - 20px);
-  margin: 5px 10px;
-}
-.main-entries-entryForm-actionButtons {
-  display: flex;
-  justify-content: center;
 }
 .main-entries-list {
   display: flex;

@@ -121,7 +121,21 @@
                 </div>
                 <div class="main-entries-entryForm" style="display:none;">
                     <form class="main-entries-entryForm__form" action="#" method="POST">
-                        
+                        <div class="main-entries-entryForm-funds">
+                            <h2 class="main-entries-entryForm-funds_title">Фонд</h2>
+                            <div class="main-entries-entryForm-funds_item">
+                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked>
+                                <label class="main-entries-entryForm-funds__label" for="fund0">Проезд</label>
+                            </div>
+                            <div class="main-entries-entryForm-funds_item">
+                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund1">
+                                <label class="main-entries-entryForm-funds__label" for="fund1">Питание</label>
+                            </div>
+                            <div class="main-entries-entryForm-funds_item">
+                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund2">
+                                <label class="main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
+                            </div>
+                        </div>
                     </form>
                 </div>
                 <button class="main-entries-showFormButton">

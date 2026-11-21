@@ -223,84 +223,24 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
         padding: 10px;
 
         &-entryForm {
-            &-param {
-                &-users {
-                    &-user {
-                        &__label {
-                            font-size: 25px;
-                        }
-                    }
-                }
-
-                &-cath, &-type, &-currency {
+            &-funds {
+                &_title {
+                    font-weight: normal;
+                    text-align: center;
                     font-size: 25px;
-                    width: 100%;
-                    padding-left: 10px;
-                    border: none;
-                    outline: none;
                 }
 
-                &-newType {
-                    box-sizing: border-box;
-                    width: 100%;
+                &_item {
+                    border: 1px solid var(--inactive-color);
+                    border-radius: 15px;
+                    padding: 2px 15px 2px 8px;
+                    background: linear-gradient(90deg, #0000, #0000, #0000000a);
+                }
+
+                &__label {
                     font-size: 20px;
-                    padding: 5px 10px;
-                    border-top: 1px solid var(--inactive-color);
-                    border-bottom: 1px solid var(--inactive-color);
-
-                    &:focus {
-                        border-color: var(--main-border-color);
-                    }
+                    color: var(--inactive-color);
                 }
-
-                &-sum {
-                    box-sizing: border-box;
-                    width: 100%;
-                    font-size: 20px;
-                    padding: 5px 15px;
-                    border-bottom: 1px solid var(--inactive-color);
-                    border-top: 1px solid var(--inactive-color);
-                }
-
-                &-currency {
-                    box-sizing: border-box;
-                    padding: 0;
-                    font-size: 25px;
-                    width: fit-content;
-                }
-
-                &__textarea {
-                    box-sizing: border-box;
-                    width: 100%;
-                    font-size: 20px;
-                    resize: none;
-                    border: none;
-                    background-color: #0001;
-                    outline: none;
-                    padding: 0 5px;
-                }
-
-                &_specialMarks {
-                    height: 100px;
-
-                    &::placeholder {
-                        text-align: center;
-                    }
-                }
-
-                &_description {
-                    height: 200px;
-                }
-            }
-
-            &__button {
-                color: var(--main-text-color);
-                font-size: 25px;
-                padding: 5px 20px;
-                border-left: 1px solid var(--main-border-color);
-                border-right: 1px solid var(--main-border-color);
-                margin: 10px;
-                background-color: #0000000a;
             }
         }
 
