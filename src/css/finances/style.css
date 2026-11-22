@@ -217,12 +217,16 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   color: #0a0;
 }
 .main-entries-entryForm-funds_item {
+  box-sizing: border-box;
   border: 1px solid var(--inactive-color);
   border-radius: 15px;
   padding: 2px 15px 2px 8px;
   background: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.0392156863));
+  min-height: 30px;
 }
 .main-entries-entryForm-funds__label {
+  line-height: 18px;
+  padding-left: 5px;
   font-size: 20px;
   color: var(--inactive-color);
 }

@@ -268,13 +268,17 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
 
             &-funds {
                 &_item {
+                    box-sizing: border-box;
                     border: 1px solid var(--inactive-color);
                     border-radius: 15px;
                     padding: 2px 15px 2px 8px;
                     background: linear-gradient(90deg, #0000, #0000, #0000000a);
+                    min-height: 30px;
                 }
 
                 &__label {
+                    line-height: 18px;
+                    padding-left: 5px;
                     font-size: 20px;
                     color: var(--inactive-color);
                 }

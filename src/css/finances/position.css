@@ -132,7 +132,7 @@ body > .main > .tabWindow {
 .main-entries-entryForm-cathegory {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  column-gap: 10px;
+  column-gap: 8px;
   row-gap: 10px;
 }
 .main-entries-entryForm-cathegory_title {
@@ -146,6 +146,10 @@ body > .main > .tabWindow {
   display: flex;
   flex-direction: column;
   gap: 5px;
+}
+.main-entries-entryForm-funds_item {
+  display: flex;
+  align-items: center;
 }
 .main-entries-list {
   display: flex;

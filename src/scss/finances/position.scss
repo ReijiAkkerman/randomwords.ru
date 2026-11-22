@@ -167,7 +167,7 @@ body {
             &-cathegory {
                 display: grid;
                 grid-template-columns: 1fr 1fr;
-                column-gap: 10px;
+                column-gap: 8px;
                 row-gap: 10px;
 
                 &_title {
@@ -184,6 +184,11 @@ body {
                 display: flex;
                 flex-direction: column;
                 gap: 5px;
+
+                &_item {
+                    display: flex;
+                    align-items: center;
+                }
             }
         }
 
