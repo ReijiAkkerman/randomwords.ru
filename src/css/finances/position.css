@@ -127,12 +127,22 @@ body > .main > .tabWindow {
 .main-entries-entryForm__form {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 5px;
 }
 .main-entries-entryForm-funds {
   display: flex;
   flex-direction: column;
   gap: 5px;
+}
+.main-entries-entryForm-cathegory {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 8px;
+  row-gap: 10px;
+}
+.main-entries-entryForm-cathegory_title {
+  grid-column-start: 1;
+  grid-column-end: 3;
 }
 .main-entries-list {
   display: flex;

@@ -121,8 +121,19 @@
                 </div>
                 <div class="main-entries-entryForm" style="display:none;">
                     <form class="main-entries-entryForm__form" action="#" method="POST">
+                        <div class="main-entries-entryForm-cathegory">
+                            <h2 class="main-entries-entryForm_title main-entries-entryForm-cathegory_title">Категория</h2>
+                            <div class="main-entries-entryForm-cathegory_item">
+                                <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="loss" checked>
+                                <label class="main-entries-entryForm-cathegory__label" for="loss">Расходы</label>
+                            </div>
+                            <div class="main-entries-entryForm-cathegory_item">
+                                <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="income">
+                                <label class="main-entries-entryForm-cathegory__label" for="income">Доходы</label>
+                            </div>
+                        </div>
                         <div class="main-entries-entryForm-funds">
-                            <h2 class="main-entries-entryForm-funds_title">Фонд</h2>
+                            <h2 class="main-entries-entryForm_title">Фонд</h2>
                             <div class="main-entries-entryForm-funds_item">
                                 <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked>
                                 <label class="main-entries-entryForm-funds__label" for="fund0">Проезд</label>

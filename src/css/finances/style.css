@@ -186,7 +186,7 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
 .main-entries-entryForm {
   padding: 2px 10px 10px 10px;
 }
-.main-entries-entryForm-funds_title {
+.main-entries-entryForm_title {
   font-weight: normal;
   text-align: center;
   font-size: 25px;
@@ -200,6 +200,27 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
 .main-entries-entryForm-funds__label {
   font-size: 20px;
   color: var(--inactive-color);
+}
+.main-entries-entryForm-cathegory_item {
+  border: 1px solid var(--inactive-color);
+  border-radius: 15px;
+  padding: 2px 15px 2px 8px;
+}
+.main-entries-entryForm-cathegory__input#loss {
+  accent-color: #f00;
+}
+.main-entries-entryForm-cathegory__input#income {
+  accent-color: #0a0;
+}
+.main-entries-entryForm-cathegory__label {
+  font-size: 20px;
+  color: var(--inactive-color);
+}
+.main-entries-entryForm-cathegory__input:checked + .main-entries-entryForm-cathegory__label[for=loss] {
+  color: #f00;
+}
+.main-entries-entryForm-cathegory__input:checked + .main-entries-entryForm-cathegory__label[for=income] {
+  color: #0a0;
 }
 .main-entries-list {
   padding: 10px;

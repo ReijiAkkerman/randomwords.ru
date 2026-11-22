@@ -161,7 +161,19 @@ body {
             &__form {
                 display: flex;
                 flex-direction: column;
-                gap: 10px;
+                gap: 5px;
+            }
+
+            &-cathegory {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                column-gap: 8px;
+                row-gap: 10px;
+
+                &_title {
+                    grid-column-start: 1;
+                    grid-column-end: 3;
+                }
             }
 
             &-funds {
