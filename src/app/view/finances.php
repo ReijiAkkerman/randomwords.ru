@@ -447,11 +447,12 @@
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/filters/ItemsOpener.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/filters/_ItemsOpener.js"></script>
             <!-- parameters -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/ItemsOpener.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/_ItemsOpener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/ClickableEmptyArea.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/_ClickableEmptyArea.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/_ClickableEmptyArea.js"></script>
 
 
 

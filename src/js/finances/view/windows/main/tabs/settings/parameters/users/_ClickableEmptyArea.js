@@ -1,13 +1,4 @@
-class ClickableEmptyArea {
-    static clickInput(event) {
-        let input = this.querySelector('input');
-        input.click();
-    }
-
-    static disableDoubleclick(event) {
-        event.stopPropagation();
-    }
-}
+import {ClickableEmptyArea} from "/src/js/finances/view/windows/main/ClickableEmptyArea.js";
 
 document.addEventListener("DOMContentLoaded", function() {
     // Имя пользователя во всю ширину
