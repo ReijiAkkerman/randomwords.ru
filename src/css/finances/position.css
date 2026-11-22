@@ -129,20 +129,23 @@ body > .main > .tabWindow {
   flex-direction: column;
   gap: 5px;
 }
-.main-entries-entryForm-funds {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
 .main-entries-entryForm-cathegory {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  column-gap: 8px;
+  column-gap: 10px;
   row-gap: 10px;
 }
 .main-entries-entryForm-cathegory_title {
   grid-column-start: 1;
   grid-column-end: 3;
+}
+.main-entries-entryForm-cathegory_item {
+  display: flex;
+}
+.main-entries-entryForm-funds {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 .main-entries-list {
   display: flex;

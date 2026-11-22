@@ -123,11 +123,11 @@
                     <form class="main-entries-entryForm__form" action="#" method="POST">
                         <div class="main-entries-entryForm-cathegory">
                             <h2 class="main-entries-entryForm_title main-entries-entryForm-cathegory_title">Категория</h2>
-                            <div class="main-entries-entryForm-cathegory_item">
+                            <div class="main-entries-entryForm-cathegory_item main-entries-entryForm-cathegory_loss" style="border-color:#f00;background-color:#f001;">
                                 <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="loss" checked>
                                 <label class="main-entries-entryForm-cathegory__label" for="loss">Расходы</label>
                             </div>
-                            <div class="main-entries-entryForm-cathegory_item">
+                            <div class="main-entries-entryForm-cathegory_item main-entries-entryForm-cathegory_income">
                                 <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="income">
                                 <label class="main-entries-entryForm-cathegory__label" for="income">Доходы</label>
                             </div>
