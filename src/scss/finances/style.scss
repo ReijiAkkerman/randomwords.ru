@@ -238,15 +238,15 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                     height: 30px;
                 }
 
-                &__input {
-                    &#loss {
-                        accent-color: #f00;
-                    }
+                // &__input {
+                //     &#loss {
+                //         accent-color: #f00;
+                //     }
 
-                    &#income {
-                        accent-color: #0a0;
-                    }
-                }
+                //     &#income {
+                //         accent-color: #0a0;
+                //     }
+                // }
 
                 &__label {
                     width: 100%;
@@ -255,15 +255,15 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                     color: var(--inactive-color);
                 }
 
-                &__input:checked + &__label {
-                    &[for="loss"] {
-                        color: #f00;
-                    }
+                // &__input:checked + &__label {
+                //     &[for="loss"] {
+                //         color: #f00;
+                //     }
 
-                    &[for="income"] {
-                        color: #0a0;
-                    }
-                }
+                //     &[for="income"] {
+                //         color: #0a0;
+                //     }
+                // }
             }
 
             &-funds {

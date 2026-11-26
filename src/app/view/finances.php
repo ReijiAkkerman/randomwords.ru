@@ -124,8 +124,8 @@
                         <div class="main-entries-entryForm-cathegory">
                             <h2 class="main-entries-entryForm_title main-entries-entryForm-cathegory_title">Категория</h2>
                             <div class="main-entries-entryForm-cathegory_item" data-color_when_active="#f00" style="border-color:#f00;background-color:#f001;">
-                                <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="loss" checked>
-                                <label class="main-entries-entryForm-cathegory__label" for="loss">Расходы</label>
+                                <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="loss" checked style="accent-color:#f00;">
+                                <label class="main-entries-entryForm-cathegory__label" for="loss" style="color:#f00;">Расходы</label>
                             </div>
                             <div class="main-entries-entryForm-cathegory_item" data-color_when_active="#0a0">
                                 <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="income">
@@ -134,9 +134,9 @@
                         </div>
                         <div class="main-entries-entryForm-funds">
                             <h2 class="main-entries-entryForm_title">Фонд</h2>
-                            <div class="main-entries-entryForm-funds_item">
-                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked>
-                                <label class="main-entries-entryForm-funds__label" for="fund0">Проезд</label>
+                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#f50" style="background:none;background-color:#f501;border-color: #ff5500;">
+                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color: #f50;">
+                                <label class="main-entries-entryForm-funds__label" for="fund0" style="color: #f50;">Проезд</label>
                             </div>
                             <div class="main-entries-entryForm-funds_item">
                                 <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund1">
@@ -446,6 +446,7 @@
         <!-- <script type="module" src="/src/js/finances/view/windows/main/CloseForm.js"></script> -->
             <!-- entries -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/CathegoryRadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundRadioItem.js"></script>
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->
@@ -453,8 +454,6 @@
             <!-- parameters -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/_ItemsOpener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/_ClickableEmptyArea.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/_ClickableEmptyArea.js"></script>
 
 
 
