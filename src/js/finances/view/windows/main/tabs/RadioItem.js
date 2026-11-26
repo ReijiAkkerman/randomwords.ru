@@ -1,6 +1,4 @@
 class RadioItem {
-    static currentlySelectedItem;
-
     item;
     input;
     color;
@@ -9,6 +7,20 @@ class RadioItem {
         this.item = item;
         this.input = input;
         this.color = item.dataset.color_when_active;
+    }
+
+    paintItem() {
+        this.paintBorder(this.item);
+        this.paintBackground(this.item);
+    }
+
+    resetPreviousItemColors(item) {
+        this.resetBorder(item);
+        this.resetBackground(item);
+    }
+
+    clickInput() {
+        this.input.click();
     }
 
     paintBorder(item) {

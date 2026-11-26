@@ -9,19 +9,9 @@ class CathegoryRadioItem extends RadioItem {
     }
 
     paintItem() {
-        this.#resetPreviousItemColors(CathegoryRadioItem.currentlySelectedItem);
-        this.paintBorder(this.item);
-        this.paintBackground(this.item);
+        this.resetPreviousItemColors(CathegoryRadioItem.currentlySelectedItem);
+        super.paintItem();
         CathegoryRadioItem.currentlySelectedItem = this.item;
-    }
-
-    clickInput() {
-        this.input.click();
-    }
-
-    #resetPreviousItemColors(item) {
-        this.resetBorder(item);
-        this.resetBackground(item);
     }
 
     paintBackground(item) {
