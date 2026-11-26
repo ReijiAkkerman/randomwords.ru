@@ -1,4 +1,4 @@
-import {ClickableEmptyArea} from "/src/js/finances/view/windows/main/ClickableEmptyArea.js";
+import {ClickableEmptyArea} from "/src/js/finances/view/windows/main/tabs/ClickableEmptyArea.js";
 
 document.addEventListener("DOMContentLoaded", function() {
     let recipient_items = document.querySelectorAll('.main-settings-parametersEditing-recipients-selectForDisplaying-items_item');
