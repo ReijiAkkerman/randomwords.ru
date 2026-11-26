@@ -1,47 +1,34 @@
-class CathegoryRadioItem {
+import {RadioItem} from "/src/js/finances/view/windows/main/tabs/RadioItem.js";
+
+class CathegoryRadioItem extends RadioItem {
     static currentlySelectedItem;
-
-    #item;
-    #input;
-    #color;
-
+    
     constructor(item, input, setAsCurrentlySelected = false) {
         if(setAsCurrentlySelected === true) CathegoryRadioItem.currentlySelectedItem = item;
-        this.#item = item;
-        this.#input = input;
-        this.#color = item.dataset.color_when_active;
-
+        super(item, input);
     }
 
     paintItem() {
         this.#resetPreviousItemColors(CathegoryRadioItem.currentlySelectedItem);
-        this.#paintBorder(this.#item);
-        this.#paintBackground(this.#item);
-        CathegoryRadioItem.currentlySelectedItem = this.#item;
+        this.paintBorder(this.item);
+        this.paintBackground(this.item);
+        CathegoryRadioItem.currentlySelectedItem = this.item;
     }
 
     clickInput() {
-        this.#input.click();
+        this.input.click();
     }
 
     #resetPreviousItemColors(item) {
-        this.#resetBorder(item);
-        this.#resetBackground(item);
+        this.resetBorder(item);
+        this.resetBackground(item);
     }
 
-    #paintBorder(item) {
-        item.style.borderColor = this.#color;
+    paintBackground(item) {
+        item.style.backgroundColor = this.color + 1;
     }
 
-    #resetBorder(item) {
-        item.style.borderColor = '';
-    }
-
-    #paintBackground(item) {
-        item.style.backgroundColor = this.#color + 1;
-    }
-
-    #resetBackground(item) {
+    resetBackground(item) {
         item.style.backgroundColor = '';
     }
 }
@@ -52,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function() {
     let input;
     for(let i = 0; i < items.length; i++) {
         input = items[i].querySelector('.main-entries-entryForm-cathegory__input');
-        if(i === 0) objectsForItems[i] = new CathegoryRadioItem(items[i], input, true);
+        if(input.checked === true) objectsForItems[i] = new CathegoryRadioItem(items[i], input, true);
         else objectsForItems[i] = new CathegoryRadioItem(items[i], input);
         input.addEventListener('change', objectsForItems[i].paintItem.bind(objectsForItems[i]));
         items[i].addEventListener('click', objectsForItems[i].clickInput.bind(objectsForItems[i]));
