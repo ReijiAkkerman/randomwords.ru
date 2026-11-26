@@ -2,11 +2,13 @@ class CathegoryRadioItem {
     static currentlySelectedItem;
 
     #item;
+    #input;
     #color;
 
-    constructor(item, setAsCurrentlySelected = false) {
+    constructor(item, input, setAsCurrentlySelected = false) {
         if(setAsCurrentlySelected === true) CathegoryRadioItem.currentlySelectedItem = item;
         this.#item = item;
+        this.#input = input;
         this.#color = item.dataset.color_when_active;
 
     }
@@ -16,6 +18,10 @@ class CathegoryRadioItem {
         this.#paintBorder(this.#item);
         this.#paintBackground(this.#item);
         CathegoryRadioItem.currentlySelectedItem = this.#item;
+    }
+
+    clickInput() {
+        this.#input.click();
     }
 
     #resetPreviousItemColors(item) {
@@ -46,8 +52,9 @@ document.addEventListener("DOMContentLoaded", function() {
     let input;
     for(let i = 0; i < items.length; i++) {
         input = items[i].querySelector('.main-entries-entryForm-cathegory__input');
-        if(i === 0) objectsForItems[i] = new CathegoryRadioItem(items[i], true);
-        else objectsForItems[i] = new CathegoryRadioItem(items[i]);
+        if(i === 0) objectsForItems[i] = new CathegoryRadioItem(items[i], input, true);
+        else objectsForItems[i] = new CathegoryRadioItem(items[i], input);
         input.addEventListener('change', objectsForItems[i].paintItem.bind(objectsForItems[i]));
+        items[i].addEventListener('click', objectsForItems[i].clickInput.bind(objectsForItems[i]));
     }
 });
