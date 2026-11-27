@@ -134,9 +134,9 @@
                         </div>
                         <div class="main-entries-entryForm-funds">
                             <h2 class="main-entries-entryForm_title">Фонд</h2>
-                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#f50" style="background-color:#f501;border-color:#f50;">
-                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f50;">
-                                <label class="main-entries-entryForm-funds__label" for="fund0" style="color:#f50;">Проезд</label>
+                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#f00" style="background:none;background-color:#f001;border-color:#f00;">
+                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f00;">
+                                <label class="main-entries-entryForm-funds__label" for="fund0" style="color:#f00;">Проезд</label>
                             </div>
                             <div class="main-entries-entryForm-funds_item" data-color_when_active="#0a0">
                                 <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund1">
@@ -147,6 +147,7 @@
                                 <label class="main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
                             </div>
                         </div>
+
                     </form>
                 </div>
                 <button class="main-entries-showFormButton">
@@ -225,24 +226,6 @@
                                     </button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_saveChanges">Изменить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_remove">
-                                        <svg viewBox="0 0 1024 1024">
-                                            <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
-                                        </svg>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="main-settings-parametersEditing-types">
-                            <button class="main-settings-parametersEditing_switchButton">Типы</button>
-                            <div class="main-settings-parametersEditing_contentsArea" style="display:none;">
-                                <select class="main-settings-parametersEditing__select" name="type" id="main-settings-types">
-                                    <option value="Еда">Еда</option>
-                                    <option value="Проезд">Проезд</option>
-                                </select>
-                                <input class="main-settings-parametersEditing__input" type="text" name="typename" placeholder="Наименование типа">
-                                <div class="main-settings-parametersEditing-types-actions">
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-types-actions_saveChanges">Изменить</button>
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-types-actions_removeType">
                                         <svg viewBox="0 0 1024 1024">
                                             <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
                                         </svg>

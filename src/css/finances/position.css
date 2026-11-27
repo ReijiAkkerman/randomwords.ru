@@ -218,7 +218,7 @@ body > .main > .tabWindow {
   justify-content: center;
   gap: 10px;
 }
-.main-settings-parametersEditing-users-actions, .main-settings-parametersEditing-recipients-actions, .main-settings-parametersEditing-types-actions {
+.main-settings-parametersEditing-users-actions, .main-settings-parametersEditing-recipients-actions {
   display: flex;
   justify-content: center;
   gap: 10px;
