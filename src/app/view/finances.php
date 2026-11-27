@@ -134,15 +134,15 @@
                         </div>
                         <div class="main-entries-entryForm-funds">
                             <h2 class="main-entries-entryForm_title">Фонд</h2>
-                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#f50" style="background:none;background-color:#f501;border-color: #ff5500;">
-                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color: #f50;">
-                                <label class="main-entries-entryForm-funds__label" for="fund0" style="color: #f50;">Проезд</label>
+                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#f50" style="background-color:#f501;border-color:#f50;">
+                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f50;">
+                                <label class="main-entries-entryForm-funds__label" for="fund0" style="color:#f50;">Проезд</label>
                             </div>
-                            <div class="main-entries-entryForm-funds_item">
+                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#0a0">
                                 <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund1">
                                 <label class="main-entries-entryForm-funds__label" for="fund1">Питание</label>
                             </div>
-                            <div class="main-entries-entryForm-funds_item">
+                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#00f">
                                 <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund2">
                                 <label class="main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
                             </div>
