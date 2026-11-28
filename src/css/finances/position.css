@@ -129,6 +129,11 @@ body > .main > .tabWindow {
   flex-direction: column;
   gap: 5px;
 }
+.main-entries-entryForm-groupBar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
 .main-entries-entryForm-cathegory {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -143,6 +148,11 @@ body > .main > .tabWindow {
   display: flex;
 }
 .main-entries-entryForm-funds {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.main-entries-entryForm-funds_funds {
   display: flex;
   flex-direction: column;
   gap: 5px;

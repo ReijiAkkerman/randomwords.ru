@@ -164,6 +164,12 @@ body {
                 gap: 5px;
             }
 
+            &-groupBar {
+                display: flex;
+                justify-content: center;
+                gap: 10px;
+            }
+
             &-cathegory {
                 display: grid;
                 grid-template-columns: 1fr 1fr;
@@ -184,6 +190,12 @@ body {
                 display: flex;
                 flex-direction: column;
                 gap: 5px;
+                
+                &_funds {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                }
 
                 &_item {
                     display: flex;

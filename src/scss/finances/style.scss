@@ -12,6 +12,20 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
     padding: 5px;
 }
 .main {
+    &-formRadioItem {
+        box-sizing: border-box;
+        border: 1px solid var(--inactive-color);
+        border-radius: 15px;
+        padding: 2px 15px 2px 8px;
+        height: 30px;
+        background: linear-gradient(90deg, #0000, #0000, #0000000a);
+
+        &__label {
+            font-size: 20px;
+            color: var(--inactive-color);
+        }
+    }
+
     &-goals {
         &-list {
             padding: 10px;
@@ -223,64 +237,38 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
         &-entryForm {
             padding: 2px 10px 10px 10px;
 
-            &_title {
+            &_title, &-groupBar_title {
                 font-weight: normal;
                 text-align: center;
                 font-size: 25px;
             }
 
-            &-cathegory {
-                &_item {
-                    box-sizing: border-box;
-                    border: 1px solid var(--inactive-color);
-                    border-radius: 15px;
-                    padding: 2px 15px 2px 8px;
-                    height: 30px;
+            &-groupBar {
+                &_title {
+                    color: var(--inactive-color);
                 }
 
-                // &__input {
-                //     &#loss {
-                //         accent-color: #f00;
-                //     }
+                &_switcher {
+                    padding: 2px 8px;
+                    border-bottom: 1px solid #0000;
+                }
+            }
 
-                //     &#income {
-                //         accent-color: #0a0;
-                //     }
-                // }
+            &-cathegory {
+                &_item {
+                    background: none;
+                }
 
                 &__label {
                     width: 100%;
                     text-align: center;
-                    font-size: 20px;
-                    color: var(--inactive-color);
                 }
-
-                // &__input:checked + &__label {
-                //     &[for="loss"] {
-                //         color: #f00;
-                //     }
-
-                //     &[for="income"] {
-                //         color: #0a0;
-                //     }
-                // }
             }
 
-            &-funds {
-                &_item {
-                    box-sizing: border-box;
-                    border: 1px solid var(--inactive-color);
-                    border-radius: 15px;
-                    padding: 2px 15px 2px 8px;
-                    background: linear-gradient(90deg, #0000, #0000, #0000000a);
-                    min-height: 30px;
-                }
-
+            &-funds, &-goals {
                 &__label {
                     line-height: 18px;
                     padding-left: 5px;
-                    font-size: 20px;
-                    color: var(--inactive-color);
                 }
             }
         }

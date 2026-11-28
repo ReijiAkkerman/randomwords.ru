@@ -123,28 +123,40 @@
                     <form class="main-entries-entryForm__form" action="#" method="POST">
                         <div class="main-entries-entryForm-cathegory">
                             <h2 class="main-entries-entryForm_title main-entries-entryForm-cathegory_title">Категория</h2>
-                            <div class="main-entries-entryForm-cathegory_item" data-color_when_active="#f00" style="border-color:#f00;background-color:#f001;">
+                            <div class="main-formRadioItem main-entries-entryForm-cathegory_item" data-color_when_active="#f00" style="border-color:#f00;background-color:#f001;">
                                 <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="loss" checked style="accent-color:#f00;">
-                                <label class="main-entries-entryForm-cathegory__label" for="loss" style="color:#f00;">Расходы</label>
+                                <label class="main-formRadioItem__label main-entries-entryForm-cathegory__label" for="loss" style="color:#f00;">Расходы</label>
                             </div>
-                            <div class="main-entries-entryForm-cathegory_item" data-color_when_active="#0a0">
+                            <div class="main-formRadioItem main-entries-entryForm-cathegory_item" data-color_when_active="#0a0">
                                 <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="income">
-                                <label class="main-entries-entryForm-cathegory__label" for="income">Доходы</label>
+                                <label class="main-formRadioItem__label main-entries-entryForm-cathegory__label" for="income">Доходы</label>
                             </div>
                         </div>
                         <div class="main-entries-entryForm-funds">
-                            <h2 class="main-entries-entryForm_title">Фонд</h2>
-                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#f00" style="background:none;background-color:#f001;border-color:#f00;">
-                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f00;">
-                                <label class="main-entries-entryForm-funds__label" for="fund0" style="color:#f00;">Проезд</label>
+                            <div class="main-entries-entryForm-groupBar">
+                                <button class="main-entries-entryForm-groupBar_switcher" style="border-color:#000;">
+                                    <h2 class="main-entries-entryForm-groupBar_title" style="color:#000;">Фонд</h2>
+                                </button>
+                                <button class="main-entries-entryForm-groupBar_switcher">
+                                    <h2 class="main-entries-entryForm-groupBar_title">Цель</h2>
+                                </button>
                             </div>
-                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#0a0">
-                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund1">
-                                <label class="main-entries-entryForm-funds__label" for="fund1">Питание</label>
+                            <div class="main-entries-entryForm-funds_funds">
+                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#f00" style="background:none;background-color:#f001;border-color:#f00;">
+                                    <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f00;">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund0" style="color:#f00;">Проезд</label>
+                                </div>
+                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#0a0">
+                                    <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund1">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund1">Питание</label>
+                                </div>
+                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#00f">
+                                    <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund2">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
+                                </div>
                             </div>
-                            <div class="main-entries-entryForm-funds_item" data-color_when_active="#00f">
-                                <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund2">
-                                <label class="main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
+                            <div class="main-entries-entryForm-funds_goals">
+
                             </div>
                         </div>
 
