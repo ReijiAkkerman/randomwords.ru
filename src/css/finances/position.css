@@ -26,6 +26,10 @@ body > .main > .tabWindow {
   z-index: 1;
 }
 
+.main-formRadioItem {
+  display: flex;
+  align-items: center;
+}
 .main-goals-list {
   display: flex;
   flex-direction: column;
@@ -144,22 +148,15 @@ body > .main > .tabWindow {
   grid-column-start: 1;
   grid-column-end: 3;
 }
-.main-entries-entryForm-cathegory_item {
-  display: flex;
-}
 .main-entries-entryForm-funds {
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
-.main-entries-entryForm-funds_funds {
+.main-entries-entryForm-funds_funds, .main-entries-entryForm-funds_goals {
   display: flex;
   flex-direction: column;
   gap: 5px;
-}
-.main-entries-entryForm-funds_item {
-  display: flex;
-  align-items: center;
 }
 .main-entries-list {
   display: flex;
