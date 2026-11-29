@@ -25,16 +25,6 @@ class FundRadioItem extends RadioItem {
         FundRadioItem.currentlySelected_input = this.input;
         FundRadioItem.currentlySelected_label = this.label;
     }
-
-    paintBackground(item) {
-        item.style.background = 'none';
-        super.paintBackground(item);
-    }
-
-    resetBackground(item) {
-        super.resetBackground(item);
-        item.style.background = '';
-    }
 }
 
 document.addEventListener("DOMContentLoaded", function() {

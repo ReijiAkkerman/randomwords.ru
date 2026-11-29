@@ -155,14 +155,13 @@
                                     <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
                                 </div>
                             </div>
-                            <div class="main-entries-entryForm-funds_goals">
+                            <div class="main-entries-entryForm-funds_goals" style="display:;">
                                 <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#c0f">
-                                    <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal0">
+                                    <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal0" checked>
                                     <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal0">Купить машину</label>
                                 </div>
                             </div>
                         </div>
-
                     </form>
                 </div>
                 <button class="main-entries-showFormButton">
@@ -445,6 +444,7 @@
             <!-- entries -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/CathegoryRadioItem.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundRadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/GoalRadioItem.js"></script>
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->

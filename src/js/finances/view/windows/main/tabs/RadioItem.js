@@ -38,10 +38,12 @@ class RadioItem {
     }
 
     paintBackground(item) {
+        item.style.background = 'none';
         item.style.backgroundColor = this.color + 1;
     }
 
     resetBackground(item) {
+        item.style.background = '';
         item.style.backgroundColor = '';
     }
 
