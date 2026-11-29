@@ -153,9 +153,13 @@
                                 </div>
                             </div>
                             <div class="main-entries-entryForm-funds_section main-entries-entryForm-funds_goals" style="display:;">
-                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#c0f">
-                                    <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal0" checked>
-                                    <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal0">Купить машину</label>
+                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#c0f" style="background:none;background-color:#c0f1;border-color:#c0f;">
+                                    <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal0" checked style="accent-color:#c0f;">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal0" style="color:#c0f;">Купить машину</label>
+                                </div>
+                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#950">
+                                    <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal1">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal1">Купить игровой ноутбук</label>
                                 </div>
                             </div>
                         </div>
