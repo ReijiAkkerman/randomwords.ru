@@ -198,15 +198,14 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
 .main-entries-entryForm {
   padding: 2px 10px 10px 10px;
 }
-.main-entries-entryForm_title, .main-entries-entryForm-groupBar_title {
+.main-entries-entryForm_title {
   font-weight: normal;
   text-align: center;
   font-size: 25px;
 }
-.main-entries-entryForm-groupBar_title {
-  color: var(--inactive-color);
-}
 .main-entries-entryForm-groupBar_switcher {
+  color: var(--inactive-color);
+  font-size: 25px;
   padding: 2px 8px;
   border-bottom: 1px solid rgba(0, 0, 0, 0);
 }

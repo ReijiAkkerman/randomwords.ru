@@ -134,14 +134,11 @@
                         </div>
                         <div class="main-entries-entryForm-funds">
                             <div class="main-entries-entryForm-groupBar">
-                                <button class="main-entries-entryForm-groupBar_switcher">
-                                    <h2 class="main-entries-entryForm-groupBar_title">Фонд</h2>
-                                </button>
-                                <button class="main-entries-entryForm-groupBar_switcher"style="border-color:#000;">
-                                    <h2 class="main-entries-entryForm-groupBar_title" style="color:#000;">Цель</h2>
-                                </button>
+                                <!-- Порядок кнопок должен соответствовать порядку разделов -->
+                                <button class="main-entries-entryForm-groupBar_switcher">Фонд</button>
+                                <button class="main-entries-entryForm-groupBar_switcher" style="border-color:#000;color:#000;">Цель</button>
                             </div>
-                            <div class="main-entries-entryForm-funds_funds" style="display:none;">
+                            <div class="main-entries-entryForm-funds_section main-entries-entryForm-funds_funds" style="display:none;">
                                 <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#f00" style="background:none;background-color:#f001;border-color:#f00;">
                                     <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f00;">
                                     <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund0" style="color:#f00;">Проезд</label>
@@ -155,7 +152,7 @@
                                     <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
                                 </div>
                             </div>
-                            <div class="main-entries-entryForm-funds_goals" style="display:;">
+                            <div class="main-entries-entryForm-funds_section main-entries-entryForm-funds_goals" style="display:;">
                                 <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#c0f">
                                     <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal0" checked>
                                     <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal0">Купить машину</label>
@@ -445,6 +442,7 @@
         <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/CathegoryRadioItem.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundRadioItem.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/GoalRadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundsGoalsSwitcher.js"></script>
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->
