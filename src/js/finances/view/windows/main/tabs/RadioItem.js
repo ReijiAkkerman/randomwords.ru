@@ -11,6 +11,18 @@ class RadioItem {
         this.color = item.dataset.color_when_active;
     }
 
+    switchItem(selected) {
+        this.resetPreviousItemColors(
+            selected.item,
+            selected.input,
+            selected.label
+        );
+        this.paintItem(this.item, this.input, this.label);
+        selected.item = this.item;
+        selected.input = this.input;
+        selected.label = this.label;
+    }
+
     paintItem() {
         this.paintBorder(this.item);
         this.paintBackground(this.item);
@@ -23,6 +35,12 @@ class RadioItem {
         this.resetBackground(item);
         this.resetInput(input);
         this.resetLabel(label);
+    }
+
+    setAsSelected(selected) {
+        selected.item = this.item;
+        selected.input = this.input;
+        selected.label = this.label;
     }
 
     clickInput() {

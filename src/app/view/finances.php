@@ -121,6 +121,18 @@
                 </div>
                 <div class="main-entries-entryForm" style="display:none;">
                     <form class="main-entries-entryForm__form" action="#" method="POST">
+                        <!-- Пользователь - это тот кто НЕПОСРЕДСТВЕННО влияет на 
+                        финансовое состояние фонда (т.е. тот кто при тратах берет деньги из фонда,
+                        а при поступлениях кладет) -->
+                        <div class="main-entries-entryForm-user">
+                            <h2 class="main-entries-entryForm_title">Пользователь</h2>
+                            <div class="main-entries-entryForm-user_list">
+                                <div class="main-formRadioItem main-entries-entryForm-user_item">
+                                    <input class="main-entries-entryForm-cathegory__input" type="radio" name="user" id="user0" checked>
+                                    <label class="" for="user0">Вова</label>
+                                </div>
+                            </div>
+                        </div>
                         <div class="main-entries-entryForm-cathegory">
                             <h2 class="main-entries-entryForm_title main-entries-entryForm-cathegory_title">Категория</h2>
                             <div class="main-formRadioItem main-entries-entryForm-cathegory_item" data-color_when_active="#f00" style="border-color:#f00;background-color:#f001;">
@@ -443,9 +455,9 @@
         <!-- Раскоментировать скрипт CloseForm когда напишу все формы для создания записей -->
         <!-- <script type="module" src="/src/js/finances/view/windows/main/CloseForm.js"></script> -->
             <!-- entries -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/CathegoryRadioItem.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundRadioItem.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/GoalRadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/cathegory_RadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/fund_RadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/goal_RadioItem.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundsGoalsSwitcher.js"></script>
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
