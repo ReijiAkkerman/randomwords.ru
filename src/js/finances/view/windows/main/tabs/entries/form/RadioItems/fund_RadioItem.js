@@ -1,12 +1,12 @@
 import {RadioItem} from "/src/js/finances/view/windows/main/tabs/RadioItem.js";
 
 document.addEventListener("DOMContentLoaded", function() {
-    let items = document.querySelectorAll('.main-entries-entryForm-goals_item');
+    let items = document.querySelectorAll('.main-entries-entryForm-fund_item');
     let objectsForItems = new Array(items.length);
     let input, label, selected;
     for(let i = 0; i < items.length; i++) {
-        input = items[i].querySelector('.main-entries-entryForm-goals__input');
-        label = items[i].querySelector('.main-entries-entryForm-goals__label');
+        input = items[i].querySelector('.main-entries-entryForm-fund__input');
+        label = items[i].querySelector('.main-entries-entryForm-fund__label');
         objectsForItems[i] = new RadioItem(items[i], input, label);
         if(input.checked === true) {
             selected = {

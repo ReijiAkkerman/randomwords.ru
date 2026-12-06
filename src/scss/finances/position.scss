@@ -187,16 +187,10 @@ body {
                 }
             }
 
-            &-funds {
+            &-fundOrGoal, &-funds, &-goals {
                 display: flex;
                 flex-direction: column;
                 gap: 5px;
-
-                &_funds, &_goals {
-                    display: flex;
-                    flex-direction: column;
-                    gap: 5px;
-                }
             }
         }
 

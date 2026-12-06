@@ -1,4 +1,4 @@
-class FundsGoalsSwitcher {
+class FundGoalSwitcher {
     static currentlySelected_section;
     static highlighted_sectionButton;
 
@@ -9,8 +9,8 @@ class FundsGoalsSwitcher {
         this.#section = section;
         this.#button = button;
         if(button.style.color) {
-            FundsGoalsSwitcher.currentlySelected_section = section;
-            FundsGoalsSwitcher.highlighted_sectionButton = button;
+            FundGoalSwitcher.currentlySelected_section = section;
+            FundGoalSwitcher.highlighted_sectionButton = button;
         }
     }
 
@@ -19,13 +19,13 @@ class FundsGoalsSwitcher {
         this.disableSelectedSection();
         this.#enableSection(this.#section);
         this.#highlightSectionButton(this.#button);
-        FundsGoalsSwitcher.currentlySelected_section = this.#section;
-        FundsGoalsSwitcher.highlighted_sectionButton = this.#button;
+        FundGoalSwitcher.currentlySelected_section = this.#section;
+        FundGoalSwitcher.highlighted_sectionButton = this.#button;
     }
 
     disableSelectedSection() {
-        this.#disableSection(FundsGoalsSwitcher.currentlySelected_section);
-        this.#unhighlightSectionButton(FundsGoalsSwitcher.highlighted_sectionButton);
+        this.#disableSection(FundGoalSwitcher.currentlySelected_section);
+        this.#unhighlightSectionButton(FundGoalSwitcher.highlighted_sectionButton);
     }
 
     #disableSection(section) {
@@ -49,10 +49,10 @@ class FundsGoalsSwitcher {
 
 document.addEventListener("DOMContentLoaded", function() {
     let buttons = document.querySelectorAll(".main-entries-entryForm-groupBar_switcher");
-    let sections = document.querySelectorAll(".main-entries-entryForm-funds_section");
+    let sections = document.querySelectorAll(".main-entries-entryForm-fundOrGoal_section");
     let objectsForButtons = new Array(buttons.length);
     for(let i = 0; i < buttons.length; i++) {
-        objectsForButtons[i] = new FundsGoalsSwitcher(sections[i], buttons[i]);
+        objectsForButtons[i] = new FundGoalSwitcher(sections[i], buttons[i]);
         buttons[i].addEventListener('click', objectsForButtons[i].enableSection.bind(objectsForButtons[i]));
     }
 });

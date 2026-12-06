@@ -144,34 +144,34 @@
                                 <label class="main-formRadioItem__label main-entries-entryForm-cathegory__label" for="income">Доходы</label>
                             </div>
                         </div>
-                        <div class="main-entries-entryForm-funds">
+                        <div class="main-entries-entryForm-fundOrGoal">
                             <div class="main-entries-entryForm-groupBar">
                                 <!-- Порядок кнопок должен соответствовать порядку разделов -->
                                 <button class="main-entries-entryForm-groupBar_switcher">Фонд</button>
                                 <button class="main-entries-entryForm-groupBar_switcher" style="border-color:#000;color:#000;">Цель</button>
                             </div>
-                            <div class="main-entries-entryForm-funds_section main-entries-entryForm-funds_funds" style="display:none;">
-                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#f00" style="background:none;background-color:#f001;border-color:#f00;">
-                                    <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f00;">
-                                    <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund0" style="color:#f00;">Проезд</label>
+                            <div class="main-entries-entryForm-fundOrGoal_section main-entries-entryForm-funds" style="display:none;">
+                                <div class="main-formRadioItem main-entries-entryForm-fund_item" data-color_when_active="#f00" style="background:none;background-color:#f001;border-color:#f00;">
+                                    <input class="main-entries-entryForm-fund__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f00;">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-fund__label" for="fund0" style="color:#f00;">Проезд</label>
                                 </div>
-                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#0a0">
-                                    <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund1">
-                                    <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund1">Питание</label>
+                                <div class="main-formRadioItem main-entries-entryForm-fund_item" data-color_when_active="#0a0">
+                                    <input class="main-entries-entryForm-fund__input" type="radio" name="fund" id="fund1">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-fund__label" for="fund1">Питание</label>
                                 </div>
-                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#00f">
-                                    <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund2">
-                                    <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
+                                <div class="main-formRadioItem main-entries-entryForm-fund_item" data-color_when_active="#00f">
+                                    <input class="main-entries-entryForm-fund__input" type="radio" name="fund" id="fund2">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-fund__label" for="fund2">Вкусняшки</label>
                                 </div>
                             </div>
-                            <div class="main-entries-entryForm-funds_section main-entries-entryForm-funds_goals" style="display:;">
-                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#c0f" style="background:none;background-color:#c0f1;border-color:#c0f;">
-                                    <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal0" checked style="accent-color:#c0f;">
-                                    <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal0" style="color:#c0f;">Купить машину</label>
+                            <div class="main-entries-entryForm-fundOrGoal_section main-entries-entryForm-goals" style="display:;">
+                                <div class="main-formRadioItem main-entries-entryForm-goal_item" data-color_when_active="#c0f" style="background:none;background-color:#c0f1;border-color:#c0f;">
+                                    <input class="main-entries-entryForm-goal__input" type="radio" name="goal" id="goal0" checked style="accent-color:#c0f;">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-goal__label" for="goal0" style="color:#c0f;">Купить машину</label>
                                 </div>
-                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#950">
-                                    <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal1">
-                                    <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal1">Купить игровой ноутбук</label>
+                                <div class="main-formRadioItem main-entries-entryForm-goal_item" data-color_when_active="#950">
+                                    <input class="main-entries-entryForm-goal__input" type="radio" name="goal" id="goal1">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-goal__label" for="goal1">Купить игровой ноутбук</label>
                                 </div>
                             </div>
                         </div>
@@ -452,13 +452,13 @@
         <!-- main window -->
         <script type="module" src="/src/js/finances/view/windows/main/TabBarButton.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/AddNew.js"></script>
-        <!-- Раскоментировать скрипт CloseForm когда напишу все формы для создания записей -->
+        <!-- Раскоментировать скрипт CloseForm когда напишу все формы -->
         <!-- <script type="module" src="/src/js/finances/view/windows/main/CloseForm.js"></script> -->
             <!-- entries -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/cathegory_RadioItem.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/fund_RadioItem.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/goal_RadioItem.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundsGoalsSwitcher.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/RadioItems/cathegory_RadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/RadioItems/fund_RadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/RadioItems/goal_RadioItem.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundGoalSwitcher.js"></script>
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->
