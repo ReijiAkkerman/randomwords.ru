@@ -148,7 +148,12 @@ body > .main > .tabWindow {
   grid-column-start: 1;
   grid-column-end: 3;
 }
-.main-entries-entryForm-fundOrGoal, .main-entries-entryForm-funds, .main-entries-entryForm-goals {
+.main-entries-entryForm-user_list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.main-entries-entryForm-fundOrGoal, .main-entries-entryForm-funds, .main-entries-entryForm-goals, .main-entries-entryForm-user {
   display: flex;
   flex-direction: column;
   gap: 5px;

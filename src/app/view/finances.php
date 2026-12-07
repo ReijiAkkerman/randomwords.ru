@@ -127,9 +127,13 @@
                         <div class="main-entries-entryForm-user">
                             <h2 class="main-entries-entryForm_title">Пользователь</h2>
                             <div class="main-entries-entryForm-user_list">
-                                <div class="main-formRadioItem main-entries-entryForm-user_item">
-                                    <input class="main-entries-entryForm-cathegory__input" type="radio" name="user" id="user0" checked>
-                                    <label class="" for="user0">Вова</label>
+                                <div class="main-formCheckboxItem main-entries-entryForm-user_item">
+                                    <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user0" checked>
+                                    <label class="main-formCheckboxItem__label main-entries-entryForm-user__label" for="user0">Вова</label>
+                                </div>
+                                <div class="main-formCheckboxItem main-entries-entryForm-user_item">
+                                    <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user1" checked>
+                                    <label class="main-formCheckboxItem__label main-entries-entryForm-user__label" for="user1">Катя</label>
                                 </div>
                             </div>
                         </div>

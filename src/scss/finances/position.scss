@@ -17,7 +17,6 @@ body {
             box-sizing: border-box;
         }
     }
-
 }
 
 .title {
@@ -187,7 +186,15 @@ body {
                 }
             }
 
-            &-fundOrGoal, &-funds, &-goals {
+            &-user {
+                &_list {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                }
+            }
+
+            &-fundOrGoal, &-funds, &-goals, &-user {
                 display: flex;
                 flex-direction: column;
                 gap: 5px;

@@ -12,17 +12,32 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
     padding: 5px;
 }
 .main {
-    &-formRadioItem {
-        box-sizing: border-box;
-        border: 1px solid var(--inactive-color);
-        border-radius: 15px;
-        padding: 2px 15px 2px 8px;
-        height: 30px;
-        background: linear-gradient(90deg, #0000, #0000, #0000000a);
+    &-form {
+        &RadioItem {
+            box-sizing: border-box;
+            border: 1px solid var(--inactive-color);
+            border-radius: 15px;
+            padding: 2px 15px 2px 8px;
+            height: 30px;
+            background: linear-gradient(90deg, #0000, #0000, #0000000a);
+    
+            &__label {
+                font-size: 20px;
+                color: var(--inactive-color);
+            }
+        }
 
-        &__label {
-            font-size: 20px;
-            color: var(--inactive-color);
+        &CheckboxItem {
+            box-sizing: border-box;
+            border-left: 3px solid var(--inactive-color);
+            // border-bottom: 1px solid var(--inactive-color);
+            padding: 0 5px;
+            background: linear-gradient(90deg, #0000, #0000, #00000008, #0001);
+
+            &__label {
+                font-size: 20px;
+                color: var(--main-text-color);
+            }
         }
     }
 
