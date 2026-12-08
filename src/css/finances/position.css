@@ -265,6 +265,11 @@ body > .main > .tabWindow {
   justify-content: center;
   gap: 30px;
 }
+.main-settings-searchAndFilters-users__div, .main-settings-searchAndFilters-recipients__div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
 .main-settings-searchAndFilters-sum__div {
   display: flex;
   justify-content: center;

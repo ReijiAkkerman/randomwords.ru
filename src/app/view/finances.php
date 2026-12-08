@@ -314,29 +314,29 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="main-settings-searchAndFilters-recipients">
-                            <button class="main-settings-searchAndFilters_switchButton">Получатели</button>
-                            <div class="main-settings-searchAndFilters_contentsArea main-settings-searchAndFilters-recipients__div" style="display:none;">
-                                <div class="main-settings-searchAndFilters-recipients_firstItem">
-                                    <input class="main-settings-searchAndFilters__input" type="checkbox" name="filter_recipient0" id="settings-filters_recipient0">
-                                    <label class="main-settings-searchAndFilters__label" for="settings-filters_recipient0">Я</label>
-                                </div>
-                                <div class="main-settings-searchAndFilters-recipients_lastItem">
-                                    <input class="main-settings-searchAndFilters__input" type="checkbox" name="filter_recipient1" id="settings-filters_recipient1">
-                                    <label class="main-settings-searchAndFilters__label" for="settings-filters_recipient1">Катя</label>
-                                </div>
-                            </div>
-                        </div>
                         <div class="main-settings-searchAndFilters-users">
                             <button class="main-settings-searchAndFilters_switchButton">Пользователи</button>
                             <div class="main-settings-searchAndFilters_contentsArea main-settings-searchAndFilters-users__div" style="display:none;">
-                                <div class=" main-settings-searchAndFilters-users_firstItem">
-                                    <input class="main-settings-searchAndFilters__input" type="checkbox" name="filter_user0" id="settings-filters_user0" checked>
-                                    <label class="main-settings-searchAndFilters__label" for="settings-filters_user0">Я</label>
+                                <div class="main-formCheckboxItem">
+                                    <input class="" type="checkbox" name="filter_user0" id="settings-filters_user0" checked>
+                                    <label class="main-formCheckboxItem__label" for="settings-filters_user0">Я</label>
                                 </div>
-                                <div class="main-settings-searchAndFilters-users_lastItem">
-                                    <input class="main-settings-searchAndFilters__input" type="checkbox" name="filter_user1" id="settings-filters_user1">
-                                    <label class="main-settings-searchAndFilters__label" for="settings-filters_user1">Катя</label>
+                                <div class="main-formCheckboxItem">
+                                    <input class="" type="checkbox" name="filter_user1" id="settings-filters_user1">
+                                    <label class="main-formCheckboxItem__label" for="settings-filters_user1">Катя</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-settings-searchAndFilters-recipients">
+                            <button class="main-settings-searchAndFilters_switchButton">Получатели</button>
+                            <div class="main-settings-searchAndFilters_contentsArea main-settings-searchAndFilters-recipients__div" style="display:none;">
+                                <div class="main-formCheckboxItem">
+                                    <input class="" type="checkbox" name="filter_recipient0" id="settings-filters_recipient0">
+                                    <label class="main-formCheckboxItem__label" for="settings-filters_recipient0">Я</label>
+                                </div>
+                                <div class="main-formCheckboxItem">
+                                    <input class="" type="checkbox" name="filter_recipient1" id="settings-filters_recipient1">
+                                    <label class="main-formCheckboxItem__label" for="settings-filters_recipient1">Катя</label>
                                 </div>
                             </div>
                         </div>

@@ -338,6 +338,14 @@ body {
                 }
             }
 
+            &-users, &-recipients {
+                &__div {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                }
+            }
+
             &-sum {
                 &__div {
                     display: flex;
