@@ -26,9 +26,11 @@ body {
 }
 
 .main {
-    &-formRadioItem {
-        display: flex;
-        align-items: center;
+    &-form {
+        &RadioItem {
+            display: flex;
+            align-items: center;
+        }
     }
 
     &-goals {
@@ -183,6 +185,10 @@ body {
                 &_title {
                     grid-column-start: 1;
                     grid-column-end: 3;
+                }
+
+                &__label {
+                    align-self: baseline;
                 }
             }
 

@@ -44,7 +44,8 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
 }
 .main-formCheckboxItem {
   box-sizing: border-box;
-  border-left: 3px solid var(--inactive-color);
+  border-left: 1px solid var(--inactive-color);
+  border-bottom: 1px solid var(--inactive-color);
   padding: 0 5px;
   background: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.031372549), rgba(0, 0, 0, 0.0666666667));
 }

@@ -148,6 +148,9 @@ body > .main > .tabWindow {
   grid-column-start: 1;
   grid-column-end: 3;
 }
+.main-entries-entryForm-cathegory__label {
+  align-self: baseline;
+}
 .main-entries-entryForm-user_list {
   display: flex;
   flex-direction: column;

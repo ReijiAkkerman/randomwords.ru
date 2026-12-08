@@ -128,11 +128,11 @@
                             <h2 class="main-entries-entryForm_title">Пользователь</h2>
                             <div class="main-entries-entryForm-user_list">
                                 <div class="main-formCheckboxItem main-entries-entryForm-user_item">
-                                    <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user0" checked>
+                                    <input class="main-formCheckboxItem__input main-entries-entryForm-user__input" type="checkbox" name="user" id="user0" checked>
                                     <label class="main-formCheckboxItem__label main-entries-entryForm-user__label" for="user0">Вова</label>
                                 </div>
                                 <div class="main-formCheckboxItem main-entries-entryForm-user_item">
-                                    <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user1" checked>
+                                    <input class="main-formCheckboxItem__input main-entries-entryForm-user__input" type="checkbox" name="user" id="user1" checked>
                                     <label class="main-formCheckboxItem__label main-entries-entryForm-user__label" for="user1">Катя</label>
                                 </div>
                             </div>
