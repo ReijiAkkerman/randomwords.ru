@@ -241,7 +241,7 @@ body > .main > .tabWindow {
 .main-settings-parametersEditing-users-selectForDisplaying-items, .main-settings-parametersEditing-recipients-selectForDisplaying-items {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 5px;
 }
 .main-settings-parametersEditing-search__p {
   font-size: 25px;
@@ -264,18 +264,6 @@ body > .main > .tabWindow {
   display: flex;
   justify-content: center;
   gap: 30px;
-}
-.main-settings-searchAndFilters-users__div, .main-settings-searchAndFilters-recipients__div {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 30px;
-  row-gap: 10px;
-}
-.main-settings-searchAndFilters-users_firstItem, .main-settings-searchAndFilters-recipients_firstItem {
-  justify-self: end;
-}
-.main-settings-searchAndFilters-users_lastItem, .main-settings-searchAndFilters-recipients_lastItem {
-  justify-self: start;
 }
 .main-settings-searchAndFilters-sum__div {
   display: flex;

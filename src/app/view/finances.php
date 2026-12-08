@@ -198,13 +198,13 @@
                                 <div class="main-settings-parametersEditing-users-selectForDisplaying">
                                     <p class="main-settings-parametersEditing-users-selectForDisplaying_title">Показывать пользователей</p>
                                     <div class="main-settings-parametersEditing-users-selectForDisplaying-items">
-                                        <div class="main-settings-parametersEditing-users-selectForDisplaying-items_item">
-                                            <input class="main-settings-parametersEditing-users-selectForDisplaying-items__input" type="checkbox" id="main-settings-displayUser0">
-                                            <label class="main-settings-parametersEditing-users-selectForDisplaying-items__label" for="main-settings-displayUser0">Катя</label>
+                                        <div class="main-formCheckboxItem">
+                                            <input class="" type="checkbox" id="main-settings-displayUser0">
+                                            <label class="main-formCheckboxItem__label" for="main-settings-displayUser0">Катя</label>
                                         </div>
-                                        <div class="main-settings-parametersEditing-users-selectForDisplaying-items_item">
-                                            <input class="main-settings-parametersEditing-users-selectForDisplaying-items__input" type="checkbox" id="main-settings-displayUser1">
-                                            <label class="main-settings-parametersEditing-users-selectForDisplaying-items__label" for="main-settings-displayUser1">Вова</label>
+                                        <div class="main-formCheckboxItem">
+                                            <input class="" type="checkbox" id="main-settings-displayUser1">
+                                            <label class="main-formCheckboxItem__label" for="main-settings-displayUser1">Вова</label>
                                         </div>
                                     </div>
                                 </div>
@@ -234,13 +234,13 @@
                                 <div class="main-settings-parametersEditing-recipients-selectForDisplaying">
                                     <p class="main-settings-parametersEditing-recipients-selectForDisplaying_title">Показывать получателей</p>
                                     <div class="main-settings-parametersEditing-recipients-selectForDisplaying-items">
-                                        <div class="main-settings-parametersEditing-recipients-selectForDisplaying-items_item">
-                                            <input class="main-settings-parametersEditing-recipients-selectForDisplaying-items__input" type="checkbox" id="main-settings-displayRecipient0">
-                                            <label class="main-settings-parametersEditing-recipients-selectForDisplaying-items__label" for="main-settings-displayRecipient0">Катя</label>
+                                        <div class="main-formCheckboxItem">
+                                            <input class="" type="checkbox" id="main-settings-displayRecipient0">
+                                            <label class="main-formCheckboxItem__label" for="main-settings-displayRecipient0">Катя</label>
                                         </div>
-                                        <div class="main-settings-parametersEditing-recipients-selectForDisplaying-items_item">
-                                            <input class="main-settings-parametersEditing-recipients-selectForDisplaying-items__input" type="checkbox" id="main-settings-displayRecipient1">
-                                            <label class="main-settings-parametersEditing-recipients-selectForDisplaying-items__label" for="main-settings-displayRecipient1">Вова</label>
+                                        <div class="main-formCheckboxItem">
+                                            <input class="" type="checkbox" id="main-settings-displayRecipient1">
+                                            <label class="main-formCheckboxItem__label" for="main-settings-displayRecipient1">Вова</label>
                                         </div>
                                     </div>
                                 </div>
@@ -330,7 +330,7 @@
                         <div class="main-settings-searchAndFilters-users">
                             <button class="main-settings-searchAndFilters_switchButton">Пользователи</button>
                             <div class="main-settings-searchAndFilters_contentsArea main-settings-searchAndFilters-users__div" style="display:none;">
-                                <div class="main-settings-searchAndFilters-users_firstItem">
+                                <div class=" main-settings-searchAndFilters-users_firstItem">
                                     <input class="main-settings-searchAndFilters__input" type="checkbox" name="filter_user0" id="settings-filters_user0" checked>
                                     <label class="main-settings-searchAndFilters__label" for="settings-filters_user0">Я</label>
                                 </div>
