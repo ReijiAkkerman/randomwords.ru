@@ -38,6 +38,18 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                 font-size: 20px;
                 color: var(--main-text-color);
             }
+
+            &_new {
+                background: linear-gradient(90deg, #0000, #0000000a, #0000);
+                padding: 3px 0 2px;
+                border-bottom: 1px solid var(--inactive-color);
+            }
+
+            &__svg {
+                width: 20px;
+                height: 20px;
+                fill: var(--main-svg-color);
+            }
         }
     }
 
@@ -393,12 +405,6 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                 &:last-of-type {
                     border-bottom: none;
                 }
-            }
-
-            &__select {
-                font-size: 20px;
-                padding: 5px;
-                border: none;
             }
 
             &__input {

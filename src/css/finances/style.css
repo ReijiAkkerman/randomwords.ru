@@ -53,6 +53,16 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   font-size: 20px;
   color: var(--main-text-color);
 }
+.main-formCheckboxItem_new {
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.0392156863), rgba(0, 0, 0, 0));
+  padding: 3px 0 2px;
+  border-bottom: 1px solid var(--inactive-color);
+}
+.main-formCheckboxItem__svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--main-svg-color);
+}
 .main-goals-list {
   padding: 10px;
 }
@@ -315,11 +325,6 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
 }
 .main-settings-parametersEditing_contentsArea:last-of-type {
   border-bottom: none;
-}
-.main-settings-parametersEditing__select {
-  font-size: 20px;
-  padding: 5px;
-  border: none;
 }
 .main-settings-parametersEditing__input {
   font-size: 20px;

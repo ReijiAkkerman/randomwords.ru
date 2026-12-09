@@ -120,7 +120,7 @@
                     </button>
                 </div>
                 <div class="main-entries-entryForm" style="display:none;">
-                    <form class="main-entries-entryForm__form" action="#" method="POST">
+                    <form class="main-entries-entryForm__form" action="#" method="POST" autocomplete="off">
                         <!-- Пользователь - это тот кто НЕПОСРЕДСТВЕННО влияет на 
                         финансовое состояние фонда (т.е. тот кто при тратах берет деньги из фонда,
                         а при поступлениях кладет) -->
@@ -206,20 +206,23 @@
                                             <input class="" type="checkbox" id="main-settings-displayUser1">
                                             <label class="main-formCheckboxItem__label" for="main-settings-displayUser1">Вова</label>
                                         </div>
+                                        <button class="main-formCheckboxItem_new">
+                                            <svg class="main-formCheckboxItem__svg" viewBox="0 0 24 24">
+                                                <path d="M13 3C13 2.44772 12.5523 2 12 2C11.4477 2 11 2.44772 11 3V11H3C2.44772 11 2 11.4477 2 12C2 12.5523 2.44772 13 3 13H11V21C11 21.5523 11.4477 22 12 22C12.5523 22 13 21.5523 13 21V13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H13V3Z"/>
+                                            </svg>
+                                        </button>
                                     </div>
                                 </div>
-                                <select class="main-settings-parametersEditing__select main-settings-parametersEditing-users_select" name="user">
-                                    <option value="Я">Я</option>
-                                    <option value="Катя">Катя</option>
-                                </select>
                                 <input class="main-settings-parametersEditing__input" type="text" name="username" placeholder="Имя пользователя">
                                 <div class="main-settings-parametersEditing-users-actions">
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-new_addNewUser">
-                                        <svg viewBox="0 0 24 24">
-                                            <path d="M13 3C13 2.44772 12.5523 2 12 2C11.4477 2 11 2.44772 11 3V11H3C2.44772 11 2 11.4477 2 12C2 12.5523 2.44772 13 3 13H11V21C11 21.5523 11.4477 22 12 22C12.5523 22 13 21.5523 13 21V13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H13V3Z"/>
+                                        <svg class="svg-stroke" viewBox="0 0 24 24" fill="none">
+                                            <path d="M6 6L18 18" stroke-width="2" stroke-linecap="round"/>
+                                            <path d="M18 6L6 18" stroke-width="2" stroke-linecap="round"/>
                                         </svg>
                                     </button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_saveChanges">Изменить</button>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_addNew" style="display:none;">Добавить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_removeUser">
                                         <svg class="main-settings-parametersEditing-users__svg" viewBox="0 0 1024 1024">
                                             <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
@@ -242,20 +245,23 @@
                                             <input class="" type="checkbox" id="main-settings-displayRecipient1">
                                             <label class="main-formCheckboxItem__label" for="main-settings-displayRecipient1">Вова</label>
                                         </div>
+                                        <button class="main-formCheckboxItem_new">
+                                            <svg class="main-formCheckboxItem__svg" viewBox="0 0 24 24">
+                                                <path d="M13 3C13 2.44772 12.5523 2 12 2C11.4477 2 11 2.44772 11 3V11H3C2.44772 11 2 11.4477 2 12C2 12.5523 2.44772 13 3 13H11V21C11 21.5523 11.4477 22 12 22C12.5523 22 13 21.5523 13 21V13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H13V3Z"/>
+                                            </svg>
+                                        </button>
                                     </div>
                                 </div>
-                                <select class="main-settings-parametersEditing__select" name="recipient" id="main-settings-recipients">
-                                    <option value="Катя">Катя</option>
-                                    <option value="Вова">Вова</option>
-                                </select>
                                 <input class="main-settings-parametersEditing__input" type="text" name="recipientName" placeholder="Имя получателя">
                                 <div class="main-settings-parametersEditing-recipients-actions">
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_addNew">
-                                        <svg viewBox="0 0 24 24">
-                                            <path d="M13 3C13 2.44772 12.5523 2 12 2C11.4477 2 11 2.44772 11 3V11H3C2.44772 11 2 11.4477 2 12C2 12.5523 2.44772 13 3 13H11V21C11 21.5523 11.4477 22 12 22C12.5523 22 13 21.5523 13 21V13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H13V3Z"/>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_close">
+                                        <svg class="svg-stroke" viewBox="0 0 24 24" fill="none">
+                                            <path d="M6 6L18 18" stroke-width="2" stroke-linecap="round"/>
+                                            <path d="M18 6L6 18" stroke-width="2" stroke-linecap="round"/>
                                         </svg>
                                     </button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_saveChanges">Изменить</button>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_addNew" style="display:none;">Добавить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_remove">
                                         <svg viewBox="0 0 1024 1024">
                                             <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
