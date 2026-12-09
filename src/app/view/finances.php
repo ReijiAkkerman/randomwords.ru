@@ -127,13 +127,26 @@
                         <div class="main-entries-entryForm-user">
                             <h2 class="main-entries-entryForm_title">Пользователь</h2>
                             <div class="main-entries-entryForm-user_list">
-                                <div class="main-formCheckboxItem main-entries-entryForm-user_item">
-                                    <input class="main-formCheckboxItem__input main-entries-entryForm-user__input" type="checkbox" name="user" id="user0" checked>
-                                    <label class="main-formCheckboxItem__label main-entries-entryForm-user__label" for="user0">Вова</label>
+                                <div class="main-formCheckboxItem">
+                                    <input class="" type="checkbox" name="user" id="user0" checked>
+                                    <label class="main-formCheckboxItem__label" for="user0">Вова</label>
                                 </div>
-                                <div class="main-formCheckboxItem main-entries-entryForm-user_item">
-                                    <input class="main-formCheckboxItem__input main-entries-entryForm-user__input" type="checkbox" name="user" id="user1" checked>
-                                    <label class="main-formCheckboxItem__label main-entries-entryForm-user__label" for="user1">Катя</label>
+                                <div class="main-formCheckboxItem">
+                                    <input class="" type="checkbox" name="user" id="user1">
+                                    <label class="main-formCheckboxItem__label" for="user1">Катя</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-entries-entryForm-recipient">
+                            <h2 class="main-entries-entryForm_title">Получатель</h2>
+                            <div class="main-entries-entryForm-recipient_list">
+                                <div class="main-formCheckboxItem">
+                                    <input class="" type="checkbox" name="recipient" id="recipient0" checked>
+                                    <label class="main-formCheckboxItem__label" for="recipient0">Вова</label>
+                                </div>
+                                <div class="main-formCheckboxItem">
+                                    <input class="" type="checkbox" name="recipient" id="recipient1">
+                                    <label class="main-formCheckboxItem__label" for="recipeint1">Катя</label>
                                 </div>
                             </div>
                         </div>

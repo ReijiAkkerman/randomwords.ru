@@ -192,7 +192,7 @@ body {
                 }
             }
 
-            &-user {
+            &-user, &-recipient {
                 &_list {
                     display: flex;
                     flex-direction: column;
@@ -200,7 +200,11 @@ body {
                 }
             }
 
-            &-fundOrGoal, &-funds, &-goals, &-user {
+            &-fundOrGoal,
+            &-funds,
+            &-goals,
+            &-user,
+            &-recipient {
                 display: flex;
                 flex-direction: column;
                 gap: 5px;
