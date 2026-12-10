@@ -192,11 +192,35 @@ body {
                 }
             }
 
-            &-user, &-recipient {
+            &-user, &-recipient, &-investor {
                 &_list {
                     display: flex;
-                    flex-direction: column;
-                    gap: 5px;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    gap: 10px;
+                }
+
+                &_item {
+                    box-sizing: border-box;
+                    flex-basis: calc(50% - 10px);
+                    flex-grow: 1;
+                    white-space: nowrap;
+
+                    &:last-child:nth-child(odd) {
+                        min-width: calc(50% - 10px);
+                        flex-grow: 0;
+                        flex-basis: auto;
+                    }
+                }
+
+                &__input {
+                    position: absolute;
+                    width: 0;
+                    height: 0;
+                }
+
+                &__label{
+                    display: block;
                 }
             }
 
@@ -204,7 +228,8 @@ body {
             &-funds,
             &-goals,
             &-user,
-            &-recipient {
+            &-recipient,
+            &-investor {
                 display: flex;
                 flex-direction: column;
                 gap: 5px;

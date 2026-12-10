@@ -241,6 +241,21 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   line-height: 18px;
   padding-left: 5px;
 }
+.main-entries-entryForm-user_item, .main-entries-entryForm-recipient_item, .main-entries-entryForm-investor_item {
+  padding: 2px 15px 3px;
+  border: 1px solid var(--inactive-color);
+  border-radius: var(--block-radius);
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.031372549), rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.031372549));
+  overflow: hidden;
+}
+.main-entries-entryForm-user__label, .main-entries-entryForm-recipient__label, .main-entries-entryForm-investor__label {
+  width: 100%;
+  text-align: center;
+  font-size: 20px;
+  color: var(--inactive-color);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .main-entries-list {
   padding: 10px;
 }

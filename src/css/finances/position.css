@@ -151,12 +151,32 @@ body > .main > .tabWindow {
 .main-entries-entryForm-cathegory__label {
   align-self: baseline;
 }
-.main-entries-entryForm-user_list, .main-entries-entryForm-recipient_list {
+.main-entries-entryForm-user_list, .main-entries-entryForm-recipient_list, .main-entries-entryForm-investor_list {
   display: flex;
-  flex-direction: column;
-  gap: 5px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
 }
-.main-entries-entryForm-fundOrGoal, .main-entries-entryForm-funds, .main-entries-entryForm-goals, .main-entries-entryForm-user, .main-entries-entryForm-recipient {
+.main-entries-entryForm-user_item, .main-entries-entryForm-recipient_item, .main-entries-entryForm-investor_item {
+  box-sizing: border-box;
+  flex-basis: calc(50% - 10px);
+  flex-grow: 1;
+  white-space: nowrap;
+}
+.main-entries-entryForm-user_item:last-child:nth-child(odd), .main-entries-entryForm-recipient_item:last-child:nth-child(odd), .main-entries-entryForm-investor_item:last-child:nth-child(odd) {
+  min-width: calc(50% - 10px);
+  flex-grow: 0;
+  flex-basis: auto;
+}
+.main-entries-entryForm-user__input, .main-entries-entryForm-recipient__input, .main-entries-entryForm-investor__input {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.main-entries-entryForm-user__label, .main-entries-entryForm-recipient__label, .main-entries-entryForm-investor__label {
+  display: block;
+}
+.main-entries-entryForm-fundOrGoal, .main-entries-entryForm-funds, .main-entries-entryForm-goals, .main-entries-entryForm-user, .main-entries-entryForm-recipient, .main-entries-entryForm-investor {
   display: flex;
   flex-direction: column;
   gap: 5px;

@@ -124,32 +124,6 @@
                         <!-- Пользователь - это тот кто НЕПОСРЕДСТВЕННО влияет на 
                         финансовое состояние фонда (т.е. тот кто при тратах берет деньги из фонда,
                         а при поступлениях кладет) -->
-                        <div class="main-entries-entryForm-user">
-                            <h2 class="main-entries-entryForm_title">Пользователь</h2>
-                            <div class="main-entries-entryForm-user_list">
-                                <div class="main-formCheckboxItem">
-                                    <input class="" type="checkbox" name="user" id="user0" checked>
-                                    <label class="main-formCheckboxItem__label" for="user0">Вова</label>
-                                </div>
-                                <div class="main-formCheckboxItem">
-                                    <input class="" type="checkbox" name="user" id="user1">
-                                    <label class="main-formCheckboxItem__label" for="user1">Катя</label>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="main-entries-entryForm-recipient">
-                            <h2 class="main-entries-entryForm_title">Получатель</h2>
-                            <div class="main-entries-entryForm-recipient_list">
-                                <div class="main-formCheckboxItem">
-                                    <input class="" type="checkbox" name="recipient" id="recipient0" checked>
-                                    <label class="main-formCheckboxItem__label" for="recipient0">Вова</label>
-                                </div>
-                                <div class="main-formCheckboxItem">
-                                    <input class="" type="checkbox" name="recipient" id="recipient1">
-                                    <label class="main-formCheckboxItem__label" for="recipeint1">Катя</label>
-                                </div>
-                            </div>
-                        </div>
                         <div class="main-entries-entryForm-cathegory">
                             <h2 class="main-entries-entryForm_title main-entries-entryForm-cathegory_title">Категория</h2>
                             <div class="main-formRadioItem main-entries-entryForm-cathegory_item" data-color_when_active="#f00" style="border-color:#f00;background-color:#f001;">
@@ -189,6 +163,57 @@
                                 <div class="main-formRadioItem main-entries-entryForm-goal_item" data-color_when_active="#950">
                                     <input class="main-entries-entryForm-goal__input" type="radio" name="goal" id="goal1">
                                     <label class="main-formRadioItem__label main-entries-entryForm-goal__label" for="goal1">Купить игровой ноутбук</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-entries-entryForm-user">
+                            <h2 class="main-entries-entryForm_title">Пользователь</h2>
+                            <div class="main-entries-entryForm-user_list">
+                                <div class="main-entries-entryForm-user_item">
+                                    <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user0" checked>
+                                    <label class="main-entries-entryForm-user__label" for="user0">Вова</label>
+                                </div>
+                                <div class="main-entries-entryForm-user_item">
+                                    <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user1">
+                                    <label class="main-entries-entryForm-user__label" for="user1">Катя</label>
+                                </div>
+                                <div class="main-entries-entryForm-user_item">
+                                    <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user2">
+                                    <label class="main-entries-entryForm-user__label" for="user2">Лия</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-entries-entryForm-recipient">
+                            <h2 class="main-entries-entryForm_title">Получатель</h2>
+                            <div class="main-entries-entryForm-recipient_list">
+                                <div class="main-entries-entryForm-recipient_item">
+                                    <input class="main-entries-entryForm-recipient__input" type="checkbox" name="recipient" id="recipient0" checked>
+                                    <label class="main-entries-entryForm-recipient__label" for="recipient0">Вова</label>
+                                </div>
+                                <div class="main-entries-entryForm-recipient_item">
+                                    <input class="main-entries-entryForm-recipient__input" type="checkbox" name="recipient" id="recipient1">
+                                    <label class="main-entries-entryForm-recipient__label" for="recipeint1">Катя</label>
+                                </div>
+                                <div class="main-entries-entryForm-recipient_item">
+                                    <input class="main-entries-entryForm-recipient__input" type="checkbox" name="recipient" id="recipient2">
+                                    <label class="main-entries-entryForm-recipient__label" for="recipeint2">Лия</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-entries-entryForm-investor">
+                            <h2 class="main-entries-entryForm_title">Инвестор</h2>
+                            <div class="main-entries-entryForm-investor_list">
+                                <div class="main-entries-entryForm-investor_item">
+                                    <input class="main-entries-entryForm-investor__input" type="checkbox" name="investor" id="investor0">
+                                    <label class="main-entries-entryForm-investor__label" for="investor0">Вова</label>
+                                </div>
+                                <div class="main-entries-entryForm-investor_item">
+                                    <input class="main-entries-entryForm-investor__input" type="checkbox" name="investor" id="investor1">
+                                    <label class="main-entries-entryForm-investor__label" for="investor1">Катя</label>
+                                </div>
+                                <div class="main-entries-entryForm-investor_item">
+                                    <input class="main-entries-entryForm-investor__input" type="checkbox" name="investor" id="investor2">
+                                    <label class="main-entries-entryForm-investor__label" for="investor2">Лия</label>
                                 </div>
                             </div>
                         </div>
