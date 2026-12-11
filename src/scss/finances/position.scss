@@ -315,14 +315,17 @@ body {
             }
 
             &-users, &-recipients {
+                &-info {
+                    display: flex;
+                    gap: 10px;
+                }
+
                 &-actions {
                     display: flex;
                     justify-content: center;
                     gap: 10px;
                 }
-            }
 
-            &-users, &-recipients {
                 &-selectForDisplaying {
                     display: flex;
                     flex-direction: column;

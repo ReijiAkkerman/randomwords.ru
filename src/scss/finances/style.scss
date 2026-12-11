@@ -470,6 +470,22 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
             }
 
             &-users, &-recipients {
+                &-info {
+                    &__button {
+                        box-sizing: border-box;
+                        border: 1px solid var(--inactive-color);
+                        border-radius: var(--block-radius);
+                        width: 35px;
+                        background: linear-gradient(90deg, #f00a, #ff0, #0f0a, #0ff, #00fa, #f0f, #f00a);
+                    }
+
+                    &__input {
+                        box-sizing: border-box;
+                        width: 200px;
+                        flex-grow: 1;
+                    }
+                }
+
                 &-selectForDisplaying {
                     &_title {
                         text-align: center;

@@ -177,10 +177,10 @@
                                     <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user1">
                                     <label class="main-entries-entryForm-user__label" for="user1">Катя</label>
                                 </div>
-                                <div class="main-entries-entryForm-user_item">
+                                <!-- <div class="main-entries-entryForm-user_item">
                                     <input class="main-entries-entryForm-user__input" type="checkbox" name="user" id="user2">
                                     <label class="main-entries-entryForm-user__label" for="user2">Лия</label>
-                                </div>
+                                </div> -->
                             </div>
                         </div>
                         <div class="main-entries-entryForm-recipient">
@@ -194,10 +194,10 @@
                                     <input class="main-entries-entryForm-recipient__input" type="checkbox" name="recipient" id="recipient1">
                                     <label class="main-entries-entryForm-recipient__label" for="recipeint1">Катя</label>
                                 </div>
-                                <div class="main-entries-entryForm-recipient_item">
+                                <!-- <div class="main-entries-entryForm-recipient_item">
                                     <input class="main-entries-entryForm-recipient__input" type="checkbox" name="recipient" id="recipient2">
                                     <label class="main-entries-entryForm-recipient__label" for="recipeint2">Лия</label>
-                                </div>
+                                </div> -->
                             </div>
                         </div>
                         <div class="main-entries-entryForm-investor">
@@ -211,10 +211,10 @@
                                     <input class="main-entries-entryForm-investor__input" type="checkbox" name="investor" id="investor1">
                                     <label class="main-entries-entryForm-investor__label" for="investor1">Катя</label>
                                 </div>
-                                <div class="main-entries-entryForm-investor_item">
+                                <!-- <div class="main-entries-entryForm-investor_item">
                                     <input class="main-entries-entryForm-investor__input" type="checkbox" name="investor" id="investor2">
                                     <label class="main-entries-entryForm-investor__label" for="investor2">Лия</label>
-                                </div>
+                                </div> -->
                             </div>
                         </div>
                     </form>
@@ -251,19 +251,23 @@
                                         </button>
                                     </div>
                                 </div>
-                                <input class="main-settings-parametersEditing__input" type="text" name="username" placeholder="Имя пользователя">
+                                <div class="main-settings-parametersEditing-users-info">
+                                    <input class="main-settings-parametersEditing__input main-settings-parametersEditing-users-info__input" type="text" name="username" placeholder="Имя пользователя">
+                                    <input type="hidden" name="usercolor">
+                                    <button class="main-settings-parametersEditing-users-info__button"></button>
+                                </div>
                                 <div class="main-settings-parametersEditing-users-actions">
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-new_addNewUser">
-                                        <svg class="svg-stroke" viewBox="0 0 24 24" fill="none">
-                                            <path d="M6 6L18 18" stroke-width="2" stroke-linecap="round"/>
-                                            <path d="M18 6L6 18" stroke-width="2" stroke-linecap="round"/>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_removeUser">
+                                        <svg class="main-settings-parametersEditing-users__svg" viewBox="0 0 1024 1024">
+                                            <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
                                         </svg>
                                     </button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_saveChanges">Изменить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_addNew" style="display:none;">Добавить</button>
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_removeUser">
-                                        <svg class="main-settings-parametersEditing-users__svg" viewBox="0 0 1024 1024">
-                                            <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-new_addNewUser">
+                                        <svg class="svg-stroke" viewBox="0 0 24 24" fill="none">
+                                            <path d="M6 6L18 18" stroke-width="2" stroke-linecap="round"/>
+                                            <path d="M18 6L6 18" stroke-width="2" stroke-linecap="round"/>
                                         </svg>
                                     </button>
                                 </div>
@@ -290,19 +294,23 @@
                                         </button>
                                     </div>
                                 </div>
-                                <input class="main-settings-parametersEditing__input" type="text" name="recipientName" placeholder="Имя получателя">
+                                <div class="main-settings-parametersEditing-recipients-info">
+                                    <input class="main-settings-parametersEditing__input main-settings-parametersEditing-recipients-info__input" type="text" name="recipientName" placeholder="Имя получателя">
+                                    <input type="hidden" name="recipientColor">
+                                    <button class="main-settings-parametersEditing-recipients-info__button"></button>
+                                </div>
                                 <div class="main-settings-parametersEditing-recipients-actions">
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_close">
-                                        <svg class="svg-stroke" viewBox="0 0 24 24" fill="none">
-                                            <path d="M6 6L18 18" stroke-width="2" stroke-linecap="round"/>
-                                            <path d="M18 6L6 18" stroke-width="2" stroke-linecap="round"/>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_remove">
+                                        <svg viewBox="0 0 1024 1024">
+                                            <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
                                         </svg>
                                     </button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_saveChanges">Изменить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_addNew" style="display:none;">Добавить</button>
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_remove">
-                                        <svg viewBox="0 0 1024 1024">
-                                            <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_close">
+                                        <svg class="svg-stroke" viewBox="0 0 24 24" fill="none">
+                                            <path d="M6 6L18 18" stroke-width="2" stroke-linecap="round"/>
+                                            <path d="M18 6L6 18" stroke-width="2" stroke-linecap="round"/>
                                         </svg>
                                     </button>
                                 </div>
