@@ -252,6 +252,12 @@ body > .main > .tabWindow {
   display: flex;
   gap: 10px;
 }
+.main-settings-parametersEditing-users-colors, .main-settings-parametersEditing-recipients-colors {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  justify-items: center;
+  gap: 10px;
+}
 .main-settings-parametersEditing-users-actions, .main-settings-parametersEditing-recipients-actions {
   display: flex;
   justify-content: center;

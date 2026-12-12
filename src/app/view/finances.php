@@ -11,6 +11,20 @@
         <link rel="stylesheet" href="/src/css/finances/style.css">
     </head>
     <body>
+        <!-- colors
+            #000
+            #888
+            #f00
+            #f4a
+            #c0f
+            #00f
+            #09f
+            #099
+            #0a0
+            #890
+            #950
+            #f50
+        -->
         <h1 class="title">Цели</h1>
         <main class="main">
             <div class="tabWindow main-goals">
@@ -156,9 +170,9 @@
                                 </div>
                             </div>
                             <div class="main-entries-entryForm-fundOrGoal_section main-entries-entryForm-goals" style="display:;">
-                                <div class="main-formRadioItem main-entries-entryForm-goal_item" data-color_when_active="#c0f" style="background:none;background-color:#c0f1;border-color:#c0f;">
-                                    <input class="main-entries-entryForm-goal__input" type="radio" name="goal" id="goal0" checked style="accent-color:#c0f;">
-                                    <label class="main-formRadioItem__label main-entries-entryForm-goal__label" for="goal0" style="color:#c0f;">Купить машину</label>
+                                <div class="main-formRadioItem main-entries-entryForm-goal_item" data-color_when_active="#f50" style="background:none;background-color:#c701;border-color:#c70;">
+                                    <input class="main-entries-entryForm-goal__input" type="radio" name="goal" id="goal0" checked style="accent-color:#c70;">
+                                    <label class="main-formRadioItem__label main-entries-entryForm-goal__label" for="goal0" style="color:#c70;">Купить машину</label>
                                 </div>
                                 <div class="main-formRadioItem main-entries-entryForm-goal_item" data-color_when_active="#950">
                                     <input class="main-entries-entryForm-goal__input" type="radio" name="goal" id="goal1">
@@ -256,6 +270,20 @@
                                     <input type="hidden" name="usercolor">
                                     <button class="main-settings-parametersEditing-users-info__button"></button>
                                 </div>
+                                <div class="main-settings-parametersEditing-users-colors">
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #000;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #888;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f00;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f4a;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #c0f;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #00f;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #08f;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #099;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #0a0;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #890;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #950;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f60;"></button>
+                                </div>
                                 <div class="main-settings-parametersEditing-users-actions">
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_removeUser">
                                         <svg class="main-settings-parametersEditing-users__svg" viewBox="0 0 1024 1024">
@@ -264,7 +292,7 @@
                                     </button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_saveChanges">Изменить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_addNew" style="display:none;">Добавить</button>
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-new_addNewUser">
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-users-actions_close">
                                         <svg class="svg-stroke" viewBox="0 0 24 24" fill="none">
                                             <path d="M6 6L18 18" stroke-width="2" stroke-linecap="round"/>
                                             <path d="M18 6L6 18" stroke-width="2" stroke-linecap="round"/>
@@ -298,6 +326,20 @@
                                     <input class="main-settings-parametersEditing__input main-settings-parametersEditing-recipients-info__input" type="text" name="recipientName" placeholder="Имя получателя">
                                     <input type="hidden" name="recipientColor">
                                     <button class="main-settings-parametersEditing-recipients-info__button"></button>
+                                </div>
+                                <div class="main-settings-parametersEditing-recipients-colors">
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #000;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #888;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f00;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f4a;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #c0f;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #00f;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #08f;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #099;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #0a0;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #890;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #950;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f60;"></button>
                                 </div>
                                 <div class="main-settings-parametersEditing-recipients-actions">
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_remove">
