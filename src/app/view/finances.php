@@ -271,8 +271,8 @@
                                     <button class="main-settings-parametersEditing-users-info__button"></button>
                                 </div>
                                 <div class="main-settings-parametersEditing-users-colors">
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color:;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #000;"></button>
-                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #888;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f00;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f4a;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #c0f;"></button>
@@ -328,8 +328,8 @@
                                     <button class="main-settings-parametersEditing-recipients-info__button"></button>
                                 </div>
                                 <div class="main-settings-parametersEditing-recipients-colors">
+                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color:;"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #000;"></button>
-                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #888;"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f00;"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f4a;"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #c0f;"></button>
