@@ -11,20 +11,6 @@
         <link rel="stylesheet" href="/src/css/finances/style.css">
     </head>
     <body>
-        <!-- colors
-            #000
-            #888
-            #f00
-            #f4a
-            #c0f
-            #00f
-            #09f
-            #099
-            #0a0
-            #890
-            #950
-            #f50
-        -->
         <h1 class="title">Цели</h1>
         <main class="main">
             <div class="tabWindow main-goals">
@@ -275,7 +261,7 @@
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #000;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f00;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f4a;"></button>
-                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #c0f;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #a0f;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #00f;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #08f;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #099;"></button>
@@ -325,10 +311,10 @@
                                 <div class="main-settings-parametersEditing-recipients-info">
                                     <input class="main-settings-parametersEditing__input main-settings-parametersEditing-recipients-info__input" type="text" name="recipientName" placeholder="Имя получателя">
                                     <input type="hidden" name="recipientColor">
-                                    <button class="main-settings-parametersEditing-recipients-info__button"></button>
+                                    <button class="main-settings-parametersEditing-recipients-info__button main-settings-parametersEditing-recipients-info_selectedColor"></button>
                                 </div>
                                 <div class="main-settings-parametersEditing-recipients-colors">
-                                    <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color:;"></button>
+                                    <button class="main-settings-parametersEditing-recipients-colors__button"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #000;"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f00;"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f4a;"></button>
@@ -564,6 +550,8 @@
             <!-- parameters -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/_ItemsOpener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/_SelectedColorButton.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/_SelectedColorButton.js"></script>
 
 
 
