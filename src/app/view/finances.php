@@ -268,10 +268,10 @@
                                 <div class="main-settings-parametersEditing-users-info">
                                     <input class="main-settings-parametersEditing__input main-settings-parametersEditing-users-info__input" type="text" name="username" placeholder="Имя пользователя">
                                     <input type="hidden" name="usercolor">
-                                    <button class="main-settings-parametersEditing-users-info__button"></button>
+                                    <button class="main-settings-parametersEditing-users-info__button main-settings-parametersEditing-users-info_selectedColor"></button>
                                 </div>
                                 <div class="main-settings-parametersEditing-users-colors">
-                                    <button class="main-settings-parametersEditing-users-colors__button" style="background-color:;"></button>
+                                    <button class="main-settings-parametersEditing-users-colors__button"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #000;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f00;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f4a;"></button>
