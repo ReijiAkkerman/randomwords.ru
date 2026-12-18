@@ -550,8 +550,8 @@
             <!-- parameters -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/_ItemsOpener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/_SelectedColorButton.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/_SelectedColorButton.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/_ColorSelection.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/_ColorSelection.js"></script>
 
 
 
