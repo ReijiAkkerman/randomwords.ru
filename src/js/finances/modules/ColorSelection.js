@@ -1,9 +1,10 @@
 class ColorSelection {
     // view
-    static onColorButton(selectedColorButton) {
+    static onColorButton(selectedColorButton, palette) {
         if(this.style.backgroundColor === '') selectedColorButton.style.background = '';
         else selectedColorButton.style.background = '#0000';
         selectedColorButton.style.backgroundColor = this.style.backgroundColor;
+        ColorSelection.switchPaletteDisplaying(palette);
     }
 
     static switchPaletteDisplaying(palette) {

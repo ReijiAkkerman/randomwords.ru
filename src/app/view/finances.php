@@ -256,7 +256,7 @@
                                     <input type="hidden" name="usercolor">
                                     <button class="main-settings-parametersEditing-users-info__button main-settings-parametersEditing-users-info_selectedColor"></button>
                                 </div>
-                                <div class="main-settings-parametersEditing-users-colors">
+                                <div class="main-settings-parametersEditing-users-colors" style="display:none;">
                                     <button class="main-settings-parametersEditing-users-colors__button"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #000;"></button>
                                     <button class="main-settings-parametersEditing-users-colors__button" style="background-color: #f00;"></button>
@@ -313,7 +313,7 @@
                                     <input type="hidden" name="recipientColor">
                                     <button class="main-settings-parametersEditing-recipients-info__button main-settings-parametersEditing-recipients-info_selectedColor"></button>
                                 </div>
-                                <div class="main-settings-parametersEditing-recipients-colors">
+                                <div class="main-settings-parametersEditing-recipients-colors" style="display:none;">
                                     <button class="main-settings-parametersEditing-recipients-colors__button"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #000;"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f00;"></button>
