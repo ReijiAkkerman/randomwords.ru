@@ -546,12 +546,14 @@
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/filters/_ItemsOpener.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/filters/items_opener.js"></script>
             <!-- parameters -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/_ItemsOpener.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/items_opener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/_ColorSelection.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/_ColorSelection.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/color_selection.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/palette_displaying.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/color_selection.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/palette_displaying.js"></script>
 
 
 

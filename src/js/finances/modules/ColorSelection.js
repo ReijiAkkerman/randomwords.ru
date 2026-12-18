@@ -5,6 +5,11 @@ class ColorSelection {
         else selectedColorButton.style.background = '#0000';
         selectedColorButton.style.backgroundColor = this.style.backgroundColor;
     }
+
+    static switchPaletteDisplaying(palette) {
+        if(palette.style.display === 'none') palette.style.display = '';
+        else palette.style.display = 'none';
+    }
 }
 
 export {ColorSelection};
