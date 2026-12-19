@@ -301,14 +301,14 @@
                                             <input class="" type="checkbox" id="main-settings-displayRecipient1">
                                             <label class="main-formCheckboxItem__label" for="main-settings-displayRecipient1">Вова</label>
                                         </div>
-                                        <button class="main-formCheckboxItem_new">
+                                        <button class="main-formCheckboxItem_new main-settings-parametersEditing-recipients_newRecipient">
                                             <svg class="main-formCheckboxItem__svg" viewBox="0 0 24 24">
                                                 <path d="M13 3C13 2.44772 12.5523 2 12 2C11.4477 2 11 2.44772 11 3V11H3C2.44772 11 2 11.4477 2 12C2 12.5523 2.44772 13 3 13H11V21C11 21.5523 11.4477 22 12 22C12.5523 22 13 21.5523 13 21V13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H13V3Z"/>
                                             </svg>
                                         </button>
                                     </div>
                                 </div>
-                                <div class="main-settings-parametersEditing-recipients-info">
+                                <div class="main-settings-parametersEditing-recipients-info" style="display:none;">
                                     <input class="main-settings-parametersEditing__input main-settings-parametersEditing-recipients-info__input" type="text" name="recipientName" placeholder="Имя получателя">
                                     <input type="hidden" name="recipientColor">
                                     <button class="main-settings-parametersEditing-recipients-info__button main-settings-parametersEditing-recipients-info_selectedColor"></button>
@@ -327,13 +327,13 @@
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #950;"></button>
                                     <button class="main-settings-parametersEditing-recipients-colors__button" style="background-color: #f60;"></button>
                                 </div>
-                                <div class="main-settings-parametersEditing-recipients-actions">
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_remove">
+                                <div class="main-settings-parametersEditing-recipients-actions" style="display:none;">
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_remove" style="display:none;">
                                         <svg viewBox="0 0 1024 1024">
                                             <path d="M160 256H96a32 32 0 0 1 0-64h256V95.936a32 32 0 0 1 32-32h256a32 32 0 0 1 32 32V192h256a32 32 0 1 1 0 64h-64v672a32 32 0 0 1-32 32H192a32 32 0 0 1-32-32V256zm448-64v-64H416v64h192zM224 896h576V256H224v640zm192-128a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32zm192 0a32 32 0 0 1-32-32V416a32 32 0 0 1 64 0v320a32 32 0 0 1-32 32z"/>
                                         </svg>
                                     </button>
-                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_saveChanges">Изменить</button>
+                                    <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_saveChanges" style="display:none;">Изменить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_addNew" style="display:none;">Добавить</button>
                                     <button class="main-settings-parametersEditing__button main-settings-parametersEditing-recipients-actions_close">
                                         <svg class="svg-stroke" viewBox="0 0 24 24" fill="none">
@@ -550,11 +550,14 @@
             <!-- parameters -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/items_opener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
+                <!-- users -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/color_selection.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/palette_displaying.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/user_creating.js"></script>
+                <!-- recipients -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/color_selection.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/palette_displaying.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/recipient_creating.js"></script>
 
 
 
