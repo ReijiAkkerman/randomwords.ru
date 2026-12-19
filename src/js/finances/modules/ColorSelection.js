@@ -3,8 +3,12 @@ class ColorSelection {
     static onColorButton(selectedColorButton, palette) {
         if(this.style.backgroundColor === '') selectedColorButton.style.background = '';
         else selectedColorButton.style.background = '#0000';
-        selectedColorButton.style.backgroundColor = this.style.backgroundColor;
+        ColorSelection.#updateSelectedColor(selectedColorButton, this.style.backgroundColor);
         ColorSelection.switchPaletteDisplaying(palette);
+    }
+
+    static #updateSelectedColor(selectedColorButton, targetColor) {
+        selectedColorButton.style.backgroundColor = targetColor;
     }
 
     static switchPaletteDisplaying(palette) {
