@@ -2,7 +2,7 @@ class ActorsManagement {
     // view
     static openForCreating(actor_info, addNew_button, actions_block) {
         ActorsManagement.#showActorInfo(actor_info);
-        ActorsManagement.#showActions(actions_block);
+        ActorsManagement.showActions(actions_block);
         ActorsManagement.#showActionButton(addNew_button);
         ActorsManagement.#hideNewActorButton(this);
     }
@@ -11,11 +11,11 @@ class ActorsManagement {
 
     }
 
-    static #showActions(actions_block) {
+    static showActions(actions_block) {
         actions_block.style.display = '';
     }
 
-    static #hideActions(actions_block) {
+    static hideActions(actions_block) {
         actions_block.style.display = 'none';
     }
 
