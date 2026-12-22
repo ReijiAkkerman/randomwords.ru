@@ -236,11 +236,11 @@
                                 <div class="main-settings-parametersEditing-users-selectForDisplaying">
                                     <p class="main-settings-parametersEditing-users-selectForDisplaying_title">Показывать пользователей</p>
                                     <div class="main-settings-parametersEditing-users-selectForDisplaying-items">
-                                        <div class="main-formCheckboxItem">
+                                        <div class="main-formCheckboxItem main-settings-parametersEditing-users_userItem">
                                             <input class="" type="checkbox" id="main-settings-displayUser0">
                                             <label class="main-formCheckboxItem__label" for="main-settings-displayUser0">Катя</label>
                                         </div>
-                                        <div class="main-formCheckboxItem">
+                                        <div class="main-formCheckboxItem main-settings-parametersEditing-users_userItem">
                                             <input class="" type="checkbox" id="main-settings-displayUser1">
                                             <label class="main-formCheckboxItem__label" for="main-settings-displayUser1">Вова</label>
                                         </div>
@@ -550,14 +550,7 @@
             <!-- parameters -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/items_opener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
-                <!-- users -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/color_selection.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/palette_displaying.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/user_creating.js"></script>
-                <!-- recipients -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/color_selection.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/palette_displaying.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/recipient_creating.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/actor_editor.js"></script>
 
 
 
