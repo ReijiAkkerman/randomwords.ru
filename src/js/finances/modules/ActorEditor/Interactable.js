@@ -1,20 +1,20 @@
-class Interactable {
-    element;
+import {DOMElement} from "/src/js/finances/modules/ActorEditor/DOMElement.js";
 
-    constructor(element) {
-        this.element = element;
+class Interactable extends DOMElement {
+    constructor(DOMElement) {
+        super(DOMElement);
     }
 
     enable() {
-        this.element.style.display = '';
+        this.DOMElement.style.display = '';
     }
 
     disable() {
-        this.element.style.display = 'none';
+        this.DOMElement.style.display = 'none';
     }
 
     switch() {
-        this.element.style.display = (this.element.style.display === '') ? 'none' : '';
+        this.DOMElement.style.display = (this.DOMElement.style.display === '') ? 'none' : '';
     }
 }
 
