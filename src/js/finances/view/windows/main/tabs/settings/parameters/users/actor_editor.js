@@ -11,4 +11,15 @@ document.addEventListener("DOMContentLoaded", function() {
         user_editor.actorsList.newActorItem.disable();
     };
     user_editor.actorsList.newActorItem.DOMElement.addEventListener('click', form_opening);
+    // Открытие палитры
+    let palette_opening = () => {user_editor.palette.switch()};
+    user_editor.actorInfo.selectedColor.DOMElement.addEventListener('click', palette_opening);
+    // Выбор цвета по клику на соответствующую кнопку
+    let selected_color_assigning = (color_button) => {
+        user_editor.actorInfo.selectedColor.updateColor(color_button);
+        user_editor.palette.disable();
+    };
+    user_editor.palette.colorButtons.forEach(color_button => {
+        color_button.addEventListener('click', () => selected_color_assigning(color_button));
+    });
 });
