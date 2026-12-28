@@ -10,6 +10,11 @@ class SelectedColorButton extends DOMElement {
         else this.DOMElement.style.background = '#0000';
         this.DOMElement.style.backgroundColor = clickedColorButton.style.backgroundColor;
     }
+
+    resetColor() {
+        this.DOMElement.style.background = '';
+        this.DOMElement.style.backgroundColor = '';
+    }
 }
 
 export {SelectedColorButton};

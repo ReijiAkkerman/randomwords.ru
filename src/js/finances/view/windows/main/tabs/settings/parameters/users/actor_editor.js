@@ -22,4 +22,14 @@ document.addEventListener("DOMContentLoaded", function() {
     user_editor.palette.colorButtons.forEach(color_button => {
         color_button.addEventListener('click', () => selected_color_assigning(color_button));
     });
+    // Отмена изменений
+    let changes_canceling = () => {
+        user_editor.actorInfo.nameField.clear();
+        user_editor.actorInfo.selectedColor.resetColor();
+        user_editor.actions.deactivate();
+        user_editor.actorInfo.disable();
+        user_editor.actions.disable();
+        user_editor.actorsList.newActorItem.enable();
+    };
+    user_editor.actions.cancelEditing.DOMElement.addEventListener('click', changes_canceling);
 });

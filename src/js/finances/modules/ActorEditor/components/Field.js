@@ -1,10 +1,12 @@
 import {DOMElement} from "/src/js/finances/modules/ActorEditor/DOMElement.js";
 
-class Field {
-    field;
+class Field extends DOMElement {
+    constructor(field) {
+        super(field);
+    }
 
     clear() {
-        
+        this.DOMElement.value = '';
     }
 }
 
