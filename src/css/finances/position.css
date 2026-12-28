@@ -248,27 +248,27 @@ body > .main > .tabWindow {
   justify-content: center;
   gap: 10px;
 }
-.main-settings-parametersEditing-users-info, .main-settings-parametersEditing-recipients-info {
+.main-settings-parametersEditing-users-info, .main-settings-parametersEditing-recipients-info, .main-settings-parametersEditing-investors-info {
   display: flex;
   gap: 10px;
 }
-.main-settings-parametersEditing-users-colors, .main-settings-parametersEditing-recipients-colors {
+.main-settings-parametersEditing-users-colors, .main-settings-parametersEditing-recipients-colors, .main-settings-parametersEditing-investors-colors {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   justify-items: center;
   gap: 10px;
 }
-.main-settings-parametersEditing-users-actions, .main-settings-parametersEditing-recipients-actions {
+.main-settings-parametersEditing-users-actions, .main-settings-parametersEditing-recipients-actions, .main-settings-parametersEditing-investors-actions {
   display: flex;
   justify-content: center;
   gap: 10px;
 }
-.main-settings-parametersEditing-users-selectForDisplaying, .main-settings-parametersEditing-recipients-selectForDisplaying {
+.main-settings-parametersEditing-users-selectForDisplaying, .main-settings-parametersEditing-recipients-selectForDisplaying, .main-settings-parametersEditing-investors-selectForDisplaying {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.main-settings-parametersEditing-users-selectForDisplaying-items, .main-settings-parametersEditing-recipients-selectForDisplaying-items {
+.main-settings-parametersEditing-users-selectForDisplaying-items, .main-settings-parametersEditing-recipients-selectForDisplaying-items, .main-settings-parametersEditing-investors-selectForDisplaying-items {
   display: flex;
   flex-direction: column;
   gap: 5px;
