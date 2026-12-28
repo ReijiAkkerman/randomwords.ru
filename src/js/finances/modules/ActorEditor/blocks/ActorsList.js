@@ -6,7 +6,7 @@ class ActorsList extends DOMElement {
 
     constructor(actorsList, actors_type) {
         super(actorsList);
-        this.newActorItem = new ActorItem(actorsList.querySelector(`.main-settings-parametersEditing-${actors_type}_newUser`));
+        this.newActorItem = new ActorItem(actorsList.querySelector(`.main-settings-parametersEditing-${actors_type}_new`));
     }
 }
 

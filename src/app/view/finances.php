@@ -244,7 +244,7 @@
                                             <input class="" type="checkbox" id="main-settings-displayUser1">
                                             <label class="main-formCheckboxItem__label" for="main-settings-displayUser1">Вова</label>
                                         </div>
-                                        <button class="main-formCheckboxItem_new main-settings-parametersEditing-users_newUser">
+                                        <button class="main-formCheckboxItem_new main-settings-parametersEditing-users_new">
                                             <svg class="main-formCheckboxItem__svg" viewBox="0 0 24 24">
                                                 <path d="M13 3C13 2.44772 12.5523 2 12 2C11.4477 2 11 2.44772 11 3V11H3C2.44772 11 2 11.4477 2 12C2 12.5523 2.44772 13 3 13H11V21C11 21.5523 11.4477 22 12 22C12.5523 22 13 21.5523 13 21V13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H13V3Z"/>
                                             </svg>
@@ -301,7 +301,7 @@
                                             <input class="" type="checkbox" id="main-settings-displayRecipient1">
                                             <label class="main-formCheckboxItem__label" for="main-settings-displayRecipient1">Вова</label>
                                         </div>
-                                        <button class="main-formCheckboxItem_new main-settings-parametersEditing-recipients_newRecipient">
+                                        <button class="main-formCheckboxItem_new main-settings-parametersEditing-recipients_new">
                                             <svg class="main-formCheckboxItem__svg" viewBox="0 0 24 24">
                                                 <path d="M13 3C13 2.44772 12.5523 2 12 2C11.4477 2 11 2.44772 11 3V11H3C2.44772 11 2 11.4477 2 12C2 12.5523 2.44772 13 3 13H11V21C11 21.5523 11.4477 22 12 22C12.5523 22 13 21.5523 13 21V13H21C21.5523 13 22 12.5523 22 12C22 11.4477 21.5523 11 21 11H13V3Z"/>
                                             </svg>
@@ -551,6 +551,7 @@
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/items_opener.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/search/SearchRowDisplaying.js"></script>
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/users/actor_editor.js"></script>
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/parameters/recipients/actor_editor.js"></script>
 
 
 
