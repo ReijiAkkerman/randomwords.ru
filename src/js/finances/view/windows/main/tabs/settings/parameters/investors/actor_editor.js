@@ -12,12 +12,17 @@ document.addEventListener("DOMContentLoaded", function() {
     };
     investor_editor.actorsList.newActorItem.DOMElement.addEventListener('click', form_opening);
     // Открытие палитры
-    let palette_opening = () => {investor_editor.palette.switch()};
+    let palette_opening = () => {
+        investor_editor.palette.switch();
+        if(investor_editor.actions.DOMElement.style.display === '') investor_editor.actions.disable();
+        else investor_editor.actions.enable();
+    };
     investor_editor.actorInfo.selectedColor.DOMElement.addEventListener('click', palette_opening);
     // Выбор цвета по клику на соответствующую кнопку
     let selected_color_assigning = (color_button) => {
         investor_editor.actorInfo.selectedColor.updateColor(color_button);
         investor_editor.palette.disable();
+        investor_editor.actions.enable();
     };
     investor_editor.palette.colorButtons.forEach(color_button => {
         color_button.addEventListener('click', () => selected_color_assigning(color_button));
