@@ -1,4 +1,4 @@
-import {Interactable} from "/src/js/finances/modules/ActorEditor/Interactable.js";
+import {Interactable} from "/src/js/finances/modules/Interactable.js";
 
 class ActorItem extends Interactable {
     constructor(actorItem) {

@@ -1,4 +1,4 @@
-import {Interactable} from "/src/js/finances/modules/ActorEditor/Interactable.js";
+import {Interactable} from "/src/js/finances/modules/Interactable.js";
 import {DOMElement} from "/src/js/finances/modules/DOMElement.js";
 
 class Actions extends Interactable {

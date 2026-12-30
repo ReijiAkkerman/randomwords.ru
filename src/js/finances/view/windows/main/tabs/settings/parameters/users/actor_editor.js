@@ -19,13 +19,13 @@ document.addEventListener("DOMContentLoaded", function() {
     };
     user_editor.actorInfo.selectedColor.DOMElement.addEventListener('click', palette_opening);
     // Выбор цвета по клику на соответствующую кнопку
-    let selected_color_assigning = (color_button) => {
-        user_editor.actorInfo.selectedColor.updateColor(color_button);
+    let selected_color_assigning = (event) => {
+        user_editor.actorInfo.selectedColor.updateColor(event.currentTarget.style.backgroundColor);
         user_editor.palette.disable();
         user_editor.actions.enable();
     };
     user_editor.palette.colorButtons.forEach(color_button => {
-        color_button.addEventListener('click', () => selected_color_assigning(color_button));
+        color_button.addEventListener('click', (event) => selected_color_assigning(event));
     });
     // Отмена изменений
     let changes_canceling = () => {

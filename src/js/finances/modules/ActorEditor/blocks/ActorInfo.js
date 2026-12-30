@@ -1,4 +1,4 @@
-import {Interactable} from "/src/js/finances/modules/ActorEditor/Interactable.js";
+import {Interactable} from "/src/js/finances/modules/Interactable.js";
 import {Field} from "/src/js/finances/modules/ActorEditor/components/Field.js";
 import {SelectedColorButton} from "/src/js/finances/modules/ActorEditor/components/SelectedColorButton.js";
 

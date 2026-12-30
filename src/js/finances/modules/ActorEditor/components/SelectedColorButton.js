@@ -5,10 +5,10 @@ class SelectedColorButton extends DOMElement {
         super(selectedColorButton);
     }
 
-    updateColor(clickedColorButton) {
-        if(clickedColorButton.style.backgroundColor === '') this.DOMElement.style.background = '';
+    updateColor(color) {
+        if(color === '') this.DOMElement.style.background = '';
         else this.DOMElement.style.background = '#0000';
-        this.DOMElement.style.backgroundColor = clickedColorButton.style.backgroundColor;
+        this.DOMElement.style.backgroundColor = color;
     }
 
     resetColor() {
