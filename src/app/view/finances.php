@@ -596,10 +596,7 @@
         <!-- Раскоментировать скрипт CloseForm когда напишу все формы -->
         <!-- <script type="module" src="/src/js/finances/view/windows/main/CloseForm.js"></script> -->
             <!-- entries -->
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/RadioItems/cathegory_RadioItem.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/RadioItems/fund_RadioItem.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/RadioItems/goal_RadioItem.js"></script>
-        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/FundGoalSwitcher.js"></script>
+        
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->

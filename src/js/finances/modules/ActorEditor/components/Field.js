@@ -1,4 +1,4 @@
-import {DOMElement} from "/src/js/finances/modules/ActorEditor/DOMElement.js";
+import {DOMElement} from "/src/js/finances/modules/DOMElement.js";
 
 class Field extends DOMElement {
     constructor(field) {

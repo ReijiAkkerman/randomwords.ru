@@ -1,4 +1,4 @@
-import {DOMElement} from "/src/js/finances/modules/ActorEditor/DOMElement.js";
+import {DOMElement} from "/src/js/finances/modules/DOMElement.js";
 import {ActorItem} from "/src/js/finances/modules/ActorEditor/components/ActorItem.js";
 
 class ActorsList extends DOMElement {
