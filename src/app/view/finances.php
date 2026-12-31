@@ -126,11 +126,11 @@
                         а при поступлениях кладет) -->
                         <div class="main-entries-entryForm-cathegory">
                             <h2 class="main-entries-entryForm_title main-entries-entryForm-cathegory_title">Категория</h2>
-                            <div class="main-formRadioItem main-entries-entryForm-cathegory_item" data-color_when_active="#f00" style="border-color:#f00;background-color:#f001;">
+                            <div class="main-formRadioItem main-entries-entryForm-cathegory_item main-entries-entryForm-cathegory_income" data-color_when_active="#f00" style="border-color:#f00;background-color:#f001;">
                                 <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="loss" checked style="accent-color:#f00;">
                                 <label class="main-formRadioItem__label main-entries-entryForm-cathegory__label" for="loss" style="color:#f00;">Расходы</label>
                             </div>
-                            <div class="main-formRadioItem main-entries-entryForm-cathegory_item" data-color_when_active="#0a0">
+                            <div class="main-formRadioItem main-entries-entryForm-cathegory_item main-entries-entryForm-cathegory_loss" data-color_when_active="#0a0">
                                 <input class="main-entries-entryForm-cathegory__input" type="radio" name="cathegory" id="income">
                                 <label class="main-formRadioItem__label main-entries-entryForm-cathegory__label" for="income">Доходы</label>
                             </div>
@@ -596,7 +596,7 @@
         <!-- Раскоментировать скрипт CloseForm когда напишу все формы -->
         <!-- <script type="module" src="/src/js/finances/view/windows/main/CloseForm.js"></script> -->
             <!-- entries -->
-        
+        <script type="module" src="/src/js/finances/view/windows/main/tabs/entries/form/entry_editor.js"></script>
             <!-- settings -->
         <script type="module" src="/src/js/finances/view/windows/main/tabs/settings/SectionSwitcher.js"></script>
             <!-- filters -->
