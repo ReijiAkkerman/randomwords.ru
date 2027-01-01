@@ -3,10 +3,12 @@ import {Cathegory} from "/src/js/finances/modules/EntryEditor/blocks/Cathegory.j
 
 class EntryEditor extends Interactable {
     cathegory;
+    storageInfo;
 
     constructor(editor) {
         super(editor);
         this.cathegory = new Cathegory(editor.querySelector('.main-entries-entryForm-cathegory'));
+        this.storageInfo = new StorageInfo(editor.querySelector('.'));
     }
 }
 

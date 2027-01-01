@@ -176,7 +176,7 @@ body > .main > .tabWindow {
 .main-entries-entryForm-user__label, .main-entries-entryForm-recipient__label, .main-entries-entryForm-investor__label {
   display: block;
 }
-.main-entries-entryForm-fundOrGoal, .main-entries-entryForm-funds, .main-entries-entryForm-goals, .main-entries-entryForm-user, .main-entries-entryForm-recipient, .main-entries-entryForm-investor {
+.main-entries-entryForm-storageInfo, .main-entries-entryForm-funds, .main-entries-entryForm-goals, .main-entries-entryForm-user, .main-entries-entryForm-recipient, .main-entries-entryForm-investor {
   display: flex;
   flex-direction: column;
   gap: 5px;
