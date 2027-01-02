@@ -224,18 +224,18 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
   text-align: center;
   font-size: 25px;
 }
-.main-entries-entryForm-groupBar_switcher {
-  color: var(--inactive-color);
-  font-size: 25px;
-  padding: 2px 8px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0);
-}
 .main-entries-entryForm-cathegory_item {
   background: none;
 }
 .main-entries-entryForm-cathegory__label {
   width: 100%;
   text-align: center;
+}
+.main-entries-entryForm-storageInfo-headers_item {
+  color: var(--inactive-color);
+  font-size: 25px;
+  padding: 2px 8px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0);
 }
 .main-entries-entryForm-funds__label, .main-entries-entryForm-goals__label {
   line-height: 18px;

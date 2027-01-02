@@ -133,11 +133,6 @@ body > .main > .tabWindow {
   flex-direction: column;
   gap: 5px;
 }
-.main-entries-entryForm-groupBar {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-}
 .main-entries-entryForm-cathegory {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -150,6 +145,11 @@ body > .main > .tabWindow {
 }
 .main-entries-entryForm-cathegory__label {
   align-self: baseline;
+}
+.main-entries-entryForm-storageInfo-headers {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }
 .main-entries-entryForm-user_list, .main-entries-entryForm-recipient_list, .main-entries-entryForm-investor_list {
   display: flex;

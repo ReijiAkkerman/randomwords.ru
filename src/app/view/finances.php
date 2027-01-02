@@ -136,10 +136,10 @@
                             </div>
                         </div>
                         <div class="main-entries-entryForm-storageInfo">
-                            <div class="main-entries-entryForm-groupBar">
+                            <div class="main-entries-entryForm-storageInfo-headers">
                                 <!-- Порядок кнопок должен соответствовать порядку разделов -->
-                                <button class="main-entries-entryForm-groupBar_switcher">Фонд</button>
-                                <button class="main-entries-entryForm-groupBar_switcher" style="border-color:#000;color:#000;">Цель</button>
+                                <button class="main-entries-entryForm-storageInfo-headers_item">Фонд</button>
+                                <button class="main-entries-entryForm-storageInfo-headers_item" style="border-color:#000;color:#000;">Цель</button>
                             </div>
                             <div class="main-entries-entryForm-storageInfo_section main-entries-entryForm-funds" style="display:none;">
                                 <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#f00" style="background:none;background-color:#f001;border-color:#f00;">

@@ -270,15 +270,6 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                 font-size: 25px;
             }
 
-            &-groupBar {
-                &_switcher {
-                    color: var(--inactive-color);
-                    font-size: 25px;
-                    padding: 2px 8px;
-                    border-bottom: 1px solid #0000;
-                }
-            }
-
             &-cathegory {
                 &_item {
                     background: none;
@@ -287,6 +278,17 @@ h1, h2, h3, h4, h5, h6, label, input, textarea, option, select {
                 &__label {
                     width: 100%;
                     text-align: center;
+                }
+            }
+
+            &-storageInfo {
+                &-headers {
+                    &_item {
+                        color: var(--inactive-color);
+                        font-size: 25px;
+                        padding: 2px 8px;
+                        border-bottom: 1px solid #0000;
+                    }
                 }
             }
 
