@@ -1,4 +1,4 @@
-import {DOMElement} from "/src/js/finances/modules/DOMElement.js";
+import {Storage} from "/src/js/finances/modules/EntryEditor/blocks/StorageInfo/Storage.js";
 
 class StorageInfo {
     funds;
@@ -6,8 +6,14 @@ class StorageInfo {
 
     constructor() {
         this.funds = new Storage(
-            
+            document.querySelector('.main-entries-entryForm-storageInfo-headers_funds'),
+            document.querySelector('.main-entries-entryForm-funds')
         );
-        this.lists = new Storage();
+        this.goals = new Storage(
+            document.querySelector('.main-entries-entryForm-storageInfo-headers_goals'),
+            document.querySelector('.main-entries-entryForm-goals')
+        );
     }
 }
+
+export {StorageInfo};

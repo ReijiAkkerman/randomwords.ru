@@ -1,5 +1,5 @@
-import {Header} from "/src/js/finances/modules/EntryEditor/blocks/Storage/Header.js";
-import {List} from "/src/js/finances/modules/EntryEditor/blocks/Storage/List.js";
+import {Header} from "/src/js/finances/modules/EntryEditor/blocks/StorageInfo/Storage/Header.js";
+import {List} from "/src/js/finances/modules/EntryEditor/blocks/StorageInfo/Storage/List.js";
 
 class Storage {
     header;

@@ -1,4 +1,5 @@
 import {Interactable} from "/src/js/finances/modules/Interactable.js";
+import {Item} from "/src/js/finances/modules/EntryEditor/components/Item.js";
 
 class List extends Interactable {
     items;
