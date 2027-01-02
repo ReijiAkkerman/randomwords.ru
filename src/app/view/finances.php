@@ -142,25 +142,25 @@
                                 <button class="main-entries-entryForm-storageInfo-headers_item main-entries-entryForm-storageInfo-headers_goals" style="border-color:#000;color:#000;">Цель</button>
                             </div>
                             <div class="main-entries-entryForm-storageInfo_section main-entries-entryForm-funds" style="display:none;">
-                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#f00" style="background:none;background-color:#f001;border-color:#f00;">
+                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#f00" data-selected="true" style="background:none;background-color:#f001;border-color:#f00;">
                                     <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund0" checked style="accent-color:#f00;">
                                     <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund0" style="color:#f00;">Проезд</label>
                                 </div>
-                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#0a0">
+                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#0a0" data-selected="false">
                                     <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund1">
                                     <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund1">Питание</label>
                                 </div>
-                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#00f">
+                                <div class="main-formRadioItem main-entries-entryForm-funds_item" data-color_when_active="#00f" data-selected="false">
                                     <input class="main-entries-entryForm-funds__input" type="radio" name="fund" id="fund2">
                                     <label class="main-formRadioItem__label main-entries-entryForm-funds__label" for="fund2">Вкусняшки</label>
                                 </div>
                             </div>
                             <div class="main-entries-entryForm-storageInfo_section main-entries-entryForm-goals" style="display:;">
-                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#f50" style="background:none;background-color:#c701;border-color:#c70;">
+                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#f50" data-selected="true" style="background:none;background-color:#c701;border-color:#c70;">
                                     <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal0" checked style="accent-color:#c70;">
                                     <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal0" style="color:#c70;">Купить машину</label>
                                 </div>
-                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#950">
+                                <div class="main-formRadioItem main-entries-entryForm-goals_item" data-color_when_active="#950" data-selected="false">
                                     <input class="main-entries-entryForm-goals__input" type="radio" name="goal" id="goal1">
                                     <label class="main-formRadioItem__label main-entries-entryForm-goals__label" for="goal1">Купить игровой ноутбук</label>
                                 </div>

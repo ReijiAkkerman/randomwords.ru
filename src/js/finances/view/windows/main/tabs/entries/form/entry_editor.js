@@ -1,4 +1,5 @@
 import {EntryEditor} from "/src/js/finances/modules/EntryEditor.js";
+import {Item} from "/src/js/finances/modules/EntryEditor/components/Item.js";
 
 var entry_editor = new EntryEditor(document.querySelector('.main-entries-entryForm'));
 
@@ -41,4 +42,11 @@ document.addEventListener("DOMContentLoaded", function() {
         entry_editor.storageInfo.goals.header.highlight();
     };
     entry_editor.storageInfo.goals.header.DOMElement.addEventListener('click', show_goals);
+    // Подсвечивать пункты целей
+    {
+        let currentlySelectedItem = new Item(document.querySelector('.main-entries-entryForm-goals_item[data-selected="true"]'));
+        entry_editor.storageInfo.goals.list.items.forEach(item => {
+            item.input.addEventListener('change', item.switch.bind(item, currentlySelectedItem));
+        });
+    }
 });
